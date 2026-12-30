@@ -1,0 +1,1657 @@
+{
+ "id": "fr-b1-ep04",
+ "kind": "podcast",
+ "level": "B1",
+ "order": 4,
+ "titleEn": "Le mariage de Nadia",
+ "titleAr": "فرح نادية",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-sulafat-sadaltager-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1128.1,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep04/720.mp4",
+   "bytes": 24866821,
+   "producerVerified": false,
+   "sha256": "c98895f63008c21c8dd79d5690fe32e4c0e92ff24ac04fca2bb0e5ff471b0974"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep04/480.mp4",
+   "bytes": 20127871,
+   "producerVerified": false,
+   "sha256": "b1dfeacc32197a8be35f267327240141e0e2e8c8985e946a77bb3cc2d816c45d"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep04/240.mp4",
+   "bytes": 11893123,
+   "producerVerified": false,
+   "sha256": "b0165ed88f94fc5213994e5c6b2d2899e5be31f56aad042f1ab4d7b04aa6a6a8"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "ep04.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Sara",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بيكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.32
+  },
+  {
+   "n": 2,
+   "speaker": "Sara",
+   "en": "C'est le niveau B1, épisode quatre.",
+   "ar": "ده المستوى B1، الحلقة الرابعة.",
+   "start": 8.22,
+   "end": 11.38
+  },
+  {
+   "n": 3,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, nous allons à un mariage, mais nous restons dans la cuisine.",
+   "ar": "النهارده هنروح فرح، بس هنقعد في المطبخ.",
+   "start": 12.28,
+   "end": 18.04
+  },
+  {
+   "n": 4,
+   "speaker": "Sara",
+   "en": "C'est là que tout se prépare, et c'est là qu'on entend les meilleures histoires.",
+   "ar": "هناك كل حاجة بتتحضّر، وهناك بنسمع أحسن الحكايات.",
+   "start": 18.94,
+   "end": 24.94
+  },
+  {
+   "n": 5,
+   "speaker": "Sara",
+   "en": "Nous allons utiliser le plus-que-parfait, le temps de ce qui s'était passé avant.",
+   "ar": "هنستخدم الماضي الأسبق، زمن اللي كان حصل قبل كده.",
+   "start": 25.84,
+   "end": 31.44
+  },
+  {
+   "n": 6,
+   "speaker": "Sara",
+   "en": "Et nous allons apprendre un petit mot très utile : dont.",
+   "ar": "وهنتعلم كلمة صغيرة ومفيدة جداً: «dont».",
+   "start": 32.34,
+   "end": 36.34
+  },
+  {
+   "n": 7,
+   "speaker": "Sara",
+   "en": "Dont remplace « de quelque chose » : le plat dont je parle.",
+   "ar": "«dont» بتحل محل «عن حاجة»: «الأكلة اللي كلمتك عنها».",
+   "start": 37.24,
+   "end": 43.04
+  },
+  {
+   "n": 8,
+   "speaker": "Sara",
+   "en": "C'est le mot des préparatifs : on parle de ce dont on a besoin.",
+   "ar": "دي كلمة التحضيرات، لأننا دايماً بنتكلم عن اللي محتاجينه.",
+   "start": 43.94,
+   "end": 48.9
+  },
+  {
+   "n": 9,
+   "speaker": "Sara",
+   "en": "Écoutez la conversation, puis écoutez encore, et répétez les phrases utiles.",
+   "ar": "اسمعوا المحادثة، وبعدين اسمعوا تاني، وكرّروا الجمل المفيدة.",
+   "start": 49.8,
+   "end": 56.12
+  },
+  {
+   "n": 10,
+   "speaker": "Sara",
+   "en": "Les mots de cette histoire : traiteur, plat, invités, robe.",
+   "ar": "كلمات الحكاية دي هي كلمات الفرح: المطعم، الأكلة، المعزومين، الفستان.",
+   "start": 57.02,
+   "end": 64.54
+  },
+  {
+   "n": 11,
+   "speaker": "Sara",
+   "en": "Mettez un tablier, et entrez dans la cuisine avec nous.",
+   "ar": "البسوا مريلة، وادخلوا المطبخ معانا.",
+   "start": 65.44,
+   "end": 69.68
+  },
+  {
+   "n": 12,
+   "speaker": "Sara",
+   "en": "Vous êtes prêts ? Commençons.",
+   "ar": "جاهزين؟ نبدأ.",
+   "start": 70.58,
+   "end": 73.1
+  },
+  {
+   "n": 13,
+   "speaker": "Sara",
+   "en": "Il est six heures du matin, et la cuisine de Nadia est déjà pleine.",
+   "ar": "الساعة ستة الصبح، ومطبخ نادية خلاص مليان.",
+   "start": 74.0,
+   "end": 79.2
+  },
+  {
+   "n": 14,
+   "speaker": "Nadia",
+   "en": "Entre, entre. Tu arrives au bon moment, parce que tout a déjà commencé.",
+   "ar": "ادخلي، ادخلي. إنت جيتي في الوقت الصح، لأن كل حاجة بدأت خلاص.",
+   "start": 80.1,
+   "end": 85.38
+  },
+  {
+   "n": 15,
+   "speaker": "Sara",
+   "en": "Qu'est-ce qui s'est déjà passé ? Je croyais être la première.",
+   "ar": "إيه اللي حصل خلاص؟ أنا كنت فاكرة إني أول واحدة.",
+   "start": 86.28,
+   "end": 89.92
+  },
+  {
+   "n": 16,
+   "speaker": "Nadia",
+   "en": "La robe était prête depuis un mois, et ma mère l'avait déjà repassée.",
+   "ar": "الفستان كان جاهز من شهر، وأمي كانت كوّتته خلاص.",
+   "start": 90.82,
+   "end": 95.98
+  },
+  {
+   "n": 17,
+   "speaker": "Sara",
+   "en": "Bien sûr. Ta mère n'aurait jamais dormi avant de le repasser.",
+   "ar": "طبعاً. أمك عمرها ما كانت هتنام قبل ما تكويه.",
+   "start": 96.88,
+   "end": 101.52
+  },
+  {
+   "n": 18,
+   "speaker": "Nadia",
+   "en": "Elle avait aussi préparé les plateaux, et elle avait compté les verres.",
+   "ar": "كانت كمان جهزت الصواني، وعدّت الكوبايات.",
+   "start": 102.42,
+   "end": 107.3
+  },
+  {
+   "n": 19,
+   "speaker": "Sara",
+   "en": "Combien de verres ? Parce que le nombre, ici, c'est important.",
+   "ar": "كام كوباية؟ لأن العدد، هنا، مهم.",
+   "start": 108.2,
+   "end": 112.56
+  },
+  {
+   "n": 20,
+   "speaker": "Nadia",
+   "en": "Deux cents. Elle avait compté deux cents, et elle en avait commandé deux cent vingt.",
+   "ar": "ميتين. كانت عدّت ميتين، وطلبت ميتين وعشرين.",
+   "start": 113.46,
+   "end": 119.34
+  },
+  {
+   "n": 21,
+   "speaker": "Sara",
+   "en": "Ta mère est une femme qui n'aime pas les surprises.",
+   "ar": "أمك ست مش بتحب المفاجآت.",
+   "start": 120.24,
+   "end": 123.92
+  },
+  {
+   "n": 22,
+   "speaker": "Nadia",
+   "en": "Ma mère a déjà vécu la surprise, et elle ne veut plus.",
+   "ar": "أمك ست عاشت المفاجأة خلاص، ومش عايزة تاني.",
+   "start": 124.82,
+   "end": 129.38
+  },
+  {
+   "n": 23,
+   "speaker": "Sara",
+   "en": "Et le traiteur ? Il avait confirmé pour quelle heure ?",
+   "ar": "والمطعم؟ أكّد على الساعة كام؟",
+   "start": 130.28,
+   "end": 133.72
+  },
+  {
+   "n": 24,
+   "speaker": "Nadia",
+   "en": "Sept heures. Il avait dit sept heures, et il est sept heures quart.",
+   "ar": "سبعة. قال سبعة، ودلوقتي سبعة وربع خلاص.",
+   "start": 134.62,
+   "end": 139.3
+  },
+  {
+   "n": 25,
+   "speaker": "Sara",
+   "en": "Alors il est en retard, et ta mère a déjà téléphoné trois fois.",
+   "ar": "يبقى هو متأخر، وأمك اتصلت تلات مرات خلاص.",
+   "start": 140.2,
+   "end": 145.32
+  },
+  {
+   "n": 26,
+   "speaker": "Nadia",
+   "en": "Quatre fois. La quatrième, elle a parlé à sa sœur, pas au traiteur.",
+   "ar": "أربع مرات. الرابعة كلمت أختها، مش المطعم.",
+   "start": 146.22,
+   "end": 152.14
+  },
+  {
+   "n": 27,
+   "speaker": "Sara",
+   "en": "C'est une technique. On téléphone à quelqu'un de calme avant de téléphoner à l'autre.",
+   "ar": "دي طريقة. بنتصل بواحد هادي قبل ما نتصل بالتاني.",
+   "start": 153.04,
+   "end": 158.56
+  },
+  {
+   "n": 28,
+   "speaker": "Nadia",
+   "en": "Ma mère appelle sa sœur, puis le traiteur, et elle est plus calme.",
+   "ar": "أمي بتتصل بأختها، وبعدين بالمطعم، وتبقى أهدى.",
+   "start": 159.46,
+   "end": 165.1
+  },
+  {
+   "n": 29,
+   "speaker": "Sara",
+   "en": "Et toi ? Tu es calme ? Parce que tu es la mariée, après tout.",
+   "ar": "وإنت؟ إنت هادية؟ لأنك العروسة، في الآخر.",
+   "start": 166.0,
+   "end": 170.24
+  },
+  {
+   "n": 30,
+   "speaker": "Nadia",
+   "en": "Je suis calme, parce que la chose dont j'avais peur est déjà arrivée.",
+   "ar": "أنا هادية، لأن الحاجة اللي كنت خايفة منها حصلت خلاص.",
+   "start": 171.14,
+   "end": 175.86
+  },
+  {
+   "n": 31,
+   "speaker": "Sara",
+   "en": "Quelle chose ? Raconte-moi, parce que je n'étais pas là hier.",
+   "ar": "إيه هي؟ احكيلي، لأني مكنتش هنا إمبارح.",
+   "start": 176.76,
+   "end": 180.8
+  },
+  {
+   "n": 32,
+   "speaker": "Nadia",
+   "en": "Hier, la salle avait été réservée pour cent quatre-vingts personnes.",
+   "ar": "إمبارح، القاعة كانت محجوزة لمية وتمانين واحد.",
+   "start": 181.7,
+   "end": 186.58
+  },
+  {
+   "n": 33,
+   "speaker": "Sara",
+   "en": "Et il y a deux cents invitations. Ce n'est pas un détail, ça.",
+   "ar": "وفيه ميتين دعوة. ده مش تفصيل صغير.",
+   "start": 187.48,
+   "end": 191.76
+  },
+  {
+   "n": 34,
+   "speaker": "Nadia",
+   "en": "Deux cents invitations, et une salle pour cent quatre-vingts.",
+   "ar": "ميتين دعوة، وقاعة لمية وتمانين.",
+   "start": 192.66,
+   "end": 197.42
+  },
+  {
+   "n": 35,
+   "speaker": "Sara",
+   "en": "Alors hier, tu avais déjà compris que la soirée serait serrée.",
+   "ar": "يبقى إمبارح، إنت فهمتي خلاص إن السهرة هتبقى مزنوقة.",
+   "start": 198.32,
+   "end": 203.24
+  },
+  {
+   "n": 36,
+   "speaker": "Nadia",
+   "en": "Hier, j'avais compris, et j'avais décidé de ne pas en parler à ma mère.",
+   "ar": "إمبارح فهمت، وقررت إني ما أتكلمش مع أمي في الموضوع.",
+   "start": 204.14,
+   "end": 210.46
+  },
+  {
+   "n": 37,
+   "speaker": "Sara",
+   "en": "Et aujourd'hui ? Aujourd'hui, elle le sait ?",
+   "ar": "والنهارده؟ النهارده هي عارفة؟",
+   "start": 211.36,
+   "end": 214.56
+  },
+  {
+   "n": 38,
+   "speaker": "Nadia",
+   "en": "Elle le sait depuis ce matin, et elle a trouvé une solution.",
+   "ar": "هي عارفة من الصبح، ولقت حل في عشر دقايق.",
+   "start": 215.46,
+   "end": 219.94
+  },
+  {
+   "n": 39,
+   "speaker": "Sara",
+   "en": "Dix minutes. Les mères trouvent toujours une solution en dix minutes.",
+   "ar": "عشر دقايق. الأمهات دايماً بيلاقوا حل في عشر دقايق.",
+   "start": 220.84,
+   "end": 225.8
+  },
+  {
+   "n": 40,
+   "speaker": "Nadia",
+   "en": "Elle a appelé la voisine, qui a une grande cour, et elle l'a prêtée.",
+   "ar": "اتصلت بالجارة، اللي عندها حوش كبير، والحوش اتعار.",
+   "start": 226.7,
+   "end": 231.5
+  },
+  {
+   "n": 41,
+   "speaker": "Sara",
+   "en": "Voilà une solution dont personne n'aurait pensé.",
+   "ar": "ده حل محدش كان هيفكر فيه، غير أم يوم فرح.",
+   "start": 232.4,
+   "end": 235.72
+  },
+  {
+   "n": 42,
+   "speaker": "Nadia",
+   "en": "Et maintenant, il faut installer la cour avant midi.",
+   "ar": "ودلوقتي، لازم نجهز الحوش، ولازم نخلص قبل الضهر.",
+   "start": 236.62,
+   "end": 240.9
+  },
+  {
+   "n": 43,
+   "speaker": "Sara",
+   "en": "Alors donne-moi un travail, je ne suis pas venue regarder.",
+   "ar": "يبقى اديني شغل، لأني مجيتش أتفرج.",
+   "start": 241.8,
+   "end": 245.6
+  },
+  {
+   "n": 44,
+   "speaker": "Nadia",
+   "en": "Tu prends les nappes, et tu les comptes. On en a besoin de trente.",
+   "ar": "إنتي هتاخدي المفارش، وتعديهم. محتاجين تلاتين.",
+   "start": 246.5,
+   "end": 251.7
+  },
+  {
+   "n": 45,
+   "speaker": "Nadia",
+   "en": "Tu me le dis tout de suite : ce dont j'ai besoin, c'est la vérité.",
+   "ar": "يبقى تقوليلي على طول، لأن اللي محتاجاه هو الحقيقة.",
+   "start": 252.6,
+   "end": 257.48
+  },
+  {
+   "n": 46,
+   "speaker": "Sara",
+   "en": "La vérité, et pas une belle phrase. C'est noté.",
+   "ar": "الحقيقة، مش كلام جميل. تمام.",
+   "start": 258.38,
+   "end": 262.06
+  },
+  {
+   "n": 47,
+   "speaker": "Nadia",
+   "en": "Et les nappes dont la couleur ne va pas, tu les mets de côté.",
+   "ar": "ولو لقيتي مفارش لونها مش راكب، حطيها على جنب.",
+   "start": 262.96,
+   "end": 267.2
+  },
+  {
+   "n": 48,
+   "speaker": "Sara",
+   "en": "Des nappes dont la couleur ne va pas. J'ai compris.",
+   "ar": "مفارش لونها مش راكب. فهمت.",
+   "start": 268.1,
+   "end": 271.9
+  },
+  {
+   "n": 49,
+   "speaker": "Nadia",
+   "en": "Ma mère a peur d'une seule chose : une table mal habillée.",
+   "ar": "دي الحاجة الوحيدة اللي أمي خايفة منها بجد النهارده: ترابيزة متجهزة غلط.",
+   "start": 272.8,
+   "end": 277.64
+  },
+  {
+   "n": 50,
+   "speaker": "Sara",
+   "en": "Une table mal habillée, dans un mariage, ça se voit sur toutes les photos.",
+   "ar": "الترابيزة المتجهزة غلط، في فرح، بتبان في كل الصور.",
+   "start": 278.54,
+   "end": 283.82
+  },
+  {
+   "n": 51,
+   "speaker": "Nadia",
+   "en": "Et les photos, on les regarde pendant vingt ans.",
+   "ar": "والصور، بنبصلها عشرين سنة.",
+   "start": 284.72,
+   "end": 288.24
+  },
+  {
+   "n": 52,
+   "speaker": "Sara",
+   "en": "Alors je vais compter les nappes deux fois, et les plier une fois.",
+   "ar": "يبقى هعد المفارش مرتين، وأطبقها مرة.",
+   "start": 289.14,
+   "end": 294.58
+  },
+  {
+   "n": 53,
+   "speaker": "Nadia",
+   "en": "Merci. Vraiment, merci. Aujourd'hui, les mots dont j'ai besoin sont simples.",
+   "ar": "شكراً. بجد شكراً. النهارده، الكلام اللي محتاجاه بسيط.",
+   "start": 295.48,
+   "end": 301.24
+  },
+  {
+   "n": 54,
+   "speaker": "Sara",
+   "en": "Le traiteur est arrivé à sept heures et demie, pas seul.",
+   "ar": "المطعم وصل سبعة ونص، ومكانش لوحده.",
+   "start": 302.14,
+   "end": 306.02
+  },
+  {
+   "n": 55,
+   "speaker": "Traiteur",
+   "en": "Bonjour. Excusez-moi pour le retard, mais le camion avait été bloqué.",
+   "ar": "صباح الخير. سامحوني على التأخير، بس العربية كانت واقفة.",
+   "start": 306.92,
+   "end": 311.76
+  },
+  {
+   "n": 56,
+   "speaker": "Nadia",
+   "en": "Bloqué où ? Parce que ce matin, tout est bloqué.",
+   "ar": "واقفة فين؟ لأن الصبح ده كل حاجة واقفة.",
+   "start": 312.66,
+   "end": 316.22
+  },
+  {
+   "n": 57,
+   "speaker": "Traiteur",
+   "en": "Dans la rue derrière la mosquée : un mariage, cent voitures.",
+   "ar": "في الشارع اللي ورا الجامع. فرح كمان، بمية عربية.",
+   "start": 317.12,
+   "end": 322.08
+  },
+  {
+   "n": 58,
+   "speaker": "Sara",
+   "en": "Un autre mariage ? Le même jour, dans la même rue ?",
+   "ar": "فرح تاني؟ نفس اليوم، في نفس الشارع؟",
+   "start": 322.98,
+   "end": 327.42
+  },
+  {
+   "n": 59,
+   "speaker": "Traiteur",
+   "en": "Le même jour, la même heure. C'est la saison dont tout le monde parle.",
+   "ar": "نفس اليوم، ونفس الساعة. ده الموسم اللي كل الناس بتتكلم عنه.",
+   "start": 328.32,
+   "end": 333.56
+  },
+  {
+   "n": 60,
+   "speaker": "Nadia",
+   "en": "Alors il y a deux mariages, et une seule rue. C'est un problème.",
+   "ar": "يبقى فيه فرحين، وشارع واحد. دي مشكلة.",
+   "start": 334.46,
+   "end": 339.9
+  },
+  {
+   "n": 61,
+   "speaker": "Traiteur",
+   "en": "Ce n'est pas un problème, c'est une organisation. J'ai l'habitude.",
+   "ar": "دي مش مشكلة، دي تنظيم. أنا متعوّد.",
+   "start": 340.8,
+   "end": 345.44
+  },
+  {
+   "n": 62,
+   "speaker": "Sara",
+   "en": "Vous avez l'habitude de quoi ? Des rues bloquées, ou des mariées ?",
+   "ar": "متعوّد على إيه؟ على الشوارع الواقفة، ولا على العرايس القلقانة؟",
+   "start": 346.34,
+   "end": 350.42
+  },
+  {
+   "n": 63,
+   "speaker": "Traiteur",
+   "en": "Des deux ensemble : c'est mon métier depuis vingt ans.",
+   "ar": "على الاتنين، والاتنين مع بعض، ده شغلي من عشرين سنة.",
+   "start": 351.32,
+   "end": 355.36
+  },
+  {
+   "n": 64,
+   "speaker": "Nadia",
+   "en": "Vingt ans. Alors vous avez déjà vu une salle trop petite pour les invités.",
+   "ar": "عشرين سنة. يبقى شفت قبل كده قاعة صغيرة على المعزومين.",
+   "start": 356.26,
+   "end": 361.9
+  },
+  {
+   "n": 65,
+   "speaker": "Traiteur",
+   "en": "J'ai vu une cour de voisine sauver une soirée.",
+   "ar": "شفت قاعة صغيرة، وشفت حوش الجارة ينقذ السهرة.",
+   "start": 362.8,
+   "end": 366.72
+  },
+  {
+   "n": 66,
+   "speaker": "Sara",
+   "en": "C'est exactement notre histoire. Vous êtes bien tombé.",
+   "ar": "دي بالظبط حكايتنا. إنت جيت في المكان الصح.",
+   "start": 367.62,
+   "end": 371.94
+  },
+  {
+   "n": 67,
+   "speaker": "Traiteur",
+   "en": "Qu'est-ce qui a déjà été fait, et qu'est-ce qui manque ?",
+   "ar": "يبقى نسمع بعض. إيه اللي اتعمل خلاص، وإيه الناقص؟",
+   "start": 372.84,
+   "end": 376.2
+  },
+  {
+   "n": 68,
+   "speaker": "Nadia",
+   "en": "Les plateaux avaient été préparés hier soir, et les verres ont été comptés ce matin.",
+   "ar": "الصواني كانت اتجهزت إمبارح بالليل، والكوبايات اتعدّت الصبح.",
+   "start": 377.1,
+   "end": 382.86
+  },
+  {
+   "n": 69,
+   "speaker": "Traiteur",
+   "en": "Et les plats chauds ? Ils n'ont pas été préparés, j'imagine.",
+   "ar": "كويس. والأكل السخن؟ ده ما اتجهزش، على حد علمي.",
+   "start": 383.76,
+   "end": 387.8
+  },
+  {
+   "n": 70,
+   "speaker": "Nadia",
+   "en": "Non, et c'est normal. Ce dont j'ai besoin maintenant, c'est une heure exacte.",
+   "ar": "لأ، وده طبيعي. اللي محتاجاه دلوقتي هو ساعة بالظبط.",
+   "start": 388.7,
+   "end": 394.02
+  },
+  {
+   "n": 71,
+   "speaker": "Traiteur",
+   "en": "Une heure exacte ? Onze heures et demie, et tout sera prêt.",
+   "ar": "ساعة بالظبط؟ حداشر ونص، وكل حاجة تبقى جاهزة.",
+   "start": 394.92,
+   "end": 399.28
+  },
+  {
+   "n": 72,
+   "speaker": "Sara",
+   "en": "Et si la cour n'est pas prête à onze heures et demie ?",
+   "ar": "حداشر ونص. ولو الحوش مش جاهز حداشر ونص؟",
+   "start": 400.18,
+   "end": 403.46
+  },
+  {
+   "n": 73,
+   "speaker": "Traiteur",
+   "en": "Alors je sers dans la salle, et les tables dehors attendront dix minutes.",
+   "ar": "يبقى أقدم في القاعة، والناس اللي ترابيزهم برّه يستنوا عشر دقايق.",
+   "start": 404.36,
+   "end": 409.64
+  },
+  {
+   "n": 74,
+   "speaker": "Nadia",
+   "en": "Dix minutes, ce n'est pas grave. Une heure, c'est grave.",
+   "ar": "عشر دقايق مش مشكلة. ساعة مشكلة.",
+   "start": 410.54,
+   "end": 414.62
+  },
+  {
+   "n": 75,
+   "speaker": "Traiteur",
+   "en": "On décide ce qui est grave, et on oublie le reste.",
+   "ar": "كده بنشتغل. بنقرر إيه المهم، وبننسى الباقي.",
+   "start": 415.52,
+   "end": 419.36
+  },
+  {
+   "n": 76,
+   "speaker": "Sara",
+   "en": "C'est une phrase dont je vais me souvenir, et pas seulement pour un mariage.",
+   "ar": "دي جملة هفتكرها، ومش للفرح بس.",
+   "start": 420.26,
+   "end": 425.66
+  },
+  {
+   "n": 77,
+   "speaker": "Traiteur",
+   "en": "Alors aidez-moi, et parlons des plats. Combien de plats chauds ?",
+   "ar": "يبقى ساعدوني، ونتكلم في الأكل. كام أكلة سخنة؟",
+   "start": 426.56,
+   "end": 431.36
+  },
+  {
+   "n": 78,
+   "speaker": "Nadia",
+   "en": "Trois plats chauds, deux froids : ce qui avait été décidé.",
+   "ar": "تلات أكلات سخنة، واتنين باردين. ده اللي اتقرر مع أمي.",
+   "start": 432.26,
+   "end": 436.7
+  },
+  {
+   "n": 79,
+   "speaker": "Traiteur",
+   "en": "Trois et deux, c'est raisonnable pour deux cents personnes.",
+   "ar": "تلاتة واتنين، ده معقول لميتين واحد.",
+   "start": 437.6,
+   "end": 441.6
+  },
+  {
+   "n": 80,
+   "speaker": "Sara",
+   "en": "Raisonnable, si tout arrive à la bonne température.",
+   "ar": "معقول، لو كله وصل في نفس الوقت وعلى الحرارة الصح.",
+   "start": 442.5,
+   "end": 446.54
+  },
+  {
+   "n": 81,
+   "speaker": "Traiteur",
+   "en": "C'est le problème dont personne ne parle jamais : la température.",
+   "ar": "دي المشكلة اللي محدش بيتكلم عنها: الحرارة.",
+   "start": 447.44,
+   "end": 452.92
+  },
+  {
+   "n": 82,
+   "speaker": "Nadia",
+   "en": "La température ? Ce matin, je pensais à la robe.",
+   "ar": "الحرارة؟ الصبح ده كنت بفكر في الفستان، وإنت بتكلمني عن الحرارة.",
+   "start": 453.82,
+   "end": 458.14
+  },
+  {
+   "n": 83,
+   "speaker": "Traiteur",
+   "en": "La robe est choisie et belle. Le riz, lui, n'est pas encore cuit.",
+   "ar": "الفستان اتاختار خلاص، وهو حلو. أما الرز، فهو لسه ما استواش.",
+   "start": 459.04,
+   "end": 465.2
+  },
+  {
+   "n": 84,
+   "speaker": "Sara",
+   "en": "Il a raison : la robe ne refroidit pas, le riz oui.",
+   "ar": "هو معاه حق. الفستان مش بيبرد، الرز بيبرد.",
+   "start": 466.1,
+   "end": 471.3
+  },
+  {
+   "n": 85,
+   "speaker": "Nadia",
+   "en": "Alors occupez-vous du riz, et laissez-moi la robe.",
+   "ar": "يبقى اتولّوا الرز، وسيبولي الفستان.",
+   "start": 472.2,
+   "end": 475.76
+  },
+  {
+   "n": 86,
+   "speaker": "Traiteur",
+   "en": "Marché conclu. Et ce dont j'ai besoin, c'est une table libre.",
+   "ar": "اتفقنا. والحاجة اللي محتاجها منكم هي ترابيزة فاضية.",
+   "start": 476.66,
+   "end": 481.18
+  },
+  {
+   "n": 87,
+   "speaker": "Sara",
+   "en": "Une table libre ? Pour les plateaux, ou pour le café ?",
+   "ar": "ترابيزة فاضية ليه؟ للصواني، ولا للقهوة؟",
+   "start": 482.08,
+   "end": 486.16
+  },
+  {
+   "n": 88,
+   "speaker": "Traiteur",
+   "en": "Pour les plateaux : une table libre pendant une heure.",
+   "ar": "للصواني. ترابيزة مش بنستخدمها لمدة ساعة.",
+   "start": 487.06,
+   "end": 490.94
+  },
+  {
+   "n": 89,
+   "speaker": "Nadia",
+   "en": "Prenez celle du coin, près de la fenêtre, libre depuis hier.",
+   "ar": "خد اللي في الركن، جنب الشباك. دي فاضية من إمبارح بالليل.",
+   "start": 491.84,
+   "end": 496.52
+  },
+  {
+   "n": 90,
+   "speaker": "Sara",
+   "en": "Je vais la nettoyer, et je vais la réserver avec un papier.",
+   "ar": "هنا انضّفها، وهحجزها بورقة.",
+   "start": 497.42,
+   "end": 502.38
+  },
+  {
+   "n": 91,
+   "speaker": "Traiteur",
+   "en": "Un papier sur une table : c'est tout ce dont un traiteur a besoin.",
+   "ar": "ورقة على ترابيزة، دي الحاجة الوحيدة اللي المطعم محتاجها عشان يشتغل.",
+   "start": 503.28,
+   "end": 508.08
+  },
+  {
+   "n": 92,
+   "speaker": "Nadia",
+   "en": "Alors mettez le papier, et mettez-le tout de suite.",
+   "ar": "يبقى حط الورقة، وحطها على طول.",
+   "start": 508.98,
+   "end": 513.5
+  },
+  {
+   "n": 93,
+   "speaker": "Sara",
+   "en": "C'est fait. Et maintenant, je retourne aux nappes, dont il manque cinq.",
+   "ar": "اتعمل. ودلوقتي، هرجع للمفارش، الناقص منها خمسة.",
+   "start": 514.4,
+   "end": 519.16
+  },
+  {
+   "n": 94,
+   "speaker": "Traiteur",
+   "en": "Cinq nappes ? Ce n'est pas une catastrophe, j'en ai dans le camion.",
+   "ar": "خمس مفارش؟ دي مش كارثة. عندي مفارش في العربية.",
+   "start": 520.06,
+   "end": 525.5
+  },
+  {
+   "n": 95,
+   "speaker": "Nadia",
+   "en": "Des nappes dans le camion ? Vous avez pensé à tout.",
+   "ar": "مفارش في العربية؟ إنت فكرت في كل حاجة.",
+   "start": 526.4,
+   "end": 530.0
+  },
+  {
+   "n": 96,
+   "speaker": "Traiteur",
+   "en": "J'ai pensé à tout, sauf à la rue bloquée.",
+   "ar": "فكرت في كل حاجة، ما عدا الشارع الواقف. محدش بيفكر في الشارع.",
+   "start": 530.9,
+   "end": 534.74
+  },
+  {
+   "n": 97,
+   "speaker": "Sara",
+   "en": "À midi, la cour de la voisine était prête, plus belle que la salle.",
+   "ar": "الساعة اتناشر، حوش الجارة كان جاهز، وكان أحلى من القاعة.",
+   "start": 535.64,
+   "end": 541.4
+  },
+  {
+   "n": 98,
+   "speaker": "Nadia",
+   "en": "Plus belle ? Ne dis pas ça devant ma mère, elle déménagerait le mariage.",
+   "ar": "أحلى؟ متقوليهاش قدام أمي، هتكون عايزة تنقل الفرح.",
+   "start": 542.3,
+   "end": 547.18
+  },
+  {
+   "n": 99,
+   "speaker": "Sara",
+   "en": "Elle est déjà au courant ? Parce qu'elle est au courant de tout.",
+   "ar": "هي عارفة خلاص؟ لأنها عارفة كل حاجة.",
+   "start": 548.08,
+   "end": 551.56
+  },
+  {
+   "n": 100,
+   "speaker": "Nadia",
+   "en": "Elle est au courant, et elle a envoyé mon frère chercher des fleurs.",
+   "ar": "هي عارفة، وبعتت أخويا يجيب ورد خلاص.",
+   "start": 552.46,
+   "end": 556.86
+  },
+  {
+   "n": 101,
+   "speaker": "Sara",
+   "en": "Des fleurs pour la cour ? C'est une bonne idée, et c'est très rapide.",
+   "ar": "ورد للحوش؟ دي فكرة كويسة، وهي سريعة جداً.",
+   "start": 557.76,
+   "end": 562.4
+  },
+  {
+   "n": 102,
+   "speaker": "Nadia",
+   "en": "Ma mère avait déjà pensé aux fleurs avant que la cour existe.",
+   "ar": "أمي كانت فكرت في الورد قبل ما الحوش يبقى موجود.",
+   "start": 563.3,
+   "end": 568.1
+  },
+  {
+   "n": 103,
+   "speaker": "Sara",
+   "en": "Une mère prépare une chose dont personne n'a encore besoin.",
+   "ar": "دي بالظبط الأم: بتجهز حاجة محدش محتاجها لسه.",
+   "start": 569.0,
+   "end": 573.8
+  },
+  {
+   "n": 104,
+   "speaker": "Nadia",
+   "en": "Et le jour où on en a besoin, elle est prête, sans rien dire.",
+   "ar": "واليوم اللي بنحتاجها فيه، تبقى جاهزة، ومبتقولش حاجة.",
+   "start": 574.7,
+   "end": 579.46
+  },
+  {
+   "n": 105,
+   "speaker": "Karim",
+   "en": "Je cherche la mariée, et je la trouve dans une cuisine.",
+   "ar": "صباح الخير! بدور على العروسة، ولقيت العروسة في مطبخ.",
+   "start": 580.36,
+   "end": 584.2
+  },
+  {
+   "n": 106,
+   "speaker": "Nadia",
+   "en": "Karim ! Tu es venu aider, ou tu es venu manger ?",
+   "ar": "كريم! إنت جيت تساعد، ولا جيت تاكل؟",
+   "start": 585.1,
+   "end": 589.3
+  },
+  {
+   "n": 107,
+   "speaker": "Karim",
+   "en": "Les deux, mais d'abord aider. Qu'est-ce qui n'a pas encore été fait ?",
+   "ar": "الاتنين، بس الأول أساعد. إيه اللي لسه ما اتعملش؟",
+   "start": 590.2,
+   "end": 595.64
+  },
+  {
+   "n": 108,
+   "speaker": "Sara",
+   "en": "Quarante chaises dans la cour, et elles ne sont pas alignées.",
+   "ar": "الكراسي. فيه أربعين كرسي في الحوش، ومش مترتبين.",
+   "start": 596.54,
+   "end": 600.46
+  },
+  {
+   "n": 109,
+   "speaker": "Karim",
+   "en": "Quarante chaises, ce n'est pas un travail, c'est un exercice de patience.",
+   "ar": "أربعين كرسي، ده مش شغل. ده تمرين صبر.",
+   "start": 601.36,
+   "end": 607.36
+  },
+  {
+   "n": 110,
+   "speaker": "Nadia",
+   "en": "Alors fais l'exercice vite : les invités arrivent à deux heures.",
+   "ar": "يبقى اعمل التمرين، واعمله بسرعة، لأن المعزومين بيجوا الساعة اتنين.",
+   "start": 608.26,
+   "end": 613.94
+  },
+  {
+   "n": 111,
+   "speaker": "Karim",
+   "en": "Les invités dont tu m'as parlé ? Ceux qui arrivent en avance ?",
+   "ar": "المعزومين اللي كلمتيني عنهم إمبارح؟ اللي دايماً بيجوا بدري؟",
+   "start": 614.84,
+   "end": 619.0
+  },
+  {
+   "n": 112,
+   "speaker": "Nadia",
+   "en": "Ceux-là, oui. Et ils arriveront en avance aujourd'hui aussi.",
+   "ar": "دول، آه. وهيجوا بدري النهارده كمان.",
+   "start": 619.9,
+   "end": 624.78
+  },
+  {
+   "n": 113,
+   "speaker": "Sara",
+   "en": "Alors on aligne les chaises maintenant, et on respire après.",
+   "ar": "يبقى نرتّب الكراسي دلوقتي، ونرتاح بعدين.",
+   "start": 625.68,
+   "end": 629.76
+  },
+  {
+   "n": 114,
+   "speaker": "Karim",
+   "en": "J'ai une question dont je n'ose pas parler devant la mariée.",
+   "ar": "عندي سؤال مش بجرأ أتكلم فيه قدام العروسة.",
+   "start": 630.66,
+   "end": 634.54
+  },
+  {
+   "n": 115,
+   "speaker": "Nadia",
+   "en": "Pose-la quand même. Aujourd'hui, je réponds à tout.",
+   "ar": "اسأله برضه. النهارده بردّ على كل حاجة.",
+   "start": 635.44,
+   "end": 639.16
+  },
+  {
+   "n": 116,
+   "speaker": "Karim",
+   "en": "Le discours. Est-ce que quelqu'un a préparé un discours ?",
+   "ar": "الكلمة. فيه حد حضّر كلمة؟",
+   "start": 640.06,
+   "end": 644.46
+  },
+  {
+   "n": 117,
+   "speaker": "Nadia",
+   "en": "Le discours avait été préparé par mon père, et il l'a perdu.",
+   "ar": "الكلمة كان أبويا حضّرها، وضيّعها إمبارح بالليل.",
+   "start": 645.36,
+   "end": 650.04
+  },
+  {
+   "n": 118,
+   "speaker": "Sara",
+   "en": "Perdu ? Ou « perdu » dans le sens où il a oublié où ?",
+   "ar": "ضايع؟ ولا «ضايع» بمعنى إنه نسي حطها فين؟",
+   "start": 650.94,
+   "end": 655.66
+  },
+  {
+   "n": 119,
+   "speaker": "Nadia",
+   "en": "Dans le deuxième sens : il l'a mise dans un livre, sans savoir lequel.",
+   "ar": "بالمعنى التاني. حطها في كتاب، ومش فاكر أنهي كتاب.",
+   "start": 656.56,
+   "end": 662.0
+  },
+  {
+   "n": 120,
+   "speaker": "Karim",
+   "en": "Alors on cherche dans les livres, et on la trouvera.",
+   "ar": "يبقى ندور في الكتب، وهنلاقيها. ده خبر كويس.",
+   "start": 662.9,
+   "end": 666.94
+  },
+  {
+   "n": 121,
+   "speaker": "Nadia",
+   "en": "Trois cents livres, et un discours dont mon père a besoin dans deux heures.",
+   "ar": "تلاتمية كتاب، وكلمة أبويا محتاجها بعد ساعتين.",
+   "start": 667.84,
+   "end": 673.16
+  },
+  {
+   "n": 122,
+   "speaker": "Karim",
+   "en": "Je prends le salon, toi la chambre. On se retrouve dans une heure.",
+   "ar": "أنا هاخد رف الصالة، وإنتي الأوضة. نتقابل بعد ساعة.",
+   "start": 674.06,
+   "end": 678.9
+  },
+  {
+   "n": 123,
+   "speaker": "Sara",
+   "en": "Et moi, je finis les chaises, et je viens aider après.",
+   "ar": "وأنا هخلص الكراسي، وأجي أساعد بعد كده.",
+   "start": 679.8,
+   "end": 683.64
+  },
+  {
+   "n": 124,
+   "speaker": "Nadia",
+   "en": "Vous êtes trois, et vous faites le travail de dix. Merci.",
+   "ar": "إنتوا تلاتة، وبتعملوا شغل عشرة. شكراً.",
+   "start": 684.54,
+   "end": 689.42
+  },
+  {
+   "n": 125,
+   "speaker": "Karim",
+   "en": "Un mariage, c'est une journée dont on se souvient autrement.",
+   "ar": "ده طبيعي. الفرح يوم بنفتكره، ومش للأسباب المتوقعة.",
+   "start": 690.32,
+   "end": 695.56
+  },
+  {
+   "n": 126,
+   "speaker": "Sara",
+   "en": "C'est vrai. On se souvient de la chaise cassée, pas de la décoration.",
+   "ar": "ده صح. بنفتكر الكرسي المكسور، مش الديكور.",
+   "start": 696.46,
+   "end": 701.34
+  },
+  {
+   "n": 127,
+   "speaker": "Nadia",
+   "en": "Alors j'espère qu'on se souviendra du discours retrouvé.",
+   "ar": "يبقى بتمنى نفتكر الكلمة اللي لقيناها.",
+   "start": 702.24,
+   "end": 706.12
+  },
+  {
+   "n": 128,
+   "speaker": "Karim",
+   "en": "On s'en souviendra, parce que ton père va le lire trois fois.",
+   "ar": "هنفتكرها، لأن أبوكي هيقراها تلات مرات.",
+   "start": 707.02,
+   "end": 711.02
+  },
+  {
+   "n": 129,
+   "speaker": "Sara",
+   "en": "Trois fois ? Il l'a déjà lue ?",
+   "ar": "تلات مرات؟ هو قراها خلاص؟",
+   "start": 711.92,
+   "end": 715.0
+  },
+  {
+   "n": 130,
+   "speaker": "Nadia",
+   "en": "Il l'a lue à ma mère hier soir, et elle a pleuré.",
+   "ar": "قراها لأمي إمبارح بالليل، وعيّطت، فهيقراها تاني.",
+   "start": 715.9,
+   "end": 720.38
+  },
+  {
+   "n": 131,
+   "speaker": "Sara",
+   "en": "Une phrase qui fait pleurer une mère, c'est une bonne phrase.",
+   "ar": "جملة بتعيّط أم قبل الفرح بيوم، دي جملة كويسة.",
+   "start": 721.28,
+   "end": 725.52
+  },
+  {
+   "n": 132,
+   "speaker": "Karim",
+   "en": "Ou c'est une phrase dont on se souvient parce qu'elle est vraie.",
+   "ar": "أو دي جملة بنفتكرها لأنها صح.",
+   "start": 726.42,
+   "end": 730.42
+  },
+  {
+   "n": 133,
+   "speaker": "Nadia",
+   "en": "Dans deux heures, on saura. Pour l'instant, cherchez les livres.",
+   "ar": "بعد ساعتين، هنعرف. دلوقتي، دوّروا في الكتب.",
+   "start": 731.32,
+   "end": 736.0
+  },
+  {
+   "n": 134,
+   "speaker": "Sara",
+   "en": "Je commence par l'étagère du bas : les papiers se cachent là.",
+   "ar": "هبدأ بالرف اللي تحت، لأن هناك الورق بيختفي.",
+   "start": 736.9,
+   "end": 741.18
+  },
+  {
+   "n": 135,
+   "speaker": "Karim",
+   "en": "Et moi par le haut, parce que ton père est grand.",
+   "ar": "وأنا من فوق، لأن أبوكي طويل.",
+   "start": 742.08,
+   "end": 745.72
+  },
+  {
+   "n": 136,
+   "speaker": "Nadia",
+   "en": "Vous êtes bien organisés, et ça me fait rire.",
+   "ar": "إنتوا منظمين، وده بيضحكني، وأنا كنت محتاجة أضحك.",
+   "start": 746.62,
+   "end": 749.98
+  },
+  {
+   "n": 137,
+   "speaker": "Sara",
+   "en": "Le rire d'une mariée, c'est la meilleure chose dont une cuisine a besoin.",
+   "ar": "ضحكة العروسة، دي أحسن حاجة المطبخ محتاجها.",
+   "start": 750.88,
+   "end": 755.64
+  },
+  {
+   "n": 138,
+   "speaker": "Sara",
+   "en": "Le discours a été retrouvé à une heure et quart, dans un livre.",
+   "ar": "الكلمة اتلاقت الساعة واحدة وربع، في كتاب طبخ.",
+   "start": 756.54,
+   "end": 761.7
+  },
+  {
+   "n": 139,
+   "speaker": "Nadia",
+   "en": "Un livre de cuisine. Mon père range tout dans les livres de cuisine.",
+   "ar": "كتاب طبخ. طبعاً. أبويا بيحط كل حاجة في كتب الطبخ.",
+   "start": 762.6,
+   "end": 767.68
+  },
+  {
+   "n": 140,
+   "speaker": "Karim",
+   "en": "Et la page était marquée, ce qui est plus drôle.",
+   "ar": "والصفحة كانت متعلّمة، وده أضحك كمان.",
+   "start": 768.58,
+   "end": 772.02
+  },
+  {
+   "n": 141,
+   "speaker": "Sara",
+   "en": "Marquée avec quoi ? Un papier, ou une feuille de menthe ?",
+   "ar": "معلّمة بإيه؟ بورقة صغيرة، ولا بورقة نعناع ناشفة؟",
+   "start": 772.92,
+   "end": 776.88
+  },
+  {
+   "n": 142,
+   "speaker": "Karim",
+   "en": "Avec une photo. La photo de Nadia, quand elle avait six ans.",
+   "ar": "بصورة. صورة نادية، وهي عندها ست سنين.",
+   "start": 777.78,
+   "end": 783.34
+  },
+  {
+   "n": 143,
+   "speaker": "Nadia",
+   "en": "Il avait mis ma photo dans un livre, et écrit son discours derrière.",
+   "ar": "حط صورتي في كتاب طبخ، وكتب كلمته ورا الصورة.",
+   "start": 784.24,
+   "end": 789.8
+  },
+  {
+   "n": 144,
+   "speaker": "Sara",
+   "en": "Le discours a été écrit sur ta photo : la plus belle chose.",
+   "ar": "يبقى الكلمة اتكتبت على صورتك. دي أحلى حاجة في اليوم.",
+   "start": 790.7,
+   "end": 795.98
+  },
+  {
+   "n": 145,
+   "speaker": "Nadia",
+   "en": "Je ne vais pas pleurer : je dois encore m'habiller.",
+   "ar": "مش هعيّط دلوقتي، لأني لسه هلبس.",
+   "start": 796.88,
+   "end": 800.56
+  },
+  {
+   "n": 146,
+   "speaker": "Sara",
+   "en": "Tu pleureras après, ce sera mieux : les larmes d'après sont plus légères.",
+   "ar": "هتعيطي بعدين، وده أحسن. دموع بعدين أخف.",
+   "start": 801.46,
+   "end": 806.82
+  },
+  {
+   "n": 147,
+   "speaker": "Karim",
+   "en": "Deux heures : les invités sont là, la cour pleine, les chaises alignées.",
+   "ar": "الساعة اتنين. المعزومين وصلوا، والحوش مليان، والكراسي مترتبة.",
+   "start": 807.72,
+   "end": 813.92
+  },
+  {
+   "n": 148,
+   "speaker": "Sara",
+   "en": "Et la robe dont on a parlé toute la matinée est enfin visible.",
+   "ar": "والفستان؟ الفستان اللي اتكلمنا عنه الصبح كله باين خلاص.",
+   "start": 814.82,
+   "end": 819.74
+  },
+  {
+   "n": 149,
+   "speaker": "Nadia",
+   "en": "Elle est visible, elle est lourde, et je ne peux pas marcher vite.",
+   "ar": "باين، وهو تقيل، ومش بقدر أمشي بسرعة.",
+   "start": 820.64,
+   "end": 825.68
+  },
+  {
+   "n": 150,
+   "speaker": "Sara",
+   "en": "Personne ne marche vite un jour de mariage.",
+   "ar": "محدش بيمشي بسرعة يوم فرح. ده اليوم الوحيد اللي نقدر نبقى فيه بطيئين.",
+   "start": 826.58,
+   "end": 829.66
+  },
+  {
+   "n": 151,
+   "speaker": "Karim",
+   "en": "Le père de Nadia a lu son discours une seule fois.",
+   "ar": "أبو نادية قرا كلمته، وقراها مرة واحدة.",
+   "start": 830.56,
+   "end": 835.32
+  },
+  {
+   "n": 152,
+   "speaker": "Sara",
+   "en": "Une seule fois ? Il avait dit trois fois.",
+   "ar": "مرة واحدة؟ كان قال تلات مرات.",
+   "start": 836.22,
+   "end": 839.82
+  },
+  {
+   "n": 153,
+   "speaker": "Karim",
+   "en": "Il a lu une fois, il a pleuré, et il s'est arrêté.",
+   "ar": "قرا مرة، وعيّط، ووقف.",
+   "start": 840.72,
+   "end": 846.12
+  },
+  {
+   "n": 154,
+   "speaker": "Nadia",
+   "en": "Il s'est arrêté, et a dit une phrase dont je me souviendrai toujours.",
+   "ar": "وقف، وبعدين قال جملة هفتكرها دايماً.",
+   "start": 847.02,
+   "end": 852.26
+  },
+  {
+   "n": 155,
+   "speaker": "Sara",
+   "en": "Quelle phrase ? Dis-la lentement, elle vaut la peine.",
+   "ar": "إيه الجملة؟ قوليها بهدوء، لأن دي تستاهل.",
+   "start": 853.16,
+   "end": 857.72
+  },
+  {
+   "n": 156,
+   "speaker": "Nadia",
+   "en": "Il a dit : « Le jour dont je suis fier, c'est aujourd'hui. »",
+   "ar": "قال: «اليوم اللي أنا فخور بيه أكتر، هو النهارده».",
+   "start": 858.62,
+   "end": 863.26
+  },
+  {
+   "n": 157,
+   "speaker": "Karim",
+   "en": "Et tout le monde a applaudi, et les serveurs se sont arrêtés.",
+   "ar": "وكل الناس سقّفت، والويترز وقفوا يسمعوا.",
+   "start": 864.16,
+   "end": 869.56
+  },
+  {
+   "n": 158,
+   "speaker": "Sara",
+   "en": "Les serveurs s'arrêtent rarement : quand ils s'arrêtent, c'est vrai.",
+   "ar": "الويترز نادراً بيقفوا. لما يقفوا، يبقى الكلام صح.",
+   "start": 870.46,
+   "end": 875.54
+  },
+  {
+   "n": 159,
+   "speaker": "Nadia",
+   "en": "Et après, le repas a été mangé en une heure.",
+   "ar": "وبعد كده، كان الأكل، والأكل اتاكل في ساعة.",
+   "start": 876.44,
+   "end": 880.92
+  },
+  {
+   "n": 160,
+   "speaker": "Nadia",
+   "en": "Une heure et quart. Le traiteur avait raison : la température.",
+   "ar": "ساعة وربع. المطعم كان معاه حق: الحرارة هي المشكلة الحقيقية.",
+   "start": 881.82,
+   "end": 886.34
+  },
+  {
+   "n": 161,
+   "speaker": "Karim",
+   "en": "Et personne ne s'est plaint. C'est ça, un bon mariage.",
+   "ar": "ومع كده، محدش اشتكى. ده الفرح الكويس.",
+   "start": 887.24,
+   "end": 891.68
+  },
+  {
+   "n": 162,
+   "speaker": "Sara",
+   "en": "La cour a été plus appréciée que la salle.",
+   "ar": "محدش اشتكى، والحوش عجب الناس أكتر من القاعة.",
+   "start": 892.58,
+   "end": 896.5
+  },
+  {
+   "n": 163,
+   "speaker": "Nadia",
+   "en": "La cour dont ma mère n'avait pas voulu est devenue le meilleur endroit.",
+   "ar": "الحوش اللي أمي مكانتش عايزاه بقى أحسن حتة في السهرة.",
+   "start": 897.4,
+   "end": 901.96
+  },
+  {
+   "n": 164,
+   "speaker": "Sara",
+   "en": "La solution dont on n'avait pas envie est souvent la meilleure.",
+   "ar": "ده غالباً كده: الحل اللي مكانش عاجبنا هو الأحسن.",
+   "start": 902.86,
+   "end": 907.26
+  },
+  {
+   "n": 165,
+   "speaker": "Karim",
+   "en": "Maintenant, la grammaire : on a entendu les deux temps toute la journée.",
+   "ar": "دلوقتي، القواعد، لأننا سمعنا الزمنين اليوم كله.",
+   "start": 908.16,
+   "end": 913.76
+  },
+  {
+   "n": 166,
+   "speaker": "Sara",
+   "en": "Le plus-que-parfait : avoir ou être à l'imparfait, plus le participe.",
+   "ar": "الماضي الأسبق، الأول. «avoir» أو «être» في الماضي الناقص، وبعده اسم المفعول.",
+   "start": 914.66,
+   "end": 921.58
+  },
+  {
+   "n": 167,
+   "speaker": "Karim",
+   "en": "« La robe était prête » : un état. « Elle avait été repassée » : une action.",
+   "ar": "«الفستان كان جاهز»: دي حالة. «كان اتكوى»: دي حاجة خلصت.",
+   "start": 922.48,
+   "end": 929.6
+  },
+  {
+   "n": 168,
+   "speaker": "Sara",
+   "en": "Le plus-que-parfait sert à dire ce qui s'était passé avant le passé.",
+   "ar": "الماضي الأسبق بيتستخدم عشان نقول اللي كان حصل قبل الماضي.",
+   "start": 930.5,
+   "end": 935.9
+  },
+  {
+   "n": 169,
+   "speaker": "Karim",
+   "en": "Et dont remplace « de quelque chose » : le plat dont je parle.",
+   "ar": "و«dont» بتحل محل «عن حاجة»: «الأكلة اللي بتكلم عنها»، «الحاجة اللي محتاجها».",
+   "start": 936.8,
+   "end": 943.08
+  },
+  {
+   "n": 170,
+   "speaker": "Sara",
+   "en": "Trois exercices, maintenant, à voix haute, comme toujours.",
+   "ar": "تلات تمارين، دلوقتي، بصوت عالي، زي دايماً.",
+   "start": 943.98,
+   "end": 948.26
+  },
+  {
+   "n": 171,
+   "speaker": "Karim",
+   "en": "Premier exercice : « la robe a été repassée », au plus-que-parfait.",
+   "ar": "التمرين الأول: حوّلوا «الفستان اتكوى» للماضي الأسبق.",
+   "start": 949.16,
+   "end": 954.8
+  },
+  {
+   "n": 172,
+   "speaker": "Sara",
+   "en": "La réponse est : la robe avait été repassée.",
+   "ar": "الإجابة هي: «الفستان كان اتكوى».",
+   "start": 955.7,
+   "end": 960.1
+  },
+  {
+   "n": 173,
+   "speaker": "Karim",
+   "en": "Deuxième exercice : complétez « le discours ... j'ai besoin ».",
+   "ar": "التمرين التاني: كمّلوا «الكلمة ... محتاجها».",
+   "start": 961.0,
+   "end": 966.76
+  },
+  {
+   "n": 174,
+   "speaker": "Sara",
+   "en": "La réponse est : le discours dont j'ai besoin.",
+   "ar": "الإجابة هي: «الكلمة اللي محتاجها».",
+   "start": 967.66,
+   "end": 971.98
+  },
+  {
+   "n": 175,
+   "speaker": "Karim",
+   "en": "Troisième exercice : une chose que vous aviez préparée avant un événement.",
+   "ar": "التمرين التالت: قولوا حاجة كنتوا جهزتوها قبل مناسبة.",
+   "start": 972.88,
+   "end": 979.2
+  },
+  {
+   "n": 176,
+   "speaker": "Sara",
+   "en": "Par exemple : j'avais préparé les nappes avant l'arrivée des invités.",
+   "ar": "مثلاً: «كنت جهزت المفارش قبل ما المعزومين ييجوا».",
+   "start": 980.1,
+   "end": 985.54
+  },
+  {
+   "n": 177,
+   "speaker": "Karim",
+   "en": "Faites les trois lentement, et répétez-les demain.",
+   "ar": "اعملوا التلاتة بهدوء، وكرّروها بكره.",
+   "start": 986.44,
+   "end": 991.32
+  },
+  {
+   "n": 178,
+   "speaker": "Sara",
+   "en": "Ce soir, une mariée a pleuré deux fois, un père a lu son discours.",
+   "ar": "الليلة، عروسة عيّطت مرتين، وأب قرا كلمته مرة.",
+   "start": 992.22,
+   "end": 998.18
+  },
+  {
+   "n": 179,
+   "speaker": "Karim",
+   "en": "Et une cour prêtée par une voisine a sauvé la soirée.",
+   "ar": "وحوش اتعار من جارة أنقذ السهرة.",
+   "start": 999.08,
+   "end": 1003.76
+  },
+  {
+   "n": 180,
+   "speaker": "Sara",
+   "en": "Voilà l'histoire : des nappes, un discours, et quarante chaises.",
+   "ar": "دي حكاية الفرح ده: مفارش، وكلمة، وأربعين كرسي.",
+   "start": 1004.66,
+   "end": 1010.5
+  },
+  {
+   "n": 181,
+   "speaker": "Karim",
+   "en": "Maintenant, la révision. Dix phrases clés, et vous répétez après nous.",
+   "ar": "دلوقتي، المراجعة. عشر جمل أساسية، وتكرّروا ورانا.",
+   "start": 1011.4,
+   "end": 1017.32
+  },
+  {
+   "n": 182,
+   "speaker": "Sara",
+   "en": "Écoutez-les une fois, puis répétez-les à voix haute.",
+   "ar": "اسمعوهم مرة، وبعدين كرّروهم بصوت عالي.",
+   "start": 1018.22,
+   "end": 1022.54
+  },
+  {
+   "n": 183,
+   "speaker": "Sara",
+   "en": "La robe était prête depuis un mois, et sa mère l'avait déjà repassée.",
+   "ar": "«الفستان كان جاهز من شهر، وأمها كانت كوّتته خلاص».",
+   "start": 1023.44,
+   "end": 1029.0
+  },
+  {
+   "n": 184,
+   "speaker": "Karim",
+   "en": "Les plateaux avaient été préparés hier soir, et les verres ont été comptés ce matin.",
+   "ar": "«الصواني كانت اتجهزت إمبارح بالليل، والكوبايات اتعدّت الصبح».",
+   "start": 1029.9,
+   "end": 1036.74
+  },
+  {
+   "n": 185,
+   "speaker": "Nadia",
+   "en": "La salle avait été réservée pour cent quatre-vingts personnes.",
+   "ar": "«القاعة كانت محجوزة لمية وتمانين واحد».",
+   "start": 1037.64,
+   "end": 1042.52
+  },
+  {
+   "n": 186,
+   "speaker": "Sara",
+   "en": "Le plat dont je t'ai parlé est sur la table.",
+   "ar": "«الأكلة اللي كلمتك عنها على الترابيزة».",
+   "start": 1043.42,
+   "end": 1046.78
+  },
+  {
+   "n": 187,
+   "speaker": "Nadia",
+   "en": "Le discours avait été préparé par mon père, et il l'avait perdu.",
+   "ar": "«الكلمة كان أبويا حضّرها، وكان ضيّعها».",
+   "start": 1047.68,
+   "end": 1052.44
+  },
+  {
+   "n": 188,
+   "speaker": "Sara",
+   "en": "Le plus-que-parfait dit ce qui s'était passé avant le passé.",
+   "ar": "«الماضي الأسبق بيقول اللي كان حصل قبل الماضي».",
+   "start": 1053.34,
+   "end": 1058.82
+  },
+  {
+   "n": 189,
+   "speaker": "Karim",
+   "en": "Dont remplace « de quelque chose ».",
+   "ar": "«dont» بتحل محل «عن حاجة».",
+   "start": 1059.72,
+   "end": 1063.16
+  },
+  {
+   "n": 190,
+   "speaker": "Sara",
+   "en": "La solution dont on n'avait pas envie est souvent la meilleure.",
+   "ar": "«الحل اللي مكانش عاجبنا غالباً هو الأحسن».",
+   "start": 1064.06,
+   "end": 1068.54
+  },
+  {
+   "n": 191,
+   "speaker": "Sara",
+   "en": "Nous avons passé un mariage dans la cuisine, et appris le plus-que-parfait.",
+   "ar": "النهارده قضينا فرح في المطبخ، واتعلمنا الماضي الأسبق.",
+   "start": 1069.44,
+   "end": 1074.48
+  },
+  {
+   "n": 192,
+   "speaker": "Sara",
+   "en": "Dans le prochain épisode, un accident est évité de peu, sur la route.",
+   "ar": "في الحلقة الجاية، حادثة بتتجنب بالعافية، على الطريق.",
+   "start": 1075.38,
+   "end": 1081.1
+  },
+  {
+   "n": 193,
+   "speaker": "Sara",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "البودكاست ده جزء من رحلتكم في الفرنساوي مع فيديوهاتكم اليومية.",
+   "start": 1082.0,
+   "end": 1087.48
+  },
+  {
+   "n": 194,
+   "speaker": "Sara",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "اتفرجوا على الفيديو كل يوم، احفظوا جملكم، واسمعوا البودكاست.",
+   "start": 1088.38,
+   "end": 1095.42
+  },
+  {
+   "n": 195,
+   "speaker": "Sara",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شويّة شويّة، يوم بعد يوم، هتتكلموا فرنساوي.",
+   "start": 1096.32,
+   "end": 1101.48
+  },
+  {
+   "n": 196,
+   "speaker": "Sara",
+   "en": "Merci d'avoir écouté Français Facile, niveau B1.",
+   "ar": "شكراً إنكم سمعتوا «فرنسي فاسيل»، المستوى B1.",
+   "start": 1102.38,
+   "end": 1106.74
+  },
+  {
+   "n": 197,
+   "speaker": "Sara",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "كمّلوا تمرين، وكمّلوا ابتسامة، وأشوفكم قريب.",
+   "start": 1107.64,
+   "end": 1112.68
+  },
+  {
+   "n": 198,
+   "speaker": "Sara",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "آخر مرة، شعارنا: اسمع، كرّر، احفظ.",
+   "start": 1113.58,
+   "end": 1119.54
+  },
+  {
+   "n": 199,
+   "speaker": "Sara",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "اسمع. كرّر. احفظ.",
+   "start": 1120.44,
+   "end": 1124.52
+  },
+  {
+   "n": 200,
+   "speaker": "Sara",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "لحد الحلقة الجاية على «فرنسي فاسيل».",
+   "start": 1125.42,
+   "end": 1128.1
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep04/lines/",
+  "ext": "mp3",
+  "count": 200,
+  "ver": "d50ed151",
+  "prefix": "fr-b1-ep04",
+  "bytes": 7729320
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "id": "fr-b1-ep04",
+ "order": 4,
+ "level": "B1",
+ "language": "fr",
+ "titleFr": "Le mariage de Nadia",
+ "titleAr": "فرح نادية",
+ "durationSeconds": 1128.1,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24866821,
+   "sha256": "c98895f63008c21c8dd79d5690fe32e4c0e92ff24ac04fca2bb0e5ff471b0974"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 20127871,
+   "sha256": "b1dfeacc32197a8be35f267327240141e0e2e8c8985e946a77bb3cc2d816c45d"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11893123,
+   "sha256": "b0165ed88f94fc5213994e5c6b2d2899e5be31f56aad042f1ab4d7b04aa6a6a8"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 200,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep04/lines/",
+  "ext": "mp3",
+  "count": 200,
+  "ver": "d50ed151",
+  "prefix": "fr-b1-ep04",
+  "bytes": 7729320
+ },
+ "arVtt": "ep04.ar.vtt",
+ "arVttBytes": 23111,
+ "arVttSha256": "d5025071e287768e14fadf93447fa9de6c3b1b59ae8f7f1897f252690c9c8c76",
+ "arabicLatinLines": []
+}
