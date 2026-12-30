@@ -1,0 +1,42 @@
+{
+ "id": "fr-b1-ep05",
+ "order": 5,
+ "level": "B1",
+ "language": "fr",
+ "titleFr": "L'accident évité",
+ "titleAr": "الحادثة اللي اتجنبت",
+ "durationSeconds": 1109.54,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 25220938,
+   "sha256": "8af489ea2fcd441f2be3cbc34773b92ce9dbafff792c42eb29a64029c10935aa"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 20062158,
+   "sha256": "51df581e18cfa4a5782e5b4b659d489b5157275929f9b98cfe9342fb0ceed8df"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11831583,
+   "sha256": "f4fc2ee17bb5266a583943dc88436474119d1416ebe830cc8b40144caaea44c2"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 200,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep05/lines/",
+  "ext": "mp3",
+  "count": 200,
+  "ver": "de302482",
+  "prefix": "fr-b1-ep05",
+  "bytes": 7580136
+ },
+ "arVtt": "ep05.ar.vtt",
+ "arVttBytes": 19332,
+ "arVttSha256": "db61208eb761635e7474b2aca123c3a223642ad651208f39a39d42eb1bb1f662",
+ "arabicLatinLines": []
+}

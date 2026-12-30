@@ -1,0 +1,1657 @@
+{
+ "id": "fr-b1-ep05",
+ "kind": "podcast",
+ "level": "B1",
+ "order": 5,
+ "titleEn": "L'accident évité",
+ "titleAr": "الحادثة اللي اتجنبت",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-rasalgethi-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1109.54,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep05/720.mp4",
+   "bytes": 25220938,
+   "producerVerified": false,
+   "sha256": "8af489ea2fcd441f2be3cbc34773b92ce9dbafff792c42eb29a64029c10935aa"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep05/480.mp4",
+   "bytes": 20062158,
+   "producerVerified": false,
+   "sha256": "51df581e18cfa4a5782e5b4b659d489b5157275929f9b98cfe9342fb0ceed8df"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep05/240.mp4",
+   "bytes": 11831583,
+   "producerVerified": false,
+   "sha256": "f4fc2ee17bb5266a583943dc88436474119d1416ebe830cc8b40144caaea44c2"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "ep05.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Sara",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بيكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.92
+  },
+  {
+   "n": 2,
+   "speaker": "Sara",
+   "en": "C'est le niveau B1, épisode cinq.",
+   "ar": "ده المستوى B1، الحلقة الخامسة.",
+   "start": 7.82,
+   "end": 11.1
+  },
+  {
+   "n": 3,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, nous prenons la route, et il se passe presque un accident.",
+   "ar": "النهارده هنمشي على الطريق، وقربت تحصل حادثة.",
+   "start": 12.0,
+   "end": 17.2
+  },
+  {
+   "n": 4,
+   "speaker": "Sara",
+   "en": "Presque, parce que quelqu'un a freiné à temps.",
+   "ar": "قربت، لأن حد فرمل في الوقت.",
+   "start": 18.1,
+   "end": 21.98
+  },
+  {
+   "n": 5,
+   "speaker": "Sara",
+   "en": "Nous allons voir deux choses : la voix passive, et le regret avec j'aurais dû.",
+   "ar": "هنشوف حاجتين: المبني للمجهول، والندم بـ «كان لازم».",
+   "start": 22.88,
+   "end": 30.2
+  },
+  {
+   "n": 6,
+   "speaker": "Sara",
+   "en": "La voix passive, c'est quand on parle de la chose, et pas de la personne.",
+   "ar": "المبني للمجهول لما نتكلم عن الحاجة، مش عن الشخص.",
+   "start": 31.1,
+   "end": 36.18
+  },
+  {
+   "n": 7,
+   "speaker": "Sara",
+   "en": "Le regret, c'est quand on sait, après, ce qu'on aurait dû faire.",
+   "ar": "الندم لما نعرف بعدين كان لازم نعمل إيه.",
+   "start": 37.08,
+   "end": 42.2
+  },
+  {
+   "n": 8,
+   "speaker": "Sara",
+   "en": "Écoutez la conversation, puis écoutez encore, et répétez les phrases utiles.",
+   "ar": "اسمعوا الحوار، وبعدين اسمعوه تاني، وكرّروا الجمل المفيدة.",
+   "start": 43.1,
+   "end": 49.06
+  },
+  {
+   "n": 9,
+   "speaker": "Sara",
+   "en": "Les mots de cet épisode : route, frein, pneu, constat, garage.",
+   "ar": "كلمات الحلقة: الطريق، الفرامل، الكاوتش، المحضر، الورشة.",
+   "start": 49.96,
+   "end": 58.2
+  },
+  {
+   "n": 10,
+   "speaker": "Sara",
+   "en": "Omar part en voyage avec sa sœur, et il est un peu pressé.",
+   "ar": "عمر مسافر مع أخته، وهو مستعجل شويّة.",
+   "start": 59.1,
+   "end": 63.38
+  },
+  {
+   "n": 11,
+   "speaker": "Sara",
+   "en": "Vous êtes prêts ? Commençons.",
+   "ar": "جاهزين؟ يلا نبدأ.",
+   "start": 64.28,
+   "end": 66.64
+  },
+  {
+   "n": 12,
+   "speaker": "Omar",
+   "en": "Le départ est à sept heures, et il est déjà sept heures et quart.",
+   "ar": "التحرك الساعة سبعة، ودلوقتي سبعة وربع.",
+   "start": 67.54,
+   "end": 72.1
+  },
+  {
+   "n": 13,
+   "speaker": "Sara",
+   "en": "On ne peut pas partir sans vérifier la voiture, et tu le sais.",
+   "ar": "مش ممكن نمشي من غير ما نتأكد من العربية، وانت عارف.",
+   "start": 73.0,
+   "end": 77.16
+  },
+  {
+   "n": 14,
+   "speaker": "Omar",
+   "en": "La voiture a été vérifiée la semaine dernière, au garage.",
+   "ar": "العربية اتفحصت الأسبوع اللي فات، في الورشة.",
+   "start": 78.06,
+   "end": 82.3
+  },
+  {
+   "n": 15,
+   "speaker": "Sara",
+   "en": "Vérifiée par qui ? Parce que moi, je vois un pneu presque plat.",
+   "ar": "اتفحصت مين؟ لأني أنا شايفة كاوتش تقريباً نام.",
+   "start": 83.2,
+   "end": 88.0
+  },
+  {
+   "n": 16,
+   "speaker": "Omar",
+   "en": "Il n'est pas plat, il est seulement un peu mou, et un pneu mou chauffe sur la route.",
+   "ar": "مش نام، هو بس طري شويّة.",
+   "start": 88.9,
+   "end": 94.9
+  },
+  {
+   "n": 17,
+   "speaker": "Sara",
+   "en": "Un pneu mou, c'est un pneu qui sera changé sur la route.",
+   "ar": "الكاوتش الطري ده كاوتش هيتغير على الطريق.",
+   "start": 95.8,
+   "end": 100.24
+  },
+  {
+   "n": 18,
+   "speaker": "Omar",
+   "en": "Bon. La pression a été contrôlée hier soir à la station, mais peut-être mal, et personne ne l'a noté.",
+   "ar": "طيب. الضغط اتظبط امبارح بالليل، بس يمكن غلط.",
+   "start": 101.14,
+   "end": 110.54
+  },
+  {
+   "n": 19,
+   "speaker": "Sara",
+   "en": "Peut-être. Et un pneu mal gonflé, ça freine moins bien.",
+   "ar": "يمكن. والكاوتش اللي ضغطه غلط بيفرمل أقل.",
+   "start": 111.44,
+   "end": 115.64
+  },
+  {
+   "n": 20,
+   "speaker": "Omar",
+   "en": "Tu exagères. On a deux cents kilomètres, la route est bonne, et je connais le chemin par cœur.",
+   "ar": "انتي بتبالغي. عندنا ميتين كيلو، والطريق كويس.",
+   "start": 116.54,
+   "end": 123.26
+  },
+  {
+   "n": 21,
+   "speaker": "Sara",
+   "en": "Deux cents kilomètres, et un rendez-vous que tu ne veux pas manquer.",
+   "ar": "ميتين كيلو، وميعاد مش عايز يتفوّت.",
+   "start": 124.16,
+   "end": 128.64
+  },
+  {
+   "n": 22,
+   "speaker": "Omar",
+   "en": "C'est un entretien d'embauche, le troisième en deux mois, et le seul qui m'intéresse vraiment.",
+   "ar": "ده انترفيو شغل. التالت في شهرين.",
+   "start": 129.54,
+   "end": 135.86
+  },
+  {
+   "n": 23,
+   "speaker": "Sara",
+   "en": "Alors on vérifie tout, et on part tranquilles.",
+   "ar": "يبقى نتأكد من كل حاجة، ونمشي مرتاحين.",
+   "start": 136.76,
+   "end": 140.36
+  },
+  {
+   "n": 24,
+   "speaker": "Omar",
+   "en": "D'accord. Le pneu avant droit a été gonflé à la station d'à côté, par un employé très pressé.",
+   "ar": "ماشي. الكاوتش اليمين قدام اتنفخ في المحطة اللي جنبنا.",
+   "start": 141.26,
+   "end": 148.9
+  },
+  {
+   "n": 25,
+   "speaker": "Sara",
+   "en": "Et les freins ? Ils ont été regardés aussi ?",
+   "ar": "والفرامل؟ اتشافت هي كمان؟",
+   "start": 149.8,
+   "end": 152.8
+  },
+  {
+   "n": 26,
+   "speaker": "Omar",
+   "en": "Les freins ont été changés il y a six mois, avec les plaquettes.",
+   "ar": "الفرامل اتغيرت من ست شهور، مع التيل.",
+   "start": 153.7,
+   "end": 157.78
+  },
+  {
+   "n": 27,
+   "speaker": "Sara",
+   "en": "Six mois, c'est bien. Mais un frein, ça se sent, ça ne se devine pas.",
+   "ar": "ست شهور كويس. بس الفرامل بتتحس، مش بتتخمّن.",
+   "start": 158.68,
+   "end": 163.52
+  },
+  {
+   "n": 28,
+   "speaker": "Omar",
+   "en": "Tu veux conduire les dix premiers kilomètres ?",
+   "ar": "عايزة تسوقي أول عشرة كيلو؟",
+   "start": 164.42,
+   "end": 167.34
+  },
+  {
+   "n": 29,
+   "speaker": "Sara",
+   "en": "Non. Je veux que tu freines doucement, une fois, avant de partir.",
+   "ar": "لأ. عايزاك تفرمل بهدوء، مرة، قبل ما نتحرك.",
+   "start": 168.24,
+   "end": 172.76
+  },
+  {
+   "n": 30,
+   "speaker": "Omar",
+   "en": "Voilà. La pédale est un peu basse, mais elle répond, et on part dans deux minutes.",
+   "ar": "أهو. الدوّاسة واطية شويّة، بس بتستجيب.",
+   "start": 173.66,
+   "end": 180.1
+  },
+  {
+   "n": 31,
+   "speaker": "Sara",
+   "en": "Un peu basse. C'est noté, et on en parlera au retour.",
+   "ar": "واطية شويّة. خدت بالي، وهنتكلم في الرجوع.",
+   "start": 181.0,
+   "end": 185.56
+  },
+  {
+   "n": 32,
+   "speaker": "Omar",
+   "en": "Tu notes tout, comme toujours, même les choses que je dis pour rien.",
+   "ar": "انتي بتسجلي كل حاجة، زي العادة.",
+   "start": 186.46,
+   "end": 191.5
+  },
+  {
+   "n": 33,
+   "speaker": "Sara",
+   "en": "Je note parce que la mémoire arrange les choses.",
+   "ar": "بسجّل لأن الذاكرة بتظبط الحكاية على مزاجها.",
+   "start": 192.4,
+   "end": 196.36
+  },
+  {
+   "n": 34,
+   "speaker": "Omar",
+   "en": "Bon. On part. Mets ta ceinture, et ne touche pas à la radio.",
+   "ar": "طيب. يلا نمشي. اربطي الحزام، ومتلمسيش الراديو.",
+   "start": 197.26,
+   "end": 202.42
+  },
+  {
+   "n": 35,
+   "speaker": "Sara",
+   "en": "La ceinture est mise, et la radio est à moi.",
+   "ar": "الحزام مربوط، والراديو بتاعي.",
+   "start": 203.32,
+   "end": 206.64
+  },
+  {
+   "n": 36,
+   "speaker": "Omar",
+   "en": "Tu es impossible, mais tu es ma sœur, et c'est pour ça que je t'écoute.",
+   "ar": "انتي مستحيلة، بس انتي أختي.",
+   "start": 207.54,
+   "end": 212.42
+  },
+  {
+   "n": 37,
+   "speaker": "Sara",
+   "en": "C'est la seule raison pour laquelle je suis encore dans cette voiture.",
+   "ar": "ده السبب الوحيد إني لسه في العربية دي.",
+   "start": 213.32,
+   "end": 217.64
+  },
+  {
+   "n": 38,
+   "speaker": "Omar",
+   "en": "Regarde la route, elle est vide, et le ciel est clair.",
+   "ar": "بصي على الطريق، فاضي، والسماء صافية.",
+   "start": 218.54,
+   "end": 222.62
+  },
+  {
+   "n": 39,
+   "speaker": "Sara",
+   "en": "Une route vide, c'est une route où les gens roulent trop vite.",
+   "ar": "الطريق الفاضي ده طريق الناس بتمشي فيه بسرعة زيادة.",
+   "start": 223.52,
+   "end": 227.36
+  },
+  {
+   "n": 40,
+   "speaker": "Omar",
+   "en": "On est à quatre-vingts, et la limite est à quatre-vingt-dix, donc tout va bien.",
+   "ar": "احنا على تمانين، والحد تسعين.",
+   "start": 228.26,
+   "end": 233.66
+  },
+  {
+   "n": 41,
+   "speaker": "Sara",
+   "en": "Alors reste à quatre-vingts, et garde de la distance.",
+   "ar": "يبقى خليك تمانين، وسيب مسافة.",
+   "start": 234.56,
+   "end": 238.32
+  },
+  {
+   "n": 42,
+   "speaker": "Omar",
+   "en": "La distance est gardée, les essuie-glaces ont été vérifiés, et les phares aussi.",
+   "ar": "المسافة موجودة، والمساحات اتشافت.",
+   "start": 239.22,
+   "end": 245.34
+  },
+  {
+   "n": 43,
+   "speaker": "Sara",
+   "en": "Pourquoi les essuie-glaces ? Il ne pleut pas, et le ciel est bleu depuis ce matin.",
+   "ar": "ليه المساحات؟ مفيش مطر.",
+   "start": 246.24,
+   "end": 251.76
+  },
+  {
+   "n": 44,
+   "speaker": "Omar",
+   "en": "Parce qu'on ne sait jamais, et parce que ma sœur aime les listes.",
+   "ar": "لأننا مش عارفين، ولأن أختي بتحب القوايم.",
+   "start": 252.66,
+   "end": 257.18
+  },
+  {
+   "n": 45,
+   "speaker": "Sara",
+   "en": "Ta sœur aime surtout arriver entière, et avec les quatre roues.",
+   "ar": "أختك بتحب توصل سليمة، أكتر حاجة.",
+   "start": 258.08,
+   "end": 262.8
+  },
+  {
+   "n": 46,
+   "speaker": "Omar",
+   "en": "On arrive dans vingt minutes, et l'entretien est à dix heures.",
+   "ar": "هنوصل في عشرين دقيقة، والانترفيو الساعة عشرة.",
+   "start": 263.7,
+   "end": 267.98
+  },
+  {
+   "n": 47,
+   "speaker": "Sara",
+   "en": "Tu as le CV, les papiers, le numéro de téléphone, et l'adresse exacte ?",
+   "ar": "معاك السيرة، والأوراق، ورقم التليفون؟",
+   "start": 268.88,
+   "end": 275.64
+  },
+  {
+   "n": 48,
+   "speaker": "Omar",
+   "en": "Tout est dans la serviette, et la serviette est derrière, avec les papiers de la voiture.",
+   "ar": "كله في الشنطة، والشنطة ورا.",
+   "start": 276.54,
+   "end": 282.58
+  },
+  {
+   "n": 49,
+   "speaker": "Sara",
+   "en": "Alors tout va bien. Presque tout.",
+   "ar": "يبقى كله تمام. تقريباً كله.",
+   "start": 283.48,
+   "end": 287.16
+  },
+  {
+   "n": 50,
+   "speaker": "Omar",
+   "en": "Qu'est-ce qui manque encore ?",
+   "ar": "ناقص إيه كمان؟",
+   "start": 288.06,
+   "end": 289.86
+  },
+  {
+   "n": 51,
+   "speaker": "Sara",
+   "en": "Le pneu avant droit, qui a été gonflé un peu vite.",
+   "ar": "الكاوتش اليمين قدام، اللي اتنفخ بسرعة شويّة.",
+   "start": 290.76,
+   "end": 294.84
+  },
+  {
+   "n": 52,
+   "speaker": "Omar",
+   "en": "Voilà le carrefour. Deux voitures attendent, et une camionnette arrive.",
+   "ar": "أهو التقاطع. عربيتين مستنيين، وعربية نقل جاية.",
+   "start": 295.74,
+   "end": 301.06
+  },
+  {
+   "n": 53,
+   "speaker": "Sara",
+   "en": "Elle arrive vite. Ralentis maintenant, pas après.",
+   "ar": "جاية بسرعة. اهدي دلوقتي، مش بعدين.",
+   "start": 301.96,
+   "end": 305.96
+  },
+  {
+   "n": 54,
+   "speaker": "Omar",
+   "en": "Je ralentis. Le feu est vert pour nous, et la camionnette tourne.",
+   "ar": "بهدي. النور أخضر لينا، والعربية النقل بتحوّد.",
+   "start": 306.86,
+   "end": 312.34
+  },
+  {
+   "n": 55,
+   "speaker": "Sara",
+   "en": "Elle tourne sans clignotant, et elle coupe notre voie.",
+   "ar": "بتحوّد من غير إشارة، وبتقطع طريقنا.",
+   "start": 313.24,
+   "end": 316.92
+  },
+  {
+   "n": 56,
+   "speaker": "Omar",
+   "en": "Elle est trop près, et elle ne ralentit pas. Je freine.",
+   "ar": "قريبة أوي. بفرمل.",
+   "start": 317.82,
+   "end": 321.9
+  },
+  {
+   "n": 57,
+   "speaker": "Sara",
+   "en": "Freine fort, Omar. Maintenant.",
+   "ar": "افرمل جامد يا عمر. دلوقتي.",
+   "start": 322.8,
+   "end": 325.36
+  },
+  {
+   "n": 58,
+   "speaker": "Omar",
+   "en": "La voiture a été freinée au dernier moment, et elle s'est arrêtée.",
+   "ar": "العربية اتمسكت فرامل في آخر لحظة، ووقفت.",
+   "start": 326.26,
+   "end": 331.74
+  },
+  {
+   "n": 59,
+   "speaker": "Sara",
+   "en": "On est arrêtés. On est arrêtés, et personne n'est blessé. Respire.",
+   "ar": "احنا واقفين. احنا واقفين. خد نفس.",
+   "start": 332.64,
+   "end": 338.24
+  },
+  {
+   "n": 60,
+   "speaker": "Omar",
+   "en": "Il est passé à vingt centimètres. Vingt centimètres.",
+   "ar": "عدى على عشرين سنتي. عشرين سنتي.",
+   "start": 339.14,
+   "end": 342.94
+  },
+  {
+   "n": 61,
+   "speaker": "Sara",
+   "en": "Il est passé, et personne n'a été blessé, ni nous ni lui.",
+   "ar": "عدى، ومحدش اتجرح.",
+   "start": 343.84,
+   "end": 349.56
+  },
+  {
+   "n": 62,
+   "speaker": "Omar",
+   "en": "Ma main tremble, et je ne peux pas la poser sur le volant.",
+   "ar": "إيدي بترتعش، ومش قادر أحطها على الدركسيون.",
+   "start": 350.46,
+   "end": 354.58
+  },
+  {
+   "n": 63,
+   "speaker": "Sara",
+   "en": "Alors ne la pose pas. On reste là une minute, et on respire ensemble.",
+   "ar": "يبقى متحطهاش. هنقعد هنا دقيقة.",
+   "start": 355.48,
+   "end": 360.28
+  },
+  {
+   "n": 64,
+   "speaker": "Omar",
+   "en": "La camionnette s'est arrêtée plus loin, et le chauffeur descend.",
+   "ar": "العربية النقل وقفت بعيد، والسواق بينزل.",
+   "start": 361.18,
+   "end": 365.46
+  },
+  {
+   "n": 65,
+   "speaker": "Sara",
+   "en": "Il vient vers nous. Ne crie pas, et ne bouge pas.",
+   "ar": "جاي ناحيتنا. متزعقش، ومتتحركش.",
+   "start": 366.36,
+   "end": 370.48
+  },
+  {
+   "n": 66,
+   "speaker": "Omar",
+   "en": "Il n'a pas mis son clignotant, et il a tourné quand même. Tout le monde a vu.",
+   "ar": "محطش إشارة. كله شاف.",
+   "start": 371.38,
+   "end": 377.14
+  },
+  {
+   "n": 67,
+   "speaker": "Sara",
+   "en": "Tout le monde a vu, et personne ne l'a noté, sauf moi, et je note tout.",
+   "ar": "كله شاف، ومحدش سجّل.",
+   "start": 378.04,
+   "end": 384.76
+  },
+  {
+   "n": 68,
+   "speaker": "Omar",
+   "en": "Monsieur ! Vous avez coupé la route, et on a failli y rester.",
+   "ar": "يا بيه! انت قطعت الطريق، وكنا هنروح فيها.",
+   "start": 385.66,
+   "end": 390.74
+  },
+  {
+   "n": 69,
+   "speaker": "Mécanicien",
+   "en": "Je sais, et je suis désolé. J'ai été distrait par mon téléphone, et ce n'est pas une excuse.",
+   "ar": "عارف. أنا آسف. اتشغلت بالتليفون.",
+   "start": 391.64,
+   "end": 397.84
+  },
+  {
+   "n": 70,
+   "speaker": "Sara",
+   "en": "Un téléphone, au carrefour, avec une camionnette et deux voitures qui arrivent.",
+   "ar": "تليفون، عند التقاطع، وعربية نقل.",
+   "start": 398.74,
+   "end": 404.54
+  },
+  {
+   "n": 71,
+   "speaker": "Mécanicien",
+   "en": "Je n'ai pas vu le feu, et je ne l'ai pas vu parce que j'étais au téléphone. La faute est de mon côté.",
+   "ar": "أنا مشفتش النور. الغلط من ناحيتي.",
+   "start": 405.44,
+   "end": 411.64
+  },
+  {
+   "n": 72,
+   "speaker": "Omar",
+   "en": "La faute est de votre côté, et la peur est du nôtre.",
+   "ar": "الغلط من ناحيتك، والخوف من ناحيتنا.",
+   "start": 412.54,
+   "end": 417.1
+  },
+  {
+   "n": 73,
+   "speaker": "Sara",
+   "en": "On remplit un constat, tout de suite, et on note tout.",
+   "ar": "هنملا محضر، حالاً، وهنسجل كل حاجة.",
+   "start": 418.0,
+   "end": 422.32
+  },
+  {
+   "n": 74,
+   "speaker": "Mécanicien",
+   "en": "Le constat ? Il n'y a pas de dégâts, seulement la peur, et la peur ne se répare pas.",
+   "ar": "محضر؟ مفيش خساير، فيه خوف بس.",
+   "start": 423.22,
+   "end": 429.42
+  },
+  {
+   "n": 75,
+   "speaker": "Sara",
+   "en": "Un constat, c'est aussi pour la peur. Il faut le remplir.",
+   "ar": "المحضر للخوف كمان. لازم نملاه.",
+   "start": 430.32,
+   "end": 434.64
+  },
+  {
+   "n": 76,
+   "speaker": "Omar",
+   "en": "Le constat a été rempli sur le capot, avec le vent.",
+   "ar": "المحضر اتملا على الكبوت، مع الهوا.",
+   "start": 435.54,
+   "end": 439.58
+  },
+  {
+   "n": 77,
+   "speaker": "Sara",
+   "en": "Les deux voitures ont été photographiées, et les numéros notés.",
+   "ar": "العربيتين اتصوروا، والأرقام اتسجلت.",
+   "start": 440.48,
+   "end": 445.52
+  },
+  {
+   "n": 78,
+   "speaker": "Mécanicien",
+   "en": "Vous êtes très organisés, pour des gens qui ont eu peur.",
+   "ar": "انتم منظمين جداً، لناس خافوا.",
+   "start": 446.42,
+   "end": 450.22
+  },
+  {
+   "n": 79,
+   "speaker": "Sara",
+   "en": "On est organisés parce qu'on a eu peur.",
+   "ar": "احنا منظمين لأننا خفنا.",
+   "start": 451.12,
+   "end": 454.08
+  },
+  {
+   "n": 80,
+   "speaker": "Omar",
+   "en": "L'entretien est dans vingt minutes, et je ne peux plus conduire.",
+   "ar": "الانترفيو بعد عشرين دقيقة، ومش قادر أسوق.",
+   "start": 454.98,
+   "end": 459.26
+  },
+  {
+   "n": 81,
+   "speaker": "Sara",
+   "en": "Tu ne conduis plus, et ce n'est pas grave.",
+   "ar": "مش هتسوق تاني، وده مش مشكلة.",
+   "start": 460.16,
+   "end": 463.04
+  },
+  {
+   "n": 82,
+   "speaker": "Omar",
+   "en": "Ce n'est pas grave ? C'est mon troisième entretien, et le dernier était il y a un mois.",
+   "ar": "مش مشكلة؟ ده تالت انترفيو.",
+   "start": 463.94,
+   "end": 470.22
+  },
+  {
+   "n": 83,
+   "speaker": "Sara",
+   "en": "Je conduis, et on arrive à l'heure. Assieds-toi, mets ta ceinture, et respire.",
+   "ar": "أنا هسوق، وهنوصل. اقعد، وخد نفس.",
+   "start": 471.12,
+   "end": 477.16
+  },
+  {
+   "n": 84,
+   "speaker": "Omar",
+   "en": "J'aurais dû ralentir avant le carrefour.",
+   "ar": "كان لازم أهدي قبل التقاطع.",
+   "start": 478.06,
+   "end": 481.14
+  },
+  {
+   "n": 85,
+   "speaker": "Sara",
+   "en": "Tu as ralenti quand il fallait. C'est lui qui n'a pas regardé.",
+   "ar": "انت هديت في الوقت. هو اللي مغبّش.",
+   "start": 482.04,
+   "end": 486.48
+  },
+  {
+   "n": 86,
+   "speaker": "Omar",
+   "en": "J'aurais dû ralentir plus tôt, quand j'ai vu la camionnette.",
+   "ar": "كان لازم أهدي بدري، لما شفت النقل.",
+   "start": 487.38,
+   "end": 491.62
+  },
+  {
+   "n": 87,
+   "speaker": "Sara",
+   "en": "Peut-être. Et peut-être que ralentir plus tôt n'aurait rien changé.",
+   "ar": "يمكن. ويمكن لو هديت بدري مكانش هيفرق حاجة.",
+   "start": 492.52,
+   "end": 497.2
+  },
+  {
+   "n": 88,
+   "speaker": "Omar",
+   "en": "La pédale était basse. Je l'ai sentie, et je n'ai rien dit.",
+   "ar": "الدوّاسة كانت واطية. حسيت بيها، ومقولتش حاجة.",
+   "start": 498.1,
+   "end": 503.02
+  },
+  {
+   "n": 89,
+   "speaker": "Sara",
+   "en": "Tu l'as sentie ? Alors ce n'est pas fini.",
+   "ar": "حسيت بيها؟ يبقى الحكاية مش خلصت.",
+   "start": 503.92,
+   "end": 507.2
+  },
+  {
+   "n": 90,
+   "speaker": "Omar",
+   "en": "Qu'est-ce que tu veux dire ?",
+   "ar": "قصدك إيه؟",
+   "start": 508.1,
+   "end": 509.58
+  },
+  {
+   "n": 91,
+   "speaker": "Sara",
+   "en": "Je veux dire qu'on va au garage après l'entretien, et avant de rentrer.",
+   "ar": "قصدي إننا هنروح الورشة بعد الانترفيو.",
+   "start": 510.48,
+   "end": 515.36
+  },
+  {
+   "n": 92,
+   "speaker": "Omar",
+   "en": "Le garage, encore. Ma sœur et ses garages.",
+   "ar": "الورشة تاني. أختي والورش.",
+   "start": 516.26,
+   "end": 520.34
+  },
+  {
+   "n": 93,
+   "speaker": "Sara",
+   "en": "Ta sœur, et un pneu qui a été gonflé un peu vite, dans une station pressée.",
+   "ar": "أختك، وكاوتش اتنفخ بسرعة شويّة.",
+   "start": 521.24,
+   "end": 526.92
+  },
+  {
+   "n": 94,
+   "speaker": "Omar",
+   "en": "D'accord. Le garage, et la facture. Mais je conduis, après.",
+   "ar": "ماشي. الورشة. بس أنا هسوق، بعدين.",
+   "start": 527.82,
+   "end": 533.34
+  },
+  {
+   "n": 95,
+   "speaker": "Sara",
+   "en": "Le garage est au bout de la rue, et le mécanicien connaît mon père.",
+   "ar": "الورشة في آخر الشارع، والميكانيكي يعرف أبويا.",
+   "start": 534.24,
+   "end": 539.56
+  },
+  {
+   "n": 96,
+   "speaker": "Omar",
+   "en": "Tout le monde connaît ton père, et tout le monde lui doit quelque chose.",
+   "ar": "كل الناس تعرف أبويا.",
+   "start": 540.46,
+   "end": 545.38
+  },
+  {
+   "n": 97,
+   "speaker": "Sara",
+   "en": "C'est pratique, quelqu'un qui connaît ton père et qui ne te fait pas attendre.",
+   "ar": "ده مفيد، حد يعرف أبويا.",
+   "start": 546.28,
+   "end": 551.4
+  },
+  {
+   "n": 98,
+   "speaker": "Mécanicien",
+   "en": "Bonjour. Qu'est-ce qui se passe, avec cette voiture ?",
+   "ar": "أهلاً. فيه إيه في العربية دي؟",
+   "start": 552.3,
+   "end": 556.02
+  },
+  {
+   "n": 99,
+   "speaker": "Omar",
+   "en": "La pédale de frein est basse, elle a été dure aujourd'hui, et elle descend toute seule.",
+   "ar": "دوّاسة الفرامل واطية، وكانت تقيلة النهارده.",
+   "start": 556.92,
+   "end": 563.36
+  },
+  {
+   "n": 100,
+   "speaker": "Sara",
+   "en": "Et le pneu avant droit a été gonflé à la va-vite, sans manomètre.",
+   "ar": "والكاوتش اليمين قدام اتنفخ على السريع.",
+   "start": 564.26,
+   "end": 568.86
+  },
+  {
+   "n": 101,
+   "speaker": "Mécanicien",
+   "en": "Le pneu a été gonflé à combien, et avec quel appareil ?",
+   "ar": "الكاوتش اتنفخ على كام؟",
+   "start": 569.76,
+   "end": 573.88
+  },
+  {
+   "n": 102,
+   "speaker": "Omar",
+   "en": "Je ne sais pas. Le gonfleur de la station a été utilisé, et voilà.",
+   "ar": "مش عارف. ماكينة المحطة اتستخدمت، وخلاص.",
+   "start": 574.78,
+   "end": 580.06
+  },
+  {
+   "n": 103,
+   "speaker": "Mécanicien",
+   "en": "Un pneu, ça se gonfle à une pression précise, avec un manomètre, pas au hasard.",
+   "ar": "الكاوتش بيتنفخ على ضغط معيّن، مش عشوائي.",
+   "start": 580.96,
+   "end": 586.8
+  },
+  {
+   "n": 104,
+   "speaker": "Sara",
+   "en": "C'est exactement ce que je disais depuis le départ.",
+   "ar": "ده اللي كنت بقوله.",
+   "start": 587.7,
+   "end": 591.26
+  },
+  {
+   "n": 105,
+   "speaker": "Mécanicien",
+   "en": "Et la pédale ? Elle a été purgée quand ?",
+   "ar": "والدوّاسة؟ اتعصرت هوا امتى؟",
+   "start": 592.16,
+   "end": 595.2
+  },
+  {
+   "n": 106,
+   "speaker": "Omar",
+   "en": "Purgée ? Je ne sais pas ce que ça veut dire, et personne ne me l'a jamais expliqué.",
+   "ar": "اتعصرت؟ مش عارف يعني إيه.",
+   "start": 596.1,
+   "end": 601.7
+  },
+  {
+   "n": 107,
+   "speaker": "Mécanicien",
+   "en": "Le liquide de frein a été changé, ou il ne l'a pas été ?",
+   "ar": "زيت الفرامل اتغير، ولا مااتغيرش؟",
+   "start": 602.6,
+   "end": 606.76
+  },
+  {
+   "n": 108,
+   "speaker": "Omar",
+   "en": "Les plaquettes ont été changées il y a six mois. Le liquide, je ne sais pas.",
+   "ar": "التيل اتغير من ست شهور. الزيت، مش عارف.",
+   "start": 607.66,
+   "end": 612.94
+  },
+  {
+   "n": 109,
+   "speaker": "Mécanicien",
+   "en": "Voilà le problème. Les plaquettes sont neuves, le liquide est vieux, et personne n'a fait le lien.",
+   "ar": "أهي المشكلة. التيل جديد، والزيت قديم.",
+   "start": 613.84,
+   "end": 621.12
+  },
+  {
+   "n": 110,
+   "speaker": "Sara",
+   "en": "Et un liquide vieux, ça freine moins bien ?",
+   "ar": "والزيت القديم بيفرمل أقل؟",
+   "start": 622.02,
+   "end": 624.66
+  },
+  {
+   "n": 111,
+   "speaker": "Mécanicien",
+   "en": "Un liquide vieux prend de l'eau, il perd sa force, et la pédale descend toute seule.",
+   "ar": "الزيت القديم بياخد ماية، وبيضعف.",
+   "start": 625.56,
+   "end": 631.56
+  },
+  {
+   "n": 112,
+   "speaker": "Omar",
+   "en": "Alors la voiture n'a pas été bien entretenue.",
+   "ar": "يبقى العربية مااتصانتش كويس.",
+   "start": 632.46,
+   "end": 636.78
+  },
+  {
+   "n": 113,
+   "speaker": "Mécanicien",
+   "en": "La voiture a été entretenue, mais à moitié, et à moitié, ce n'est pas la même chose.",
+   "ar": "العربية اتصانت، بس نص صيانة. ده مش نفس الحاجة.",
+   "start": 637.68,
+   "end": 644.36
+  },
+  {
+   "n": 114,
+   "speaker": "Sara",
+   "en": "À moitié, c'est ce qui coûte le plus cher, et le plus vite.",
+   "ar": "نص صيانة، ده اللي بيكلّف أغلى.",
+   "start": 645.26,
+   "end": 649.78
+  },
+  {
+   "n": 115,
+   "speaker": "Mécanicien",
+   "en": "Le liquide sera changé aujourd'hui, le pneu sera gonflé correctement, et tout sera noté sur la facture.",
+   "ar": "الزيت هيتغير النهارده، والكاوتش هيتنفخ صح.",
+   "start": 650.68,
+   "end": 659.16
+  },
+  {
+   "n": 116,
+   "speaker": "Omar",
+   "en": "Combien de temps, et combien ça va coûter ?",
+   "ar": "وقت قد إيه؟",
+   "start": 660.06,
+   "end": 663.18
+  },
+  {
+   "n": 117,
+   "speaker": "Mécanicien",
+   "en": "Une heure, et vous repartez tranquilles, avec une facture et une leçon.",
+   "ar": "ساعة، وهتمشوا مرتاحين.",
+   "start": 664.08,
+   "end": 669.76
+  },
+  {
+   "n": 118,
+   "speaker": "Sara",
+   "en": "Une heure, on l'a. On n'a plus de rendez-vous pressé, et on n'a plus rien à perdre.",
+   "ar": "ساعة، عندنا. مبقاش عندنا ميعاد مستعجل.",
+   "start": 670.66,
+   "end": 676.82
+  },
+  {
+   "n": 119,
+   "speaker": "Omar",
+   "en": "L'entretien a été annulé. J'ai appelé, j'ai dit la vérité, et ils ont compris.",
+   "ar": "الانترفيو اتلغى. اتصلت، وقولت الحقيقة.",
+   "start": 677.72,
+   "end": 684.64
+  },
+  {
+   "n": 120,
+   "speaker": "Sara",
+   "en": "Tu as dit quoi, exactement ?",
+   "ar": "قولت إيه بالظبط؟",
+   "start": 685.54,
+   "end": 687.94
+  },
+  {
+   "n": 121,
+   "speaker": "Omar",
+   "en": "Que j'avais eu peur sur la route, et que je ne pouvais pas venir comme ça.",
+   "ar": "إني خفت على الطريق، ومش قادر أجي كده.",
+   "start": 688.84,
+   "end": 693.68
+  },
+  {
+   "n": 122,
+   "speaker": "Sara",
+   "en": "Et ils ont dit quoi, exactement ?",
+   "ar": "وهما قالوا إيه؟",
+   "start": 694.58,
+   "end": 697.22
+  },
+  {
+   "n": 123,
+   "speaker": "Omar",
+   "en": "Ils ont dit que la peur est une bonne raison, et que l'entretien sera refait.",
+   "ar": "قالوا إن الخوف سبب كويس، والانترفيو هيتعاد.",
+   "start": 698.12,
+   "end": 703.76
+  },
+  {
+   "n": 124,
+   "speaker": "Sara",
+   "en": "Voilà. Une chose a été perdue, et une autre a été gagnée.",
+   "ar": "أهو. حاجة اتخسرت، وحاجة اتكسبت.",
+   "start": 704.66,
+   "end": 709.66
+  },
+  {
+   "n": 125,
+   "speaker": "Omar",
+   "en": "J'aurais dû vérifier le liquide de frein il y a six mois.",
+   "ar": "كان لازم أتأكد من زيت الفرامل من ست شهور.",
+   "start": 710.56,
+   "end": 714.44
+  },
+  {
+   "n": 126,
+   "speaker": "Sara",
+   "en": "Tu ne savais pas. Personne ne vérifie ce qu'on ne lui a pas dit.",
+   "ar": "مكنتش عارف. محدش بيتأكد من حاجة محدش قالهاله.",
+   "start": 715.34,
+   "end": 720.46
+  },
+  {
+   "n": 127,
+   "speaker": "Mécanicien",
+   "en": "Maintenant, il le sait. Et il ne l'oubliera pas.",
+   "ar": "دلوقتي عرف. ومش هينسى.",
+   "start": 721.36,
+   "end": 725.28
+  },
+  {
+   "n": 128,
+   "speaker": "Omar",
+   "en": "C'est vrai. La prochaine fois, je demanderai la liste complète, et je la garderai.",
+   "ar": "صح. المرة الجاية، هطلب القايمة كاملة.",
+   "start": 726.18,
+   "end": 731.86
+  },
+  {
+   "n": 129,
+   "speaker": "Sara",
+   "en": "La liste complète, et le nom de celui qui l'a faite.",
+   "ar": "القايمة كاملة، واسم اللي عملها.",
+   "start": 732.76,
+   "end": 737.2
+  },
+  {
+   "n": 130,
+   "speaker": "Mécanicien",
+   "en": "Vous êtes une famille prudente, et ce n'est pas si courant. C'est bien.",
+   "ar": "انتم عيلة حريصة. ده كويس.",
+   "start": 738.1,
+   "end": 742.38
+  },
+  {
+   "n": 131,
+   "speaker": "Omar",
+   "en": "Prudente depuis une heure, seulement, et par la force des choses.",
+   "ar": "حريصة من ساعة، بس.",
+   "start": 743.28,
+   "end": 747.64
+  },
+  {
+   "n": 132,
+   "speaker": "Sara",
+   "en": "Une heure, c'est un bon début, et un début suffit pour commencer.",
+   "ar": "ساعة، دي بداية كويسة.",
+   "start": 748.54,
+   "end": 753.5
+  },
+  {
+   "n": 133,
+   "speaker": "Mécanicien",
+   "en": "La voiture sera prête à midi. Asseyez-vous, il y a du café.",
+   "ar": "العربية هتكون جاهزة الضهر. اقعدوا، فيه قهوة.",
+   "start": 754.4,
+   "end": 759.56
+  },
+  {
+   "n": 134,
+   "speaker": "Omar",
+   "en": "Du café, une leçon, et une voiture qui freine. La journée n'est pas perdue.",
+   "ar": "قهوة، ودرس. اليوم مش ضايع.",
+   "start": 760.46,
+   "end": 767.06
+  },
+  {
+   "n": 135,
+   "speaker": "Sara",
+   "en": "À midi, la voiture est sortie du garage, et elle freine autrement.",
+   "ar": "الضهر، العربية خرجت من الورشة، وبتفرمل بشكل تاني.",
+   "start": 767.96,
+   "end": 773.52
+  },
+  {
+   "n": 136,
+   "speaker": "Omar",
+   "en": "La pédale est haute, et elle répond tout de suite.",
+   "ar": "الدوّاسة عالية، وبتستجيب على طول.",
+   "start": 774.42,
+   "end": 777.66
+  },
+  {
+   "n": 137,
+   "speaker": "Sara",
+   "en": "Le pneu a été gonflé à la bonne pression, et la direction est plus légère.",
+   "ar": "الكاوتش اتنفخ على الضغط الصح، والدركسيون بقى أخف.",
+   "start": 778.56,
+   "end": 785.08
+  },
+  {
+   "n": 138,
+   "speaker": "Omar",
+   "en": "Tout a été vérifié cette fois, et c'est écrit noir sur blanc.",
+   "ar": "كله اتشيك المرة دي.",
+   "start": 785.98,
+   "end": 790.46
+  },
+  {
+   "n": 139,
+   "speaker": "Sara",
+   "en": "Tout a été vérifié, et c'est écrit sur la facture.",
+   "ar": "كله اتشيك، ومكتوب في الفاتورة.",
+   "start": 791.36,
+   "end": 795.12
+  },
+  {
+   "n": 140,
+   "speaker": "Omar",
+   "en": "La facture, encore. Tu gardes tout, même les tickets de parking.",
+   "ar": "الفاتورة كمان. انتي بتحفظي كل حاجة.",
+   "start": 796.02,
+   "end": 801.42
+  },
+  {
+   "n": 141,
+   "speaker": "Sara",
+   "en": "Je garde tout, parce qu'un jour on me demandera.",
+   "ar": "بحفظ كل حاجة، لأن يوم من الأيام حد هيسألني.",
+   "start": 802.32,
+   "end": 806.0
+  },
+  {
+   "n": 142,
+   "speaker": "Omar",
+   "en": "On repart, et la route est la même, avec le même carrefour au bout.",
+   "ar": "هنمشي تاني، والطريق هو هو.",
+   "start": 806.9,
+   "end": 812.22
+  },
+  {
+   "n": 143,
+   "speaker": "Sara",
+   "en": "La route est la même, et le carrefour est le même.",
+   "ar": "الطريق هو هو، والتقاطع هو هو.",
+   "start": 813.12,
+   "end": 817.64
+  },
+  {
+   "n": 144,
+   "speaker": "Omar",
+   "en": "Le carrefour. Je le vois, et je ralentis déjà.",
+   "ar": "التقاطع. شايفه، وبه دي أصلاً.",
+   "start": 818.54,
+   "end": 822.82
+  },
+  {
+   "n": 145,
+   "speaker": "Sara",
+   "en": "Tu ralentis avant, cette fois, et tu regardes deux fois.",
+   "ar": "انت هديت قبل، المرة دي.",
+   "start": 823.72,
+   "end": 828.28
+  },
+  {
+   "n": 146,
+   "speaker": "Omar",
+   "en": "J'aurais dû faire ça hier, et je le savais hier soir.",
+   "ar": "كان لازم أعمل كده امبارح.",
+   "start": 829.18,
+   "end": 833.54
+  },
+  {
+   "n": 147,
+   "speaker": "Sara",
+   "en": "Hier est passé. Aujourd'hui, tu l'as fait.",
+   "ar": "امبارح عدى. النهارده، انت عملتها.",
+   "start": 834.44,
+   "end": 838.48
+  },
+  {
+   "n": 148,
+   "speaker": "Omar",
+   "en": "La camionnette n'est plus là, et le feu est rouge.",
+   "ar": "النقل مش موجود، والنور أحمر.",
+   "start": 839.38,
+   "end": 843.42
+  },
+  {
+   "n": 149,
+   "speaker": "Sara",
+   "en": "Un feu rouge, c'est un bon moment pour parler de grammaire.",
+   "ar": "النور الأحمر وقت كويس نتكلم في القواعد.",
+   "start": 844.32,
+   "end": 848.12
+  },
+  {
+   "n": 150,
+   "speaker": "Omar",
+   "en": "Bien sûr. Ma sœur et la grammaire, au feu rouge, comme dans un film.",
+   "ar": "أكيد. أختي والقواعد، عند النور الأحمر.",
+   "start": 849.02,
+   "end": 854.54
+  },
+  {
+   "n": 151,
+   "speaker": "Sara",
+   "en": "La voix passive, d'abord. On prend le verbe, et on met la chose devant.",
+   "ar": "المبني للمجهول الأول. بناخد الفعل، ونحط الحاجة قدام.",
+   "start": 855.44,
+   "end": 861.24
+  },
+  {
+   "n": 152,
+   "speaker": "Omar",
+   "en": "La voiture a été freinée. La chose est devant.",
+   "ar": "العربية اتمسكت فرامل. الحاجة قدام.",
+   "start": 862.14,
+   "end": 866.7
+  },
+  {
+   "n": 153,
+   "speaker": "Sara",
+   "en": "Exactement. Et on ajoute par quelqu'un, seulement si c'est utile.",
+   "ar": "بالظبط. وبنضيف «بواسطة حد»، بس لو مفيد.",
+   "start": 867.6,
+   "end": 873.12
+  },
+  {
+   "n": 154,
+   "speaker": "Omar",
+   "en": "Le constat a été rempli par nous, sur le capot.",
+   "ar": "المحضر اتملا بينا، على الكبوت.",
+   "start": 874.02,
+   "end": 878.7
+  },
+  {
+   "n": 155,
+   "speaker": "Sara",
+   "en": "Le pneu a été gonflé par un employé pressé.",
+   "ar": "الكاوتش اتنفخ بواسطة عامل مستعجل.",
+   "start": 879.6,
+   "end": 883.24
+  },
+  {
+   "n": 156,
+   "speaker": "Omar",
+   "en": "Et le liquide de frein n'a pas été changé.",
+   "ar": "وزيت الفرامل مااتغيرش.",
+   "start": 884.14,
+   "end": 887.58
+  },
+  {
+   "n": 157,
+   "speaker": "Sara",
+   "en": "La phrase négative à la voix passive, très bien.",
+   "ar": "الجملة المنفية في المبني للمجهول، ممتاز.",
+   "start": 888.48,
+   "end": 892.84
+  },
+  {
+   "n": 158,
+   "speaker": "Omar",
+   "en": "Alors, quand est-ce qu'on utilise l'actif ?",
+   "ar": "طيب، امتى نستخدم المعلوم؟",
+   "start": 893.74,
+   "end": 896.74
+  },
+  {
+   "n": 159,
+   "speaker": "Sara",
+   "en": "Quand la personne compte plus que la chose.",
+   "ar": "لما الشخص يبقى أهم من الحاجة.",
+   "start": 897.64,
+   "end": 900.76
+  },
+  {
+   "n": 160,
+   "speaker": "Omar",
+   "en": "Le chauffeur a coupé la route. Actif, et c'est lui qui compte.",
+   "ar": "السواق قطع الطريق. معلوم، وهو الأهم.",
+   "start": 901.66,
+   "end": 907.58
+  },
+  {
+   "n": 161,
+   "speaker": "Sara",
+   "en": "Et le regret, maintenant. J'aurais dû, plus l'infinitif.",
+   "ar": "والندم دلوقتي. «كان لازم»، وبعدها المصدر.",
+   "start": 908.48,
+   "end": 913.32
+  },
+  {
+   "n": 162,
+   "speaker": "Omar",
+   "en": "J'aurais dû vérifier le liquide.",
+   "ar": "كان لازم أتأكد من الزيت.",
+   "start": 914.22,
+   "end": 916.5
+  },
+  {
+   "n": 163,
+   "speaker": "Sara",
+   "en": "J'aurais dû écouter ma sœur.",
+   "ar": "كان لازم أسمع كلام أختي.",
+   "start": 917.4,
+   "end": 919.96
+  },
+  {
+   "n": 164,
+   "speaker": "Omar",
+   "en": "Ça, tu le dis souvent ?",
+   "ar": "ده بتقوليه كتير؟",
+   "start": 920.86,
+   "end": 923.1
+  },
+  {
+   "n": 165,
+   "speaker": "Sara",
+   "en": "Seulement quand j'ai raison, et j'ai raison souvent.",
+   "ar": "بس لما أكون صح، وأنا صح كتير.",
+   "start": 924.0,
+   "end": 927.32
+  },
+  {
+   "n": 166,
+   "speaker": "Omar",
+   "en": "Et j'aurais dû, c'est pour le passé seulement ?",
+   "ar": "و«كان لازم» للماضي بس؟",
+   "start": 928.22,
+   "end": 931.42
+  },
+  {
+   "n": 167,
+   "speaker": "Sara",
+   "en": "Pour le passé, oui. Pour le présent, on dit je devrais.",
+   "ar": "للماضي، أيوه. للحاضر، بنقول «المفروض».",
+   "start": 932.32,
+   "end": 937.16
+  },
+  {
+   "n": 168,
+   "speaker": "Omar",
+   "en": "Je devrais écouter ma sœur. Voilà une phrase utile.",
+   "ar": "المفروض أسمع كلام أختي. دي جملة مفيدة.",
+   "start": 938.06,
+   "end": 942.38
+  },
+  {
+   "n": 169,
+   "speaker": "Sara",
+   "en": "Tu l'as dite sans rire, et je suis fière de toi.",
+   "ar": "قولتها من غير ضحك، وأنا فخورة بيك.",
+   "start": 943.28,
+   "end": 946.92
+  },
+  {
+   "n": 170,
+   "speaker": "Omar",
+   "en": "Le feu est vert. On avance doucement, et on regarde à droite.",
+   "ar": "النور أخضر. هنتحرك بهدوء، ونبص يمين.",
+   "start": 947.82,
+   "end": 953.42
+  },
+  {
+   "n": 171,
+   "speaker": "Sara",
+   "en": "À droite, à gauche, et encore à droite. C'est la règle.",
+   "ar": "يمين، شمال، ويمين تاني. ده القانون.",
+   "start": 954.32,
+   "end": 958.68
+  },
+  {
+   "n": 172,
+   "speaker": "Omar",
+   "en": "La règle a été apprise aujourd'hui, à mes frais.",
+   "ar": "القانون اتعلم النهارده، على حسابي.",
+   "start": 959.58,
+   "end": 963.82
+  },
+  {
+   "n": 173,
+   "speaker": "Sara",
+   "en": "À tes frais, mais pas à tes os. C'est une bonne journée.",
+   "ar": "على حسابك، بس مش على عضمك. ده يوم كويس.",
+   "start": 964.72,
+   "end": 969.08
+  },
+  {
+   "n": 174,
+   "speaker": "Omar",
+   "en": "Une très bonne journée, même.",
+   "ar": "يوم كويس جداً، كمان.",
+   "start": 969.98,
+   "end": 972.3
+  },
+  {
+   "n": 175,
+   "speaker": "Sara",
+   "en": "Raconte-moi la fin, pour ceux qui écoutent.",
+   "ar": "احكيلي الآخر، للناس اللي بتسمع.",
+   "start": 973.2,
+   "end": 976.08
+  },
+  {
+   "n": 176,
+   "speaker": "Omar",
+   "en": "On est arrivés, et l'entretien a été refait le lendemain.",
+   "ar": "وصلنا، والانترفيو اتعاد تاني يوم.",
+   "start": 976.98,
+   "end": 981.54
+  },
+  {
+   "n": 177,
+   "speaker": "Sara",
+   "en": "Et le travail ?",
+   "ar": "والشغل؟",
+   "start": 982.44,
+   "end": 983.96
+  },
+  {
+   "n": 178,
+   "speaker": "Omar",
+   "en": "Le travail a été donné à quelqu'un d'autre. Mais la voiture est réparée.",
+   "ar": "الشغل ادّوه لحد تاني. بس العربية اتصلحت.",
+   "start": 984.86,
+   "end": 990.5
+  },
+  {
+   "n": 179,
+   "speaker": "Sara",
+   "en": "Alors la leçon a coûté un travail, et elle a sauvé une vie.",
+   "ar": "يبقى الدرس كلّف شغل، وأنقذ حياة.",
+   "start": 991.4,
+   "end": 996.8
+  },
+  {
+   "n": 180,
+   "speaker": "Omar",
+   "en": "Peut-être la mienne, et je ne l'oublierai pas.",
+   "ar": "يمكن حياتي أنا.",
+   "start": 997.7,
+   "end": 1000.94
+  },
+  {
+   "n": 181,
+   "speaker": "Sara",
+   "en": "La voiture a été freinée au dernier moment.",
+   "ar": "العربية اتمسكت فرامل في آخر لحظة.",
+   "start": 1001.84,
+   "end": 1005.6
+  },
+  {
+   "n": 182,
+   "speaker": "Sara",
+   "en": "Le constat a été rempli sur le capot.",
+   "ar": "المحضر اتملا على الكبوت.",
+   "start": 1006.5,
+   "end": 1010.06
+  },
+  {
+   "n": 183,
+   "speaker": "Sara",
+   "en": "Le pneu a été gonflé à la bonne pression.",
+   "ar": "الكاوتش اتنفخ على الضغط الصح.",
+   "start": 1010.96,
+   "end": 1014.8
+  },
+  {
+   "n": 184,
+   "speaker": "Sara",
+   "en": "Le liquide de frein n'a pas été changé.",
+   "ar": "زيت الفرامل مااتغيرش.",
+   "start": 1015.7,
+   "end": 1018.86
+  },
+  {
+   "n": 185,
+   "speaker": "Sara",
+   "en": "Le chauffeur a coupé la route.",
+   "ar": "السواق قطع الطريق.",
+   "start": 1019.76,
+   "end": 1022.64
+  },
+  {
+   "n": 186,
+   "speaker": "Sara",
+   "en": "J'aurais dû vérifier avant de partir.",
+   "ar": "كان لازم أتأكد قبل ما أمشي.",
+   "start": 1023.54,
+   "end": 1026.66
+  },
+  {
+   "n": 187,
+   "speaker": "Sara",
+   "en": "J'aurais dû ralentir plus tôt.",
+   "ar": "كان لازم أهدي بدري.",
+   "start": 1027.56,
+   "end": 1030.08
+  },
+  {
+   "n": 188,
+   "speaker": "Sara",
+   "en": "À la voix passive, la chose est devant, et la personne passe derrière.",
+   "ar": "في المبني للمجهول، الحاجة قدام، والشخص بيروح ورا.",
+   "start": 1030.98,
+   "end": 1036.46
+  },
+  {
+   "n": 189,
+   "speaker": "Sara",
+   "en": "Avec j'aurais dû, on parle d'un passé qu'on ne peut plus changer.",
+   "ar": "بـ «كان لازم»، بنتكلم عن ماضي مش ممكن يتغير.",
+   "start": 1037.36,
+   "end": 1041.92
+  },
+  {
+   "n": 190,
+   "speaker": "Sara",
+   "en": "Un pneu se gonfle à une pression précise, jamais au hasard.",
+   "ar": "الكاوتش بيتنفخ على ضغط معيّن، مش عشوائي.",
+   "start": 1042.82,
+   "end": 1047.66
+  },
+  {
+   "n": 191,
+   "speaker": "Sara",
+   "en": "Nous avons évité un accident, et appris la voix passive et le regret.",
+   "ar": "اتجنبنا حادثة، واتعلمنا المبني للمجهول والندم.",
+   "start": 1048.56,
+   "end": 1054.04
+  },
+  {
+   "n": 192,
+   "speaker": "Sara",
+   "en": "Dans le prochain épisode, une lettre arrive, et personne ne veut l'ouvrir.",
+   "ar": "في الحلقة الجاية، جواب بيوصل، ومحدش عايز يفتحه.",
+   "start": 1054.94,
+   "end": 1060.26
+  },
+  {
+   "n": 193,
+   "speaker": "Sara",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "البودكاست ده جزء من رحلتكم في الفرنساوي مع فيديوهاتكم اليومية.",
+   "start": 1061.16,
+   "end": 1067.2
+  },
+  {
+   "n": 194,
+   "speaker": "Sara",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "اتفرجوا على الفيديو كل يوم، احفظوا جملكم، واسمعوا البودكاست.",
+   "start": 1068.1,
+   "end": 1074.26
+  },
+  {
+   "n": 195,
+   "speaker": "Sara",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شويّة شويّة، يوم بعد يوم، هتتكلموا فرنساوي.",
+   "start": 1075.16,
+   "end": 1080.0
+  },
+  {
+   "n": 196,
+   "speaker": "Sara",
+   "en": "Merci d'avoir écouté Français Facile, niveau B1.",
+   "ar": "شكراً إنكم سمعتوا «فرنسي فاسيل»، المستوى B1.",
+   "start": 1080.9,
+   "end": 1086.14
+  },
+  {
+   "n": 197,
+   "speaker": "Sara",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "كمّلوا تمرين، وكمّلوا ابتسامة، وأشوفكم قريب.",
+   "start": 1087.04,
+   "end": 1092.64
+  },
+  {
+   "n": 198,
+   "speaker": "Sara",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "آخر مرة، شعارنا: اسمع، كرّر، احفظ.",
+   "start": 1093.54,
+   "end": 1099.7
+  },
+  {
+   "n": 199,
+   "speaker": "Sara",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "اسمع. كرّر. احفظ.",
+   "start": 1100.6,
+   "end": 1105.56
+  },
+  {
+   "n": 200,
+   "speaker": "Sara",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "لحد الحلقة الجاية على «فرنسي فاسيل».",
+   "start": 1106.46,
+   "end": 1109.54
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep05/lines/",
+  "ext": "mp3",
+  "count": 200,
+  "ver": "de302482",
+  "prefix": "fr-b1-ep05",
+  "bytes": 7580136
+ }
+}
