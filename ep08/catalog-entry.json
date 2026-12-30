@@ -1,0 +1,1657 @@
+{
+ "id": "fr-b1-ep08",
+ "kind": "podcast",
+ "level": "B1",
+ "order": 8,
+ "titleEn": "Le quartier qui change",
+ "titleAr": "الحي اللي بيتغير",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-sulafat-schedar-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1126.34,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep08/720.mp4",
+   "bytes": 24692785,
+   "producerVerified": false,
+   "sha256": "9b28f9556aa2a726afe8376920a76ca77f8b91c99dcec8b36ffef47e9f78a146"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep08/480.mp4",
+   "bytes": 19978331,
+   "producerVerified": false,
+   "sha256": "b21591f546fdef255a22c9639768373ae3f1aa70d18b85d85e085f04966e89fc"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep08/240.mp4",
+   "bytes": 11888642,
+   "producerVerified": false,
+   "sha256": "f1a7fd44a2bf784c8d2ac9349251f3d9dc2008e3a731f0ef9d2e3ea8f686373a"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "ep08.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Sara",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بيكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.8
+  },
+  {
+   "n": 2,
+   "speaker": "Sara",
+   "en": "C'est le niveau B1, épisode huit.",
+   "ar": "ده المستوى B1، الحلقة التامنة.",
+   "start": 8.7,
+   "end": 12.7
+  },
+  {
+   "n": 3,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, une affiche est collée sur le mur de l'immeuble, et elle annonce une démolition.",
+   "ar": "النهارده، إعلان ملزوق على حيطة العمارة، وبيعلن هدم.",
+   "start": 13.6,
+   "end": 21.2
+  },
+  {
+   "n": 4,
+   "speaker": "Sara",
+   "en": "Le quartier va changer, et personne n'est d'accord sur ce qu'il faut faire.",
+   "ar": "الحي هيتغير، ومحدش متفق يعملوا إيه.",
+   "start": 22.1,
+   "end": 27.14
+  },
+  {
+   "n": 5,
+   "speaker": "Sara",
+   "en": "Nous allons voir le passif avec on, celui qui ne nomme personne et qui accuse tout le monde.",
+   "ar": "هنشوف المجهول مع «الناس»، اللي مبيسميش حد وبيتهم الكل.",
+   "start": 28.04,
+   "end": 34.32
+  },
+  {
+   "n": 6,
+   "speaker": "Sara",
+   "en": "Nous allons voir bien que avec le subjonctif, et en revanche pour opposer deux idées.",
+   "ar": "هنشوف «رغم إن» مع صيغة الشك، و«في المقابل» للتعارض.",
+   "start": 35.22,
+   "end": 43.02
+  },
+  {
+   "n": 7,
+   "speaker": "Sara",
+   "en": "Écoutez la conversation, puis écoutez encore, et répétez les phrases utiles.",
+   "ar": "اسمعوا الحوار، وبعدين اسمعوه تاني، وكرّروا الجمل المفيدة.",
+   "start": 43.92,
+   "end": 50.28
+  },
+  {
+   "n": 8,
+   "speaker": "Sara",
+   "en": "Les mots de cet épisode : quartier, immeuble, travaux, pétition, réunion.",
+   "ar": "كلمات الحلقة: الحي، العمارة، الأشغال، العريضة، الاجتماع.",
+   "start": 51.18,
+   "end": 59.66
+  },
+  {
+   "n": 9,
+   "speaker": "Sara",
+   "en": "Am Ahmed habite ici depuis quarante ans, et il connaît chaque mur de cette rue.",
+   "ar": "عم أحمد ساكن هنا من أربعين سنة، ويعرف كل حيطة في الشارع ده.",
+   "start": 60.56,
+   "end": 65.96
+  },
+  {
+   "n": 10,
+   "speaker": "Sara",
+   "en": "Vous êtes prêts ? Commençons.",
+   "ar": "جاهزين؟ يلا نبدأ.",
+   "start": 66.86,
+   "end": 69.22
+  },
+  {
+   "n": 11,
+   "speaker": "Am Ahmed",
+   "en": "Une affiche a été collée cette nuit, et elle annonce que trois immeubles seront démolis.",
+   "ar": "إعلان اتلزق الليلة اللي فاتت، وبيعلن إن تلات عمارات هتتهد.",
+   "start": 70.12,
+   "end": 76.08
+  },
+  {
+   "n": 12,
+   "speaker": "Sara",
+   "en": "Trois immeubles, et lesquels ?",
+   "ar": "تلات عمارات، وأنهي؟",
+   "start": 76.98,
+   "end": 79.66
+  },
+  {
+   "n": 13,
+   "speaker": "Am Ahmed",
+   "en": "Le nôtre, celui d'en face, et celui du coin, où habite la famille de Karim.",
+   "ar": "عمارتنا، واللي قصادنا، واللي على الناصية، اللي ساكنة فيها عيلة كريم.",
+   "start": 80.56,
+   "end": 86.96
+  },
+  {
+   "n": 14,
+   "speaker": "Sara",
+   "en": "Et l'affiche dit pourquoi ?",
+   "ar": "والإعلان بيقول ليه؟",
+   "start": 87.86,
+   "end": 90.54
+  },
+  {
+   "n": 15,
+   "speaker": "Am Ahmed",
+   "en": "Elle dit que le terrain sera utilisé pour un projet, et elle ne dit pas lequel.",
+   "ar": "بيقول إن الأرض هتستخدم لمشروع، ومش بيقول أنهي مشروع.",
+   "start": 91.44,
+   "end": 97.08
+  },
+  {
+   "n": 16,
+   "speaker": "Sara",
+   "en": "Un projet sans nom, et trois immeubles sans habitants. C'est pratique, une affiche.",
+   "ar": "مشروع من غير اسم، وتلات عمارات من غير سكان. إعلان مريح.",
+   "start": 97.98,
+   "end": 104.82
+  },
+  {
+   "n": 17,
+   "speaker": "Am Ahmed",
+   "en": "J'ai lu l'affiche trois fois, et j'ai cherché une date, et il n'y en a pas.",
+   "ar": "قريت الإعلان تلات مرات، ودورت على تاريخ، ومفيش.",
+   "start": 105.72,
+   "end": 111.48
+  },
+  {
+   "n": 18,
+   "speaker": "Sara",
+   "en": "Pas de date, pas de nom, pas de téléphone. Alors on ne peut rien demander.",
+   "ar": "مفيش تاريخ، ولا اسم، ولا رقم تليفون. يبقى مش ممكن نسأل حاجة.",
+   "start": 112.38,
+   "end": 118.5
+  },
+  {
+   "n": 19,
+   "speaker": "Am Ahmed",
+   "en": "Rien n'est demandé aux habitants, et c'est ce qui me met en colère.",
+   "ar": "مفيش حاجة بتتطلب من السكان، وده اللي بيعصبني.",
+   "start": 119.4,
+   "end": 123.8
+  },
+  {
+   "n": 20,
+   "speaker": "Sara",
+   "en": "Vous avez raison d'être en colère, et la colère ne suffit pas.",
+   "ar": "معاك حق تغضب، والغضب مش كفاية.",
+   "start": 124.7,
+   "end": 129.42
+  },
+  {
+   "n": 21,
+   "speaker": "Am Ahmed",
+   "en": "Alors quoi ? On attend que les machines arrivent ?",
+   "ar": "يبقى إيه؟ نستنى الماكينات تيجي؟",
+   "start": 130.32,
+   "end": 133.4
+  },
+  {
+   "n": 22,
+   "speaker": "Sara",
+   "en": "On lit l'affiche ensemble, et on note ce qu'elle ne dit pas.",
+   "ar": "هنقرا الإعلان مع بعض، ونسجل اللي مش بيقوله، لأن السكوت كمان بيتقرا.",
+   "start": 134.3,
+   "end": 138.62
+  },
+  {
+   "n": 23,
+   "speaker": "Am Ahmed",
+   "en": "Ce qu'elle ne dit pas, c'est qui a décidé, et qui va payer.",
+   "ar": "اللي مش بيقوله، مين قرر، ومين هيدفع.",
+   "start": 139.52,
+   "end": 143.92
+  },
+  {
+   "n": 24,
+   "speaker": "Sara",
+   "en": "Et ce qu'elle dit, c'est que la décision est déjà prise.",
+   "ar": "واللي بيقوله، إن القرار اتاخد خلاص.",
+   "start": 144.82,
+   "end": 149.1
+  },
+  {
+   "n": 25,
+   "speaker": "Am Ahmed",
+   "en": "Elle a été prise sans nous, et elle sera appliquée malgré nous.",
+   "ar": "اتاخد من غيرنا، وهيتنفذ رغم عننا.",
+   "start": 150.0,
+   "end": 154.64
+  },
+  {
+   "n": 26,
+   "speaker": "Sara",
+   "en": "Malgré nous, peut-être. Mais on peut demander comment elle a été prise.",
+   "ar": "رغم عننا، يمكن. بس ممكن نسأل إزاي اتاخد.",
+   "start": 155.54,
+   "end": 160.42
+  },
+  {
+   "n": 27,
+   "speaker": "Am Ahmed",
+   "en": "On peut demander, et on sera ignorés poliment.",
+   "ar": "ممكن نسأل، وهيتجاهلونا بأدب.",
+   "start": 161.32,
+   "end": 164.88
+  },
+  {
+   "n": 28,
+   "speaker": "Sara",
+   "en": "Alors on demandera par écrit, et une demande écrite est plus difficile à ignorer.",
+   "ar": "يبقى هنسأل كتابة، والطلب المكتوب أصعب في التجاهل.",
+   "start": 165.78,
+   "end": 172.22
+  },
+  {
+   "n": 29,
+   "speaker": "Am Ahmed",
+   "en": "Ma fille a fait ça pour l'école, et elle a eu une réponse en trois semaines.",
+   "ar": "بنتي عملت كده مرة، للمدرسة، ووصلها رد في تلات أسابيع.",
+   "start": 173.12,
+   "end": 178.04
+  },
+  {
+   "n": 30,
+   "speaker": "Sara",
+   "en": "Trois semaines, c'est long, et c'est mieux que jamais.",
+   "ar": "تلات أسابيع كتير، وأحسن من عمره.",
+   "start": 178.94,
+   "end": 182.94
+  },
+  {
+   "n": 31,
+   "speaker": "Am Ahmed",
+   "en": "Alors on écrit, et on frappe à toutes les portes.",
+   "ar": "يبقى نكتب، ونخبط على كل الأبواب.",
+   "start": 183.84,
+   "end": 187.84
+  },
+  {
+   "n": 32,
+   "speaker": "Sara",
+   "en": "On frappe ensemble, parce qu'une seule voix est ignorée.",
+   "ar": "نخبط، بس نخبط مع بعض، لأن صوت واحد بيتجاهل.",
+   "start": 188.74,
+   "end": 192.62
+  },
+  {
+   "n": 33,
+   "speaker": "Am Ahmed",
+   "en": "Ensemble, ça veut dire combien ? Dix, vingt personnes ?",
+   "ar": "مع بعض، يعني كام؟ عشرة، عشرين واحد؟",
+   "start": 193.52,
+   "end": 198.28
+  },
+  {
+   "n": 34,
+   "speaker": "Am Ahmed",
+   "en": "Dans cet immeuble, il y a vingt-deux appartements, et je connais presque tout le monde.",
+   "ar": "في العمارة دي، اتنين وعشرين شقة، وأنا أعرف تقريباً كل الناس.",
+   "start": 199.18,
+   "end": 204.74
+  },
+  {
+   "n": 35,
+   "speaker": "Sara",
+   "en": "Alors commencez par le troisième étage, et demandez qui veut signer.",
+   "ar": "يبقى ابدأ من التالت، واسأل مين عايز يوقّع.",
+   "start": 205.64,
+   "end": 210.48
+  },
+  {
+   "n": 36,
+   "speaker": "Am Ahmed",
+   "en": "Et si personne ne veut signer ?",
+   "ar": "ولو محدش عايز يوقّع؟",
+   "start": 211.38,
+   "end": 213.62
+  },
+  {
+   "n": 37,
+   "speaker": "Sara",
+   "en": "Alors on saura que le quartier a déjà accepté, et ce sera une information utile.",
+   "ar": "يبقى هنعرف إن الحي قبل خلاص، وده معلومة مفيدة.",
+   "start": 214.52,
+   "end": 220.64
+  },
+  {
+   "n": 38,
+   "speaker": "Am Ahmed",
+   "en": "Vous parlez comme une avocate.",
+   "ar": "انتي بتتكلمي زي محامية.",
+   "start": 221.54,
+   "end": 224.06
+  },
+  {
+   "n": 39,
+   "speaker": "Sara",
+   "en": "Je parle comme quelqu'un qui a perdu une bataille avant, et qui a appris à compter.",
+   "ar": "بتكلم زي حد خسر معركة قبل كده، واتعلم يعد.",
+   "start": 224.96,
+   "end": 230.0
+  },
+  {
+   "n": 40,
+   "speaker": "Am Ahmed",
+   "en": "Alors comptons. Moi, je signe le premier, et je mets mon numéro de téléphone.",
+   "ar": "يبقى نعد. أنا هوقّع الأول، وهحط رقم تليفوني.",
+   "start": 230.9,
+   "end": 236.62
+  },
+  {
+   "n": 41,
+   "speaker": "Sara",
+   "en": "Le numéro, c'est courageux, et c'est une façon d'être rappelé.",
+   "ar": "الرقم ده شجاعة، وكمان طريقة إن حد يكلمك.",
+   "start": 237.52,
+   "end": 242.16
+  },
+  {
+   "n": 42,
+   "speaker": "Am Ahmed",
+   "en": "Je veux être rappelé. À soixante-dix ans, on n'a plus peur d'un coup de fil.",
+   "ar": "عايز حد يكلمني. في السبعين، مبقاش خايف من تليفون.",
+   "start": 243.06,
+   "end": 248.7
+  },
+  {
+   "n": 43,
+   "speaker": "Sara",
+   "en": "Alors on met le numéro, et on écrit en haut : les habitants de la rue.",
+   "ar": "يبقى نحط الرقم، ونكتب فوق: سكان الشارع.",
+   "start": 249.6,
+   "end": 255.84
+  },
+  {
+   "n": 44,
+   "speaker": "Am Ahmed",
+   "en": "Pas mon nom en premier, alors.",
+   "ar": "يبقى مش اسمي الأول.",
+   "start": 256.74,
+   "end": 258.7
+  },
+  {
+   "n": 45,
+   "speaker": "Sara",
+   "en": "Pas votre nom en premier : ce n'est pas votre combat seul.",
+   "ar": "مش اسمك الأول، لأنها مش معركتك لوحدك.",
+   "start": 259.6,
+   "end": 263.92
+  },
+  {
+   "n": 46,
+   "speaker": "Am Ahmed",
+   "en": "D'accord. Et la pétition, on la porte où ?",
+   "ar": "ماشي. والعريضة، نوديها فين؟",
+   "start": 264.82,
+   "end": 268.34
+  },
+  {
+   "n": 47,
+   "speaker": "Sara",
+   "en": "À la mairie, avec un accusé de réception, sinon rien n'a été déposé.",
+   "ar": "البلدية، ونطلب إيصال استلام، وإلا يبقى مفيش حاجة اتودعت.",
+   "start": 269.24,
+   "end": 275.28
+  },
+  {
+   "n": 48,
+   "speaker": "Am Ahmed",
+   "en": "Un accusé de réception. C'est un mot que je n'oublierai pas.",
+   "ar": "إيصال استلام. دي كلمة مش هنساها.",
+   "start": 276.18,
+   "end": 280.98
+  },
+  {
+   "n": 49,
+   "speaker": "Sara",
+   "en": "C'est le mot le plus utile de l'histoire, et c'est un papier.",
+   "ar": "دي أنفع كلمة في الحكاية كلها، وهي ورقة.",
+   "start": 281.88,
+   "end": 286.64
+  },
+  {
+   "n": 50,
+   "speaker": "Am Ahmed",
+   "en": "Alors demain matin, je commence au troisième étage, avec un cahier et un stylo.",
+   "ar": "يبقى بكرة الصبح، هبدأ من التالت، بدفتر وقلم.",
+   "start": 287.54,
+   "end": 294.42
+  },
+  {
+   "n": 51,
+   "speaker": "Nadia",
+   "en": "Am Ahmed a frappé à ma porte à huit heures, et il avait déjà dix signatures.",
+   "ar": "عم أحمد خبط على بابي الساعة تمانية، وكان معاه عشر توقيعات.",
+   "start": 295.32,
+   "end": 300.8
+  },
+  {
+   "n": 52,
+   "speaker": "Sara",
+   "en": "Dix signatures en une heure, et il a soixante-dix ans.",
+   "ar": "عشر توقيعات في ساعة، وهو عنده سبعين سنة.",
+   "start": 301.7,
+   "end": 306.46
+  },
+  {
+   "n": 53,
+   "speaker": "Sara",
+   "en": "Et toi, tu as signé ?",
+   "ar": "وانتي، وقعتي؟",
+   "start": 307.36,
+   "end": 309.28
+  },
+  {
+   "n": 54,
+   "speaker": "Nadia",
+   "en": "J'ai signé, et j'ai écrit mon numéro, et j'ai demandé si c'était utile.",
+   "ar": "وقعت، وكتبت رقمي، وسألت إذا كان ده مفيد.",
+   "start": 310.18,
+   "end": 315.9
+  },
+  {
+   "n": 55,
+   "speaker": "Sara",
+   "en": "Et il a répondu quoi ?",
+   "ar": "وهو رد إيه؟",
+   "start": 316.8,
+   "end": 318.96
+  },
+  {
+   "n": 56,
+   "speaker": "Nadia",
+   "en": "Il a répondu que ce qui compte, c'est le nombre, et il se voit.",
+   "ar": "رد إن اللي يهم العدد، والعدد بيبان.",
+   "start": 319.86,
+   "end": 324.62
+  },
+  {
+   "n": 57,
+   "speaker": "Sara",
+   "en": "Il a raison : une pétition de dix est ignorée, une de cent est lue.",
+   "ar": "معاه حق. عريضة عشر أشخاص بتتجاهل، وعريضة مية بتتقرا.",
+   "start": 325.52,
+   "end": 331.2
+  },
+  {
+   "n": 58,
+   "speaker": "Nadia",
+   "en": "Alors on frappe à toutes les portes, et on explique à chaque fois.",
+   "ar": "يبقى نخبط على كل الأبواب، ونشرح كل مرة.",
+   "start": 332.1,
+   "end": 336.82
+  },
+  {
+   "n": 59,
+   "speaker": "Sara",
+   "en": "Et à chaque fois, la même explication ?",
+   "ar": "وكل مرة، نفس الشرح؟",
+   "start": 337.72,
+   "end": 340.76
+  },
+  {
+   "n": 60,
+   "speaker": "Sara",
+   "en": "Alors prépare deux phrases, et dis-les lentement.",
+   "ar": "يبقى جهزي جملتين، وقوليهم بهدوء.",
+   "start": 341.66,
+   "end": 345.78
+  },
+  {
+   "n": 61,
+   "speaker": "Nadia",
+   "en": "Deux phrases, et pas plus ?",
+   "ar": "جملتين، ومش أكتر؟",
+   "start": 346.68,
+   "end": 348.96
+  },
+  {
+   "n": 62,
+   "speaker": "Sara",
+   "en": "Deux phrases, parce qu'une troisième fait peur, et la peur ferme les portes.",
+   "ar": "جملتين، لأن التالتة بتخوّف، والخوف بيقفل الأبواب.",
+   "start": 349.86,
+   "end": 355.7
+  },
+  {
+   "n": 63,
+   "speaker": "Nadia",
+   "en": "Et si on me demande si les immeubles seront vraiment démolis ?",
+   "ar": "ولو حد سألني إذا كانت العمارات هتتهد بجد؟",
+   "start": 356.6,
+   "end": 360.76
+  },
+  {
+   "n": 64,
+   "speaker": "Sara",
+   "en": "Tu réponds que la décision a été annoncée, sans date.",
+   "ar": "تردي إن القرار اتعلن، والتاريخ ماتقالش.",
+   "start": 361.66,
+   "end": 365.78
+  },
+  {
+   "n": 65,
+   "speaker": "Nadia",
+   "en": "C'est vrai, et c'est rassurant, et ce n'est pas tout à fait rassurant.",
+   "ar": "ده صح، وبيطمن، ومش مطمن خالص.",
+   "start": 366.68,
+   "end": 371.92
+  },
+  {
+   "n": 66,
+   "speaker": "Sara",
+   "en": "C'est exactement ça : la vérité calme mieux qu'un mensonge.",
+   "ar": "بالظبط: الحقيقة بتهدي أكتر من الكدب، حتى لو وحشة.",
+   "start": 372.82,
+   "end": 377.9
+  },
+  {
+   "n": 67,
+   "speaker": "Nadia",
+   "en": "Et Karim ? Sa famille est dans l'immeuble du coin.",
+   "ar": "وكريم؟ عيلته في عمارة الناصية.",
+   "start": 378.8,
+   "end": 382.28
+  },
+  {
+   "n": 68,
+   "speaker": "Sara",
+   "en": "Karim est déjà au courant, et il est déjà en colère, et sa colère est utile.",
+   "ar": "كريم عارف خلاص، وهو غضبان خلاص، وغضبه مفيد.",
+   "start": 383.18,
+   "end": 389.86
+  },
+  {
+   "n": 69,
+   "speaker": "Nadia",
+   "en": "Utile comment ?",
+   "ar": "مفيد إزاي؟",
+   "start": 390.76,
+   "end": 392.24
+  },
+  {
+   "n": 70,
+   "speaker": "Sara",
+   "en": "Parce qu'il connaît les jeunes du quartier, et qu'ils signent plus vite que les vieux.",
+   "ar": "لأنه يعرف شباب الحي، والشباب بيوقعوا أسرع من الكبار.",
+   "start": 393.14,
+   "end": 397.94
+  },
+  {
+   "n": 71,
+   "speaker": "Nadia",
+   "en": "Alors on a les vieux avec Am Ahmed, et les jeunes avec Karim.",
+   "ar": "يبقى عندنا الكبار مع عم أحمد، والشباب مع كريم.",
+   "start": 398.84,
+   "end": 405.0
+  },
+  {
+   "n": 72,
+   "speaker": "Sara",
+   "en": "Et au milieu, il y a nous, et notre travail est de tenir les deux.",
+   "ar": "وفي النص، إحنا، وشغلنا إننا نخلي الاتنين مع بعض.",
+   "start": 405.9,
+   "end": 410.7
+  },
+  {
+   "n": 73,
+   "speaker": "Nadia",
+   "en": "Tenir les deux ensemble, ça veut dire quoi, concrètement ?",
+   "ar": "نخلي الاتنين مع بعض، ده معناه إيه بالظبط؟",
+   "start": 411.6,
+   "end": 415.48
+  },
+  {
+   "n": 74,
+   "speaker": "Sara",
+   "en": "Ça veut dire écouter les vieux parler du passé, et les jeunes de l'avenir.",
+   "ar": "يعني نسمع الكبار وهما بيتكلموا عن الماضي، والشباب وهما بيتكلموا عن المستقبل.",
+   "start": 416.38,
+   "end": 422.34
+  },
+  {
+   "n": 75,
+   "speaker": "Nadia",
+   "en": "Et si les deux ne veulent pas la même chose ?",
+   "ar": "ولو الاتنين مش عايزين نفس الحاجة؟",
+   "start": 423.24,
+   "end": 426.52
+  },
+  {
+   "n": 76,
+   "speaker": "Nadia",
+   "en": "Deux versions dans la même pétition ?",
+   "ar": "نسختين في نفس العريضة؟",
+   "start": 427.42,
+   "end": 430.26
+  },
+  {
+   "n": 77,
+   "speaker": "Sara",
+   "en": "Dans la même pétition, oui. On peut demander des choses différentes et signer le même papier.",
+   "ar": "في نفس العريضة، أيوه. ممكن نطلب حاجات مختلفة ونوقّع نفس الورقة.",
+   "start": 431.16,
+   "end": 437.16
+  },
+  {
+   "n": 78,
+   "speaker": "Sara",
+   "en": "C'est évident après, et jamais avant. C'est le propre des bonnes idées.",
+   "ar": "واضح بعدين، وعمره ما بيبقى واضح قبل. دي طبيعة الأفكار الكويسة.",
+   "start": 438.06,
+   "end": 444.02
+  },
+  {
+   "n": 79,
+   "speaker": "Nadia",
+   "en": "Alors on écrit les deux versions ce soir, et on frappe aux portes demain.",
+   "ar": "يبقى نكتب النسختين النهارده، ونخبط على الأبواب بكرة.",
+   "start": 444.92,
+   "end": 449.92
+  },
+  {
+   "n": 80,
+   "speaker": "Sara",
+   "en": "Ce soir, oui, mais pas trop tard, parce que demain matin les gens travaillent.",
+   "ar": "النهارده، أيوه، بس مش متأخر، لأن بكرة الصبح الناس بتشتغل.",
+   "start": 450.82,
+   "end": 457.34
+  },
+  {
+   "n": 81,
+   "speaker": "Nadia",
+   "en": "Dix-neuf heures, alors. Et Karim apporte les feuilles.",
+   "ar": "سبعة بالليل، يبقى. وكريم هيجيب الورق.",
+   "start": 458.24,
+   "end": 462.08
+  },
+  {
+   "n": 82,
+   "speaker": "Sara",
+   "en": "Et Am Ahmed apporte les stylos, parce qu'il en a dix dans sa poche.",
+   "ar": "وعم أحمد هيجيب الأقلام، لأنه عنده عشرة في جيبه.",
+   "start": 462.98,
+   "end": 468.26
+  },
+  {
+   "n": 83,
+   "speaker": "Nadia",
+   "en": "Il en a vraiment dix ?",
+   "ar": "عنده عشرة بجد؟",
+   "start": 469.16,
+   "end": 471.4
+  },
+  {
+   "n": 84,
+   "speaker": "Sara",
+   "en": "Il en a dix, et il les donne, et il ne les récupère jamais.",
+   "ar": "عنده عشرة، وبيوزعهم، وعمره ما بيستردهم.",
+   "start": 472.3,
+   "end": 477.18
+  },
+  {
+   "n": 85,
+   "speaker": "Nadia",
+   "en": "Alors le quartier est déjà organisé, et on ne le savait pas.",
+   "ar": "يبقى الحي منظم أصلاً، وإحنا منعرفش.",
+   "start": 478.08,
+   "end": 483.4
+  },
+  {
+   "n": 86,
+   "speaker": "Sara",
+   "en": "Le quartier est organisé depuis quarante ans, et l'affiche l'a réveillé.",
+   "ar": "الحي منظم من أربعين سنة، والإعلان صحّاه.",
+   "start": 484.3,
+   "end": 489.7
+  },
+  {
+   "n": 87,
+   "speaker": "Sara",
+   "en": "C'est souvent comme ça que les choses commencent, et jamais comme on l'imagine.",
+   "ar": "دي غالباً طريقة بداية الحاجات، وعمرها ما بتبقى زي ما بنتخيل.",
+   "start": 490.6,
+   "end": 495.68
+  },
+  {
+   "n": 88,
+   "speaker": "Nadia",
+   "en": "Je vais appeler Karim, et lui dire de venir avec les feuilles et les idées.",
+   "ar": "هتصل بكريم، وهقوله يجي بالورق والأفكار.",
+   "start": 496.58,
+   "end": 501.82
+  },
+  {
+   "n": 89,
+   "speaker": "Nadia",
+   "en": "Avec les deux. Et toi, tu viens à la réunion de vendredi ?",
+   "ar": "بالاتنين. وانتي، هتيجي اجتماع الجمعة؟",
+   "start": 502.72,
+   "end": 506.6
+  },
+  {
+   "n": 90,
+   "speaker": "Sara",
+   "en": "Je viens, et je viens avec une question écrite, parce que les questions écrites restent.",
+   "ar": "هجي، وهجي بسؤال مكتوب، لأن الأسئلة المكتوبة بتفضل.",
+   "start": 507.5,
+   "end": 513.1
+  },
+  {
+   "n": 91,
+   "speaker": "Nadia",
+   "en": "Quelle question ?",
+   "ar": "أنهي سؤال؟",
+   "start": 514.0,
+   "end": 515.68
+  },
+  {
+   "n": 92,
+   "speaker": "Sara",
+   "en": "Qui a décidé, et sur quels documents la décision a été prise.",
+   "ar": "مين قرر، وعلى أنهي ورق القرار اتاخد.",
+   "start": 516.58,
+   "end": 521.66
+  },
+  {
+   "n": 93,
+   "speaker": "Nadia",
+   "en": "Et si la réponse est : personne ne sait ?",
+   "ar": "ولو الرد كان: محدش عارف؟",
+   "start": 522.56,
+   "end": 526.04
+  },
+  {
+   "n": 94,
+   "speaker": "Sara",
+   "en": "Alors on aura la preuve qu'il faut chercher ailleurs, et on cherchera.",
+   "ar": "يبقى عندنا دليل إننا ندور في حتة تانية، وهندور.",
+   "start": 526.94,
+   "end": 531.94
+  },
+  {
+   "n": 95,
+   "speaker": "Karim",
+   "en": "La réunion est dans la salle de l'école, et elle a commencé en retard.",
+   "ar": "الاجتماع في قاعة المدرسة، وبدأ متأخر ربع ساعة.",
+   "start": 532.84,
+   "end": 538.48
+  },
+  {
+   "n": 96,
+   "speaker": "Sara",
+   "en": "Qui est là ?",
+   "ar": "مين موجود؟",
+   "start": 539.38,
+   "end": 540.74
+  },
+  {
+   "n": 97,
+   "speaker": "Karim",
+   "en": "Une trentaine de personnes, deux élus, et un monsieur du bureau d'études.",
+   "ar": "حوالي تلاتين واحد، واتنين من المنتخبين، وراجل من مكتب الدراسات.",
+   "start": 541.64,
+   "end": 548.0
+  },
+  {
+   "n": 98,
+   "speaker": "Sara",
+   "en": "Et le monsieur du bureau d'études, il parle ou il écoute ?",
+   "ar": "وراجل مكتب الدراسات، بيتكلم ولا بيسمع؟",
+   "start": 548.9,
+   "end": 553.42
+  },
+  {
+   "n": 99,
+   "speaker": "Karim",
+   "en": "Il parle, et il montre des images, et les images sont belles.",
+   "ar": "بيتكلم، وبيبين صور، والصور حلوة.",
+   "start": 554.32,
+   "end": 559.16
+  },
+  {
+   "n": 100,
+   "speaker": "Sara",
+   "en": "Des images de quoi ?",
+   "ar": "صور إيه؟",
+   "start": 560.06,
+   "end": 561.78
+  },
+  {
+   "n": 101,
+   "speaker": "Karim",
+   "en": "Des images du projet : un jardin, des arbres, et un parking sous le jardin.",
+   "ar": "صور المشروع: جنينة، شجر، وجراج تحت الجنينة.",
+   "start": 562.68,
+   "end": 569.44
+  },
+  {
+   "n": 102,
+   "speaker": "Sara",
+   "en": "Et les trois immeubles, ils sont où sur les images ?",
+   "ar": "والتلات عمارات، فين في الصور؟",
+   "start": 570.34,
+   "end": 573.94
+  },
+  {
+   "n": 103,
+   "speaker": "Karim",
+   "en": "Ils ne sont pas sur les images, et c'est exactement la question que personne n'a posée.",
+   "ar": "مش موجودين في الصور، وده بالظبط السؤال اللي محدش سأله.",
+   "start": 574.84,
+   "end": 580.88
+  },
+  {
+   "n": 104,
+   "speaker": "Sara",
+   "en": "Alors on va la poser, et on va la poser par écrit.",
+   "ar": "يبقى هنسأله، وهنسأله كتابة.",
+   "start": 581.78,
+   "end": 584.94
+  },
+  {
+   "n": 105,
+   "speaker": "Karim",
+   "en": "Am Ahmed lève la main, et il demande la parole.",
+   "ar": "عم أحمد رفع إيده، وطلب الكلمة.",
+   "start": 585.84,
+   "end": 589.52
+  },
+  {
+   "n": 106,
+   "speaker": "Sara",
+   "en": "Laisse-le parler, et note ce qu'il dit.",
+   "ar": "سيبه يتكلم، وسجل بيقول إيه.",
+   "start": 590.42,
+   "end": 593.38
+  },
+  {
+   "n": 107,
+   "speaker": "Am Ahmed",
+   "en": "J'habite ici depuis quarante ans, et personne dans ma cage d'escalier n'a été consulté.",
+   "ar": "أنا ساكن هنا من أربعين سنة، ومااتشاورتوش معايا، ومحدش في عمارتنا اتشاور معاه.",
+   "start": 594.28,
+   "end": 599.96
+  },
+  {
+   "n": 108,
+   "speaker": "Karim",
+   "en": "Il parle lentement, et la salle se tait, et même les élus se taisent.",
+   "ar": "بيتكلم بهدوء، والقاعة سكتت، وحتى المنتخبين سكتوا.",
+   "start": 600.86,
+   "end": 607.1
+  },
+  {
+   "n": 109,
+   "speaker": "Am Ahmed",
+   "en": "On nous dit que le projet est bon, et pas où nous irons.",
+   "ar": "بيقولولنا المشروع كويس، ومش بيقولولنا هنروح فين.",
+   "start": 608.0,
+   "end": 611.76
+  },
+  {
+   "n": 110,
+   "speaker": "Karim",
+   "en": "Un élu répond que le relogement sera étudié au cas par cas.",
+   "ar": "منتخب رد إن الإسكان البديل هيتدرس حالة بحالة.",
+   "start": 612.66,
+   "end": 618.46
+  },
+  {
+   "n": 111,
+   "speaker": "Sara",
+   "en": "Au cas par cas, c'est une façon polie de dire qu'il n'y a pas de plan.",
+   "ar": "حالة بحالة، دي طريقة مؤدبة تقول مفيش خطة.",
+   "start": 619.36,
+   "end": 624.08
+  },
+  {
+   "n": 112,
+   "speaker": "Karim",
+   "en": "Il ajoute que le projet a été validé par une commission, sans dire laquelle.",
+   "ar": "بيضيف إن المشروع اتوافق عليه من لجنة، ومش بيقول أنهي لجنة.",
+   "start": 624.98,
+   "end": 631.02
+  },
+  {
+   "n": 113,
+   "speaker": "Sara",
+   "en": "Alors c'est le moment de notre question écrite. Tu l'as ?",
+   "ar": "يبقى دي لحظة سؤالنا المكتوب. معاك؟",
+   "start": 631.92,
+   "end": 636.6
+  },
+  {
+   "n": 114,
+   "speaker": "Karim",
+   "en": "Je l'ai, et je la lis à voix haute : qui a décidé, et sur quels documents.",
+   "ar": "معايا، وهقراه بصوت عالي، وهسأل مين قرر وعلى أنهي ورق.",
+   "start": 637.5,
+   "end": 643.38
+  },
+  {
+   "n": 115,
+   "speaker": "Sara",
+   "en": "Et la salle ?",
+   "ar": "والقاعة؟",
+   "start": 644.28,
+   "end": 645.52
+  },
+  {
+   "n": 116,
+   "speaker": "Karim",
+   "en": "La salle applaudit, et l'élu dit que la question sera transmise.",
+   "ar": "القاعة صفقت، والمنتخب قال إن السؤال هيتحول.",
+   "start": 646.42,
+   "end": 651.38
+  },
+  {
+   "n": 117,
+   "speaker": "Sara",
+   "en": "Transmise à qui, et avant quand ? C'est la deuxième question.",
+   "ar": "هيتحول لمين، وقبل إمتى؟ ده السؤال التاني.",
+   "start": 652.28,
+   "end": 657.2
+  },
+  {
+   "n": 118,
+   "speaker": "Sara",
+   "en": "Bien qu'il ne sache pas, il l'a dit devant tout le monde, et ça se note.",
+   "ar": "رغم إنه مش عارف، قالها قدام الكل، وده بيتسجل.",
+   "start": 658.1,
+   "end": 663.26
+  },
+  {
+   "n": 119,
+   "speaker": "Karim",
+   "en": "Et le monsieur du bureau d'études propose de revenir le mois prochain.",
+   "ar": "وراجل مكتب الدراسات اقترح يرجع الشهر الجاي.",
+   "start": 664.16,
+   "end": 669.84
+  },
+  {
+   "n": 120,
+   "speaker": "Sara",
+   "en": "Le mois prochain, avec les documents cette fois. On l'écrit dans le compte rendu.",
+   "ar": "الشهر الجاي، بالورق المرة دي. هنكتبها في المحضر.",
+   "start": 670.74,
+   "end": 676.02
+  },
+  {
+   "n": 121,
+   "speaker": "Karim",
+   "en": "Qui écrit le compte rendu ?",
+   "ar": "مين بيكتب المحضر؟",
+   "start": 676.92,
+   "end": 679.0
+  },
+  {
+   "n": 122,
+   "speaker": "Sara",
+   "en": "Toi, parce que tu étais là, et parce que tu écris vite.",
+   "ar": "انت، لأنك كنت موجود، ولأنك بتكتب بسرعة.",
+   "start": 679.9,
+   "end": 684.14
+  },
+  {
+   "n": 123,
+   "speaker": "Karim",
+   "en": "Je l'écris ce soir, et je l'envoie à tout le monde demain.",
+   "ar": "هكتبه النهارده، وهبعته للكل بكرة.",
+   "start": 685.04,
+   "end": 689.76
+  },
+  {
+   "n": 124,
+   "speaker": "Sara",
+   "en": "Dans le compte rendu, tu écris ce qui a été promis et ce qui n'a pas été dit.",
+   "ar": "وفي المحضر، تكتب الحاجتين: اللي اتوعد بيه واللي ماتقالش.",
+   "start": 690.66,
+   "end": 697.02
+  },
+  {
+   "n": 125,
+   "speaker": "Karim",
+   "en": "Ce qui n'a pas été dit, c'est souvent la partie la plus importante.",
+   "ar": "اللي ماتقالش، غالباً الجزء الأهم.",
+   "start": 697.92,
+   "end": 703.36
+  },
+  {
+   "n": 126,
+   "speaker": "Sara",
+   "en": "C'est toujours la partie la plus importante, et c'est pour ça qu'on l'écrit.",
+   "ar": "دايماً الجزء الأهم، وعشان كده بنكتبه.",
+   "start": 704.26,
+   "end": 709.62
+  },
+  {
+   "n": 127,
+   "speaker": "Karim",
+   "en": "Les gens sont partis, et Am Ahmed est resté, et il a rangé les chaises.",
+   "ar": "الناس مشيت، وعم أحمد قعد، ورتب الكراسي.",
+   "start": 710.52,
+   "end": 716.96
+  },
+  {
+   "n": 128,
+   "speaker": "Sara",
+   "en": "Il a rangé les chaises ?",
+   "ar": "رتب الكراسي؟",
+   "start": 717.86,
+   "end": 719.9
+  },
+  {
+   "n": 129,
+   "speaker": "Karim",
+   "en": "Il a rangé les chaises, et il a dit qu'à son âge on ne perd pas une soirée.",
+   "ar": "رتب الكراسي، وقال إنه في سنه الواحد مبيخسرش ليلة على الفاضي.",
+   "start": 720.8,
+   "end": 726.6
+  },
+  {
+   "n": 130,
+   "speaker": "Sara",
+   "en": "Alors la soirée n'a pas été perdue, même si rien n'a été décidé.",
+   "ar": "يبقى الليلة ماتخسرتش، حتى لو مفيش حاجة اتقررت.",
+   "start": 727.5,
+   "end": 732.9
+  },
+  {
+   "n": 131,
+   "speaker": "Sara",
+   "en": "C'est le début, et les débuts sont toujours décevants et nécessaires.",
+   "ar": "دي البداية، والبدايات دايماً مخيبة ولازمة.",
+   "start": 733.8,
+   "end": 738.72
+  },
+  {
+   "n": 132,
+   "speaker": "Karim",
+   "en": "Et la suite ?",
+   "ar": "والباقي؟",
+   "start": 739.62,
+   "end": 741.14
+  },
+  {
+   "n": 133,
+   "speaker": "Sara",
+   "en": "La suite, c'est une réunion par mois, un compte rendu, et une question écrite.",
+   "ar": "الباقي اجتماع كل شهر، ومحضر لكل اجتماع، وسؤال مكتوب كل مرة.",
+   "start": 742.04,
+   "end": 748.48
+  },
+  {
+   "n": 134,
+   "speaker": "Karim",
+   "en": "Un mois, c'est long, quand les machines peuvent arriver en une semaine.",
+   "ar": "شهر كتير، والماكينات ممكن توصل في أسبوع.",
+   "start": 749.38,
+   "end": 754.06
+  },
+  {
+   "n": 135,
+   "speaker": "Sara",
+   "en": "Alors on demande aussi une date écrite, qui vaut mieux qu'une promesse.",
+   "ar": "يبقى نطلب تاريخ كمان، والتاريخ المكتوب أحسن من وعد شفهي.",
+   "start": 754.96,
+   "end": 759.84
+  },
+  {
+   "n": 136,
+   "speaker": "Karim",
+   "en": "Je vais l'écrire dans le compte rendu, en haut, en gras.",
+   "ar": "هكتبه في المحضر، فوق، بالعريض.",
+   "start": 760.74,
+   "end": 764.54
+  },
+  {
+   "n": 137,
+   "speaker": "Sara",
+   "en": "En haut et en gras. Et maintenant la grammaire, parce qu'on a entendu beaucoup de on.",
+   "ar": "فوق وبالعريض، أيوه. ودلوقتي القواعد، لأننا سمعنا «الناس» كتير.",
+   "start": 765.44,
+   "end": 772.28
+  },
+  {
+   "n": 138,
+   "speaker": "Sara",
+   "en": "Le lendemain, la pétition avait cent quarante signatures, et elle a été déposée.",
+   "ar": "تاني يوم، العريضة كان فيها مية وأربعين توقيع، واتودعت في البلدية.",
+   "start": 773.18,
+   "end": 779.14
+  },
+  {
+   "n": 139,
+   "speaker": "Nadia",
+   "en": "Un employé l'a reçue, a tamponné la copie, et a dit trois semaines.",
+   "ar": "موظف استلمها، وختم النسخة، وقال تلات أسابيع.",
+   "start": 780.04,
+   "end": 786.32
+  },
+  {
+   "n": 140,
+   "speaker": "Sara",
+   "en": "Trois semaines, et on a l'accusé de réception ?",
+   "ar": "تلات أسابيع، ومعانا إيصال الاستلام؟",
+   "start": 787.22,
+   "end": 790.62
+  },
+  {
+   "n": 141,
+   "speaker": "Nadia",
+   "en": "On a l'accusé, avec la date et le service. C'est la première fois.",
+   "ar": "معانا الإيصال، بالتاريخ واسم القسم. دي أول مرة.",
+   "start": 791.52,
+   "end": 797.04
+  },
+  {
+   "n": 142,
+   "speaker": "Sara",
+   "en": "Alors la pétition existe officiellement, et c'est tout ce qu'on demandait.",
+   "ar": "يبقى العريضة موجودة رسمياً، وده كل اللي طلبناه الصبح.",
+   "start": 797.94,
+   "end": 803.42
+  },
+  {
+   "n": 143,
+   "speaker": "Nadia",
+   "en": "Ce n'est pas beaucoup, et c'est plus que rien.",
+   "ar": "ده مش كتير، وده أكتر من ولا حاجة.",
+   "start": 804.32,
+   "end": 807.4
+  },
+  {
+   "n": 144,
+   "speaker": "Nadia",
+   "en": "Am Ahmed a dit une chose ce matin, et j'y pense encore.",
+   "ar": "عم أحمد قال حاجة الصبح، ومش قادرة أبطل تفكير فيها.",
+   "start": 808.3,
+   "end": 812.42
+  },
+  {
+   "n": 145,
+   "speaker": "Sara",
+   "en": "Il a dit quoi ?",
+   "ar": "قال إيه؟",
+   "start": 813.32,
+   "end": 814.56
+  },
+  {
+   "n": 146,
+   "speaker": "Nadia",
+   "en": "Il a dit qu'une rue qui se réunit est déjà une rue qui résiste.",
+   "ar": "قال إن شارع بيتجمع أصلاً شارع بيقاوم.",
+   "start": 815.46,
+   "end": 821.02
+  },
+  {
+   "n": 147,
+   "speaker": "Sara",
+   "en": "Il a raison, et c'est pour ça qu'il range les chaises.",
+   "ar": "معاه حق، وهو عارف، وعشان كده بيرتب الكراسي.",
+   "start": 821.92,
+   "end": 825.64
+  },
+  {
+   "n": 148,
+   "speaker": "Nadia",
+   "en": "Karim a envoyé le compte rendu hier soir, et il a eu vingt réponses.",
+   "ar": "كريم بعت المحضر للكل امبارح بالليل، وجاله عشرين رد.",
+   "start": 826.54,
+   "end": 831.98
+  },
+  {
+   "n": 149,
+   "speaker": "Sara",
+   "en": "Vingt réponses, et elles disent quoi ?",
+   "ar": "عشرين رد، وبيقولوا إيه؟",
+   "start": 832.88,
+   "end": 835.8
+  },
+  {
+   "n": 150,
+   "speaker": "Nadia",
+   "en": "La moitié dit merci, et l'autre moitié demande la date de la prochaine réunion.",
+   "ar": "نصهم بيقول شكراً، والنص التاني بيسأل عن تاريخ الاجتماع الجاي.",
+   "start": 836.7,
+   "end": 842.9
+  },
+  {
+   "n": 151,
+   "speaker": "Sara",
+   "en": "Alors la réunion a créé une habitude, plus solide qu'une colère.",
+   "ar": "يبقى الاجتماع عمل عادة، والعادة أقوى من الغضب.",
+   "start": 843.8,
+   "end": 849.44
+  },
+  {
+   "n": 152,
+   "speaker": "Nadia",
+   "en": "Une colère dure une semaine, une habitude dure un an.",
+   "ar": "الغضب بيعيش أسبوع، والعادة بتعيش سنة.",
+   "start": 850.34,
+   "end": 855.62
+  },
+  {
+   "n": 153,
+   "speaker": "Sara",
+   "en": "C'est pour ça qu'on écrit les comptes rendus, même quand personne ne les lit.",
+   "ar": "عشان كده بنكتب المحاضر، حتى لو محدش بيقراها.",
+   "start": 856.52,
+   "end": 861.4
+  },
+  {
+   "n": 154,
+   "speaker": "Nadia",
+   "en": "Mais les gens les lisent, ici. C'est un quartier où on lit.",
+   "ar": "بس الناس بتقراها هنا. ده حي بيقرا.",
+   "start": 862.3,
+   "end": 867.22
+  },
+  {
+   "n": 155,
+   "speaker": "Nadia",
+   "en": "Et la date ? On l'aura quand ?",
+   "ar": "والتاريخ؟ هنجيبه إمتى؟",
+   "start": 868.12,
+   "end": 870.48
+  },
+  {
+   "n": 156,
+   "speaker": "Sara",
+   "en": "On l'aura quand on aura demandé trois fois par écrit, et pas avant.",
+   "ar": "هنجيبه لما نسأل تلات مرات كتابة، ومش قبل.",
+   "start": 871.38,
+   "end": 877.02
+  },
+  {
+   "n": 157,
+   "speaker": "Nadia",
+   "en": "Trois fois ?",
+   "ar": "تلات مرات؟",
+   "start": 877.92,
+   "end": 879.28
+  },
+  {
+   "n": 158,
+   "speaker": "Sara",
+   "en": "Trois fois : la première se perd, la deuxième s'oublie, la troisième laisse une trace.",
+   "ar": "تلات مرات، لأن الطلب الأول بيضيع، والتاني بيتنسي، والتالت بيسيب أثر.",
+   "start": 880.18,
+   "end": 888.5
+  },
+  {
+   "n": 159,
+   "speaker": "Nadia",
+   "en": "Alors on écrit la deuxième aujourd'hui, et la troisième dans dix jours.",
+   "ar": "يبقى نكتب التاني النهارده، والتالت بعد عشرة أيام.",
+   "start": 889.4,
+   "end": 895.68
+  },
+  {
+   "n": 160,
+   "speaker": "Sara",
+   "en": "Dans dix jours, avec la copie de l'accusé de réception, et la copie du compte rendu.",
+   "ar": "بعد عشرة أيام، بcopy إيصال الاستلام، وcopy المحضر.",
+   "start": 896.58,
+   "end": 902.78
+  },
+  {
+   "n": 161,
+   "speaker": "Nadia",
+   "en": "Tout est copié, tout est classé, rien n'est perdu.",
+   "ar": "كله متصور، وكله متصنف، ومفيش حاجة ضايعة.",
+   "start": 903.68,
+   "end": 908.12
+  },
+  {
+   "n": 162,
+   "speaker": "Sara",
+   "en": "C'est comme ça qu'on gagne : avec des papiers et de la patience.",
+   "ar": "دي طريقة الفوز، لما نفوز: بورق وصبر.",
+   "start": 909.02,
+   "end": 913.94
+  },
+  {
+   "n": 163,
+   "speaker": "Nadia",
+   "en": "Et si on ne gagne pas ?",
+   "ar": "ولو مكسبناش؟",
+   "start": 914.84,
+   "end": 916.76
+  },
+  {
+   "n": 164,
+   "speaker": "Sara",
+   "en": "Alors les immeubles tomberont, et les habitants sauront qui a décidé.",
+   "ar": "يبقى العمارات هتقع، والسكان هيعرفوا بالظبط مين قرر وإمتى.",
+   "start": 917.66,
+   "end": 923.1
+  },
+  {
+   "n": 165,
+   "speaker": "Nadia",
+   "en": "Ce n'est pas une consolation.",
+   "ar": "دي مش عزاء.",
+   "start": 924.0,
+   "end": 926.52
+  },
+  {
+   "n": 166,
+   "speaker": "Sara",
+   "en": "Ce n'est pas une consolation, c'est une information, et elle reste.",
+   "ar": "دي مش عزاء، دي معلومة، والمعلومة بتفضل.",
+   "start": 927.42,
+   "end": 932.14
+  },
+  {
+   "n": 167,
+   "speaker": "Nadia",
+   "en": "Alors on continue, et on continue ensemble.",
+   "ar": "يبقى نكمل، ونكمل مع بعض.",
+   "start": 933.04,
+   "end": 936.92
+  },
+  {
+   "n": 168,
+   "speaker": "Sara",
+   "en": "Ensemble, oui. Et maintenant, la grammaire, avec trois choses seulement.",
+   "ar": "مع بعض، أيوه. ودلوقتي القواعد، بتلات حاجات بس.",
+   "start": 937.82,
+   "end": 943.98
+  },
+  {
+   "n": 169,
+   "speaker": "Nadia",
+   "en": "Le on, le bien que, et le en revanche.",
+   "ar": "«الناس»، و«رغم إن»، و«في المقابل».",
+   "start": 944.88,
+   "end": 950.0
+  },
+  {
+   "n": 170,
+   "speaker": "Sara",
+   "en": "On dit : une décision a été prise, et on ne dit pas par qui.",
+   "ar": "بنقول: قرار اتاخد، ومش بنقول مين خده.",
+   "start": 950.9,
+   "end": 956.14
+  },
+  {
+   "n": 171,
+   "speaker": "Nadia",
+   "en": "La phrase est passive, et elle cache celui qui décide.",
+   "ar": "الجملة مجهولة، وبتخبي اللي بيقرر.",
+   "start": 957.04,
+   "end": 961.16
+  },
+  {
+   "n": 172,
+   "speaker": "Sara",
+   "en": "Avec on, on fait la même chose, mais on met un sujet qui n'existe pas.",
+   "ar": "مع «الناس»، بنعمل نفس الحاجة، بس بنحط فاعل مش موجود.",
+   "start": 962.06,
+   "end": 967.54
+  },
+  {
+   "n": 173,
+   "speaker": "Nadia",
+   "en": "On a décidé, on a décidé... et personne n'a décidé.",
+   "ar": "«الناس قررت»، «الناس قررت»... ومحدش قرر.",
+   "start": 968.44,
+   "end": 974.2
+  },
+  {
+   "n": 174,
+   "speaker": "Sara",
+   "en": "Exactement. Bien que, maintenant : bien que la décision soit prise, on continue.",
+   "ar": "بالظبط. «رغم إن» دلوقتي: رغم إن القرار اتاخد، إحنا بنكمل.",
+   "start": 975.1,
+   "end": 982.42
+  },
+  {
+   "n": 175,
+   "speaker": "Nadia",
+   "en": "Bien que, avec le subjonctif, et en revanche pour opposer.",
+   "ar": "«رغم إن» مع صيغة الشك، و«في المقابل» للتعارض.",
+   "start": 983.32,
+   "end": 989.04
+  },
+  {
+   "n": 176,
+   "speaker": "Sara",
+   "en": "Le projet est beau, en revanche il n'y a pas de logement prévu.",
+   "ar": "المشروع حلو، في المقابل مفيش سكن متخطط.",
+   "start": 989.94,
+   "end": 994.14
+  },
+  {
+   "n": 177,
+   "speaker": "Nadia",
+   "en": "Le projet est beau, en revanche personne n'a été consulté.",
+   "ar": "المشروع حلو، في المقابل محدش اتشاور معاه.",
+   "start": 995.04,
+   "end": 999.56
+  },
+  {
+   "n": 178,
+   "speaker": "Sara",
+   "en": "Deux phrases, et tu as toute la réunion.",
+   "ar": "جملتين، وعندك الاجتماع كله.",
+   "start": 1000.46,
+   "end": 1003.42
+  },
+  {
+   "n": 179,
+   "speaker": "Nadia",
+   "en": "Deux phrases, et cent quarante signatures.",
+   "ar": "جملتين، وعريضة مية وأربعين توقيع.",
+   "start": 1004.32,
+   "end": 1007.36
+  },
+  {
+   "n": 180,
+   "speaker": "Sara",
+   "en": "C'est le quartier qui a fait le reste, à partir d'une affiche.",
+   "ar": "الحي هو اللي عمل الباقي، والحي بدأ بإعلان.",
+   "start": 1008.26,
+   "end": 1012.46
+  },
+  {
+   "n": 181,
+   "speaker": "Sara",
+   "en": "Une décision a été prise sans les habitants.",
+   "ar": "قرار اتاخد من غير السكان.",
+   "start": 1013.36,
+   "end": 1016.72
+  },
+  {
+   "n": 182,
+   "speaker": "Sara",
+   "en": "On a décidé de démolir trois immeubles.",
+   "ar": "الناس قررت تهدم تلات عمارات.",
+   "start": 1017.62,
+   "end": 1021.18
+  },
+  {
+   "n": 183,
+   "speaker": "Sara",
+   "en": "Bien que la décision soit prise, la date n'a pas été donnée.",
+   "ar": "رغم إن القرار اتاخد، التاريخ ماتقالش.",
+   "start": 1022.08,
+   "end": 1026.96
+  },
+  {
+   "n": 184,
+   "speaker": "Sara",
+   "en": "Le projet est beau, en revanche il n'y a pas de logement prévu.",
+   "ar": "المشروع حلو، في المقابل مفيش سكن متخطط.",
+   "start": 1027.86,
+   "end": 1032.98
+  },
+  {
+   "n": 185,
+   "speaker": "Sara",
+   "en": "La pétition a été déposée, et un accusé de réception a été demandé.",
+   "ar": "العريضة اتودعت، وإيصال استلام اتطلب.",
+   "start": 1033.88,
+   "end": 1039.36
+  },
+  {
+   "n": 186,
+   "speaker": "Sara",
+   "en": "Le compte rendu a été écrit, et il a été envoyé à tout le monde.",
+   "ar": "المحضر اتكتب، واتبعت للكل.",
+   "start": 1040.26,
+   "end": 1045.66
+  },
+  {
+   "n": 187,
+   "speaker": "Sara",
+   "en": "Bien qu'il ne sache pas, il l'a dit devant tout le monde.",
+   "ar": "رغم إنه مش عارف، قالها قدام الكل.",
+   "start": 1046.56,
+   "end": 1050.28
+  },
+  {
+   "n": 188,
+   "speaker": "Sara",
+   "en": "Avec on, la phrase a un sujet qui n'existe pas.",
+   "ar": "مع «الناس»، الجملة فاعلها مش موجود.",
+   "start": 1051.18,
+   "end": 1055.46
+  },
+  {
+   "n": 189,
+   "speaker": "Sara",
+   "en": "Une rue qui se réunit est déjà une rue qui résiste.",
+   "ar": "شارع بيتجمع أصلاً شارع بيقاوم.",
+   "start": 1056.36,
+   "end": 1060.64
+  },
+  {
+   "n": 190,
+   "speaker": "Sara",
+   "en": "Une habitude dure plus longtemps qu'une colère.",
+   "ar": "العادة بتعيش أكتر من الغضب.",
+   "start": 1061.54,
+   "end": 1064.94
+  },
+  {
+   "n": 191,
+   "speaker": "Sara",
+   "en": "Nous avons sauvé une rue, ou nous avons commencé à la sauver.",
+   "ar": "أنقذنا شارع، أو بدأنا ننقذه.",
+   "start": 1065.84,
+   "end": 1071.32
+  },
+  {
+   "n": 192,
+   "speaker": "Sara",
+   "en": "Dans le prochain épisode, on prépare un déménagement, et on décide ce qu'on garde.",
+   "ar": "في الحلقة الجاية، بنجهز نقل، وبنقرر نحتفظ بإيه.",
+   "start": 1072.22,
+   "end": 1077.98
+  },
+  {
+   "n": 193,
+   "speaker": "Sara",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "البودكاست ده جزء من رحلتكم في الفرنساوي مع فيديوهاتكم اليومية.",
+   "start": 1078.88,
+   "end": 1084.52
+  },
+  {
+   "n": 194,
+   "speaker": "Sara",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "اتفرجوا على الفيديو كل يوم، احفظوا جملكم، واسمعوا البودكاست.",
+   "start": 1085.42,
+   "end": 1092.46
+  },
+  {
+   "n": 195,
+   "speaker": "Sara",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شويّة شويّة، يوم بعد يوم، هتتكلموا فرنساوي.",
+   "start": 1093.36,
+   "end": 1098.6
+  },
+  {
+   "n": 196,
+   "speaker": "Sara",
+   "en": "Merci d'avoir écouté Français Facile, niveau B1.",
+   "ar": "شكراً إنكم سمعتوا «فرنسي فاسيل»، المستوى B1.",
+   "start": 1099.5,
+   "end": 1103.86
+  },
+  {
+   "n": 197,
+   "speaker": "Sara",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "كمّلوا تمرين، وكمّلوا ابتسامة، وأشوفكم قريب.",
+   "start": 1104.76,
+   "end": 1110.24
+  },
+  {
+   "n": 198,
+   "speaker": "Sara",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "آخر مرة، شعارنا: اسمع، كرّر، احفظ.",
+   "start": 1111.14,
+   "end": 1117.94
+  },
+  {
+   "n": 199,
+   "speaker": "Sara",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "اسمع. كرّر. احفظ.",
+   "start": 1118.84,
+   "end": 1123.0
+  },
+  {
+   "n": 200,
+   "speaker": "Sara",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "لحد الحلقة الجاية على «فرنسي فاسيل».",
+   "start": 1123.9,
+   "end": 1126.34
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep08/lines/",
+  "ext": "mp3",
+  "count": 200,
+  "ver": "96465efc",
+  "prefix": "fr-b1-ep08",
+  "bytes": 7715112
+ }
+}

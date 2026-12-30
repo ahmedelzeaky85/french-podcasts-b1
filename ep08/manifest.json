@@ -1,0 +1,42 @@
+{
+ "id": "fr-b1-ep08",
+ "order": 8,
+ "level": "B1",
+ "language": "fr",
+ "titleFr": "Le quartier qui change",
+ "titleAr": "الحي اللي بيتغير",
+ "durationSeconds": 1126.34,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24692785,
+   "sha256": "9b28f9556aa2a726afe8376920a76ca77f8b91c99dcec8b36ffef47e9f78a146"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 19978331,
+   "sha256": "b21591f546fdef255a22c9639768373ae3f1aa70d18b85d85e085f04966e89fc"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11888642,
+   "sha256": "f1a7fd44a2bf784c8d2ac9349251f3d9dc2008e3a731f0ef9d2e3ea8f686373a"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 200,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep08/lines/",
+  "ext": "mp3",
+  "count": 200,
+  "ver": "96465efc",
+  "prefix": "fr-b1-ep08",
+  "bytes": 7715112
+ },
+ "arVtt": "ep08.ar.vtt",
+ "arVttBytes": 21597,
+ "arVttSha256": "51d468a21d5b207b1cba6001ce10aa4c7748b8a7abc6e233de9d5de328dd8486",
+ "arabicLatinLines": []
+}
