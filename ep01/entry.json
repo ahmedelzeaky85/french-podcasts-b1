@@ -1,0 +1,1611 @@
+{
+ "id": "fr-b1-ep01",
+ "kind": "podcast",
+ "level": "B1",
+ "order": 1,
+ "titleEn": "La panne d'électricité",
+ "titleAr": "القطعة الكهربا",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1176.36,
+ "renditions": [],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": null,
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Sara",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بيكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.24
+  },
+  {
+   "n": 2,
+   "speaker": "Sara",
+   "en": "C'est le niveau B1, épisode un. Bienvenue au niveau B1.",
+   "ar": "ده المستوى B1، الحلقة الأولى. أهلاً بيكم في مستوى B1.",
+   "start": 8.14,
+   "end": 13.34
+  },
+  {
+   "n": 3,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, nous allons écouter une histoire très simple, et très française.",
+   "ar": "النهارده هنسمع حكاية بسيطة جداً، وفرنساوية جداً.",
+   "start": 14.24,
+   "end": 20.28
+  },
+  {
+   "n": 4,
+   "speaker": "Sara",
+   "en": "Un immeuble entier se retrouve sans électricité, un soir d'hiver.",
+   "ar": "عمارة كاملة تبقى من غير كهربا، في ليلة شتا.",
+   "start": 21.18,
+   "end": 26.3
+  },
+  {
+   "n": 5,
+   "speaker": "Sara",
+   "en": "Et dans cette histoire, nous allons apprendre une chose nouvelle : le passif.",
+   "ar": "وفي الحكاية دي، هنتعلم حاجة جديدة: المبني للمجهول.",
+   "start": 27.2,
+   "end": 33.04
+  },
+  {
+   "n": 6,
+   "speaker": "Sara",
+   "en": "En français, on dit « on a coupé l'électricité » ou « l'électricité a été coupée ».",
+   "ar": "في الفرنساوي، نقدر نقول «حد قطع الكهربا»، أو «الكهربا اتقطعت».",
+   "start": 33.94,
+   "end": 40.82
+  },
+  {
+   "n": 7,
+   "speaker": "Sara",
+   "en": "Les deux sont corrects, mais ils ne racontent pas la même chose.",
+   "ar": "الاتنين صح، بس مش بيحكوا نفس الحاجة.",
+   "start": 41.72,
+   "end": 46.44
+  },
+  {
+   "n": 8,
+   "speaker": "Sara",
+   "en": "Avec « on », on ne sait pas qui. Avec le passif, on choisit de le taire.",
+   "ar": "بـ«on» إحنا مش عارفين مين. وبالمبني للمجهول، إحنا بنختار مش نقول.",
+   "start": 47.34,
+   "end": 54.18
+  },
+  {
+   "n": 9,
+   "speaker": "Sara",
+   "en": "C'est une différence de point de vue, et c'est le sujet du niveau B1.",
+   "ar": "ده فرق في زاوية النظر، وده بالظبط موضوع مستوى B1.",
+   "start": 55.08,
+   "end": 60.04
+  },
+  {
+   "n": 10,
+   "speaker": "Sara",
+   "en": "Écoutez la conversation, puis écoutez encore, et répétez les phrases utiles.",
+   "ar": "اسمعوا المحادثة، وبعدين اسمعوا تاني، وكرّروا الجمل المفيدة.",
+   "start": 60.94,
+   "end": 66.66
+  },
+  {
+   "n": 11,
+   "speaker": "Sara",
+   "en": "Les mots de l'histoire sont ceux de l'immeuble : compteur, syndic, charges.",
+   "ar": "كلمات الحكاية دي هي كلمات العمارة: العداد، إدارة العمارة، والمصاريف.",
+   "start": 67.56,
+   "end": 74.12
+  },
+  {
+   "n": 12,
+   "speaker": "Sara",
+   "en": "Vous êtes prêts ? Commençons.",
+   "ar": "جاهزين؟ نبدأ.",
+   "start": 75.02,
+   "end": 77.38
+  },
+  {
+   "n": 13,
+   "speaker": "Omar",
+   "en": "Il est huit heures du soir, et nous rentrons du travail.",
+   "ar": "الساعة تمنية بالليل، وإحنا راجعين من الشغل، سارة وأنا.",
+   "start": 78.28,
+   "end": 82.52
+  },
+  {
+   "n": 14,
+   "speaker": "Sara",
+   "en": "La rue est éclairée, mais notre immeuble est complètement noir.",
+   "ar": "الشارع منوّر، بس عمارتنا سودا خالص.",
+   "start": 83.42,
+   "end": 88.66
+  },
+  {
+   "n": 15,
+   "speaker": "Omar",
+   "en": "Pas une lumière dans l'escalier, pas une lumière dans la cage d'ascenseur.",
+   "ar": "ولا نور في السلم، ولا نور في بير الأسانسير.",
+   "start": 89.56,
+   "end": 96.08
+  },
+  {
+   "n": 16,
+   "speaker": "Sara",
+   "en": "La porte de l'immeuble est ouverte, et quelqu'un parle à l'intérieur.",
+   "ar": "باب العمارة مفتوح، وفيه حد بيتكلم جوّه.",
+   "start": 96.98,
+   "end": 102.06
+  },
+  {
+   "n": 17,
+   "speaker": "Am Ahmed",
+   "en": "Attention, il y a une marche. Je suis là, avec ma lampe.",
+   "ar": "خدوا بالكم، فيه درجة. أنا هنا، ومعايا الكشاف.",
+   "start": 102.96,
+   "end": 107.68
+  },
+  {
+   "n": 18,
+   "speaker": "Omar",
+   "en": "Am Ahmed ! Qu'est-ce qui s'est passé ? Pourquoi tout est éteint ?",
+   "ar": "عم أحمد! إيه اللي حصل؟ ليه كل حاجة مطفية؟",
+   "start": 108.58,
+   "end": 112.54
+  },
+  {
+   "n": 19,
+   "speaker": "Am Ahmed",
+   "en": "L'électricité a été coupée à cinq heures, et personne ne nous a prévenus.",
+   "ar": "الكهربا اتقطعت الساعة خمسة، ومحدش بلّغنا.",
+   "start": 113.44,
+   "end": 119.32
+  },
+  {
+   "n": 20,
+   "speaker": "Sara",
+   "en": "Coupée par qui ? Par la compagnie, ou par l'immeuble ?",
+   "ar": "اتقطعت من مين؟ من الشركة، ولا من العمارة؟",
+   "start": 120.22,
+   "end": 124.62
+  },
+  {
+   "n": 21,
+   "speaker": "Am Ahmed",
+   "en": "Par l'immeuble. La décision a été prise par le syndic.",
+   "ar": "من العمارة. يعني، ده اللي بيتقال. القرار اتاخد من إدارة العمارة.",
+   "start": 125.52,
+   "end": 130.76
+  },
+  {
+   "n": 22,
+   "speaker": "Omar",
+   "en": "Le syndic a coupé l'électricité ? Mais c'est illégal, non ?",
+   "ar": "إدارة العمارة قطعت الكهربا؟ بس ده مش قانوني، صح؟",
+   "start": 131.66,
+   "end": 135.94
+  },
+  {
+   "n": 23,
+   "speaker": "Am Ahmed",
+   "en": "Il paraît que les charges n'ont pas été payées depuis six mois.",
+   "ar": "بيقولوا إن المصاريف ما اتدفعتش من ست شهور.",
+   "start": 136.84,
+   "end": 141.08
+  },
+  {
+   "n": 24,
+   "speaker": "Sara",
+   "en": "Six mois ? Mais nous, nous payons chaque mois, à la même date.",
+   "ar": "ست شهور؟ بس إحنا بندفع كل شهر، في نفس التاريخ.",
+   "start": 141.98,
+   "end": 147.02
+  },
+  {
+   "n": 25,
+   "speaker": "Am Ahmed",
+   "en": "Moi aussi je paie. Mais tout le monde n'est pas comme nous.",
+   "ar": "أنا كمان بدفع. بس مش كل الناس زيّنا يا بنتي.",
+   "start": 147.92,
+   "end": 151.88
+  },
+  {
+   "n": 26,
+   "speaker": "Omar",
+   "en": "Et l'ascenseur ? Il a été bloqué avec quelqu'un dedans ?",
+   "ar": "والأسانسير؟ اتحبس فيه حد؟",
+   "start": 152.78,
+   "end": 156.46
+  },
+  {
+   "n": 27,
+   "speaker": "Am Ahmed",
+   "en": "Non, heureusement. Il a été arrêté entre deux étages, mais il était vide.",
+   "ar": "لأ، الحمد لله. وقف بين دورين، بس كان فاضي.",
+   "start": 157.36,
+   "end": 162.84
+  },
+  {
+   "n": 28,
+   "speaker": "Sara",
+   "en": "Il y a une vieille dame au quatrième, et huit étages, c'est long.",
+   "ar": "فيه ست كبيرة في التاني، مش هتقدر تطلع تمن أدوار.",
+   "start": 163.74,
+   "end": 168.98
+  },
+  {
+   "n": 29,
+   "speaker": "Am Ahmed",
+   "en": "Je sais. C'est pour ça que je suis descendu avec ma lampe.",
+   "ar": "عارف. عشان كده نزلت بالكشاف بتاعي.",
+   "start": 169.88,
+   "end": 173.96
+  },
+  {
+   "n": 30,
+   "speaker": "Omar",
+   "en": "On monte ensemble. Vous éclairez, et nous portons vos affaires.",
+   "ar": "هنطلع مع بعض. إنت تنوّر، وإحنا نشيل حاجتك.",
+   "start": 174.86,
+   "end": 180.38
+  },
+  {
+   "n": 31,
+   "speaker": "Am Ahmed",
+   "en": "Merci mon fils. L'escalier est long quand il est noir.",
+   "ar": "شكراً يا ابني. السلم بيبقى طويل وهو مطفّي.",
+   "start": 181.28,
+   "end": 185.92
+  },
+  {
+   "n": 32,
+   "speaker": "Sara",
+   "en": "C'est vrai. On ne voit pas les marches, et on compte les étages.",
+   "ar": "ده صح. إحنا مش شايفين الدرج، وبنعدّ كل دور بصوت عالي.",
+   "start": 186.82,
+   "end": 191.3
+  },
+  {
+   "n": 33,
+   "speaker": "Omar",
+   "en": "Un, deux, trois. Attention, il y a un vélo sur le palier.",
+   "ar": "واحد، اتنين، تلاتة. خدوا بالكم، فيه عجلة على البسطة.",
+   "start": 192.2,
+   "end": 199.64
+  },
+  {
+   "n": 34,
+   "speaker": "Am Ahmed",
+   "en": "Ce vélo est là depuis deux ans. Il a été abandonné par un voisin.",
+   "ar": "العجلة دي هنا من سنتين. ابن اللي في التالت سابها.",
+   "start": 200.54,
+   "end": 206.94
+  },
+  {
+   "n": 35,
+   "speaker": "Sara",
+   "en": "Tout l'immeuble raconte son histoire dans le noir, et c'est plus facile.",
+   "ar": "العمارة كلها بتحكي حكايتها في الضلمة، وده أسهل.",
+   "start": 207.84,
+   "end": 213.16
+  },
+  {
+   "n": 36,
+   "speaker": "Omar",
+   "en": "Dans le noir, les gens parlent. C'est peut-être la seule bonne chose.",
+   "ar": "في الضلمة الناس بتتكلم. يمكن دي الحاجة الحلوة الوحيدة.",
+   "start": 214.06,
+   "end": 219.22
+  },
+  {
+   "n": 37,
+   "speaker": "Am Ahmed",
+   "en": "Attendez. Écoutez. Il y a du monde au premier, chez la voisine.",
+   "ar": "استنوا. اسمعوا. فيه ناس في الأول، عند الجيران.",
+   "start": 220.12,
+   "end": 225.16
+  },
+  {
+   "n": 38,
+   "speaker": "Sara",
+   "en": "On entend des voix, et une porte qui s'ouvre et se ferme.",
+   "ar": "بنسمع أصوات، وباب بيفتح ويقفل.",
+   "start": 226.06,
+   "end": 230.98
+  },
+  {
+   "n": 39,
+   "speaker": "Omar",
+   "en": "Allons voir. Si l'immeuble est réuni, autant être ensemble.",
+   "ar": "يلا نشوف. لو العمارة مجتمعة، يبقى نبقى مع بعض.",
+   "start": 231.88,
+   "end": 236.68
+  },
+  {
+   "n": 40,
+   "speaker": "Am Ahmed",
+   "en": "La voisine du premier a des bougies, et elle en donne à tous.",
+   "ar": "الجارة اللي في الأول عندها شمع. بتدي لكل الناس.",
+   "start": 237.58,
+   "end": 242.06
+  },
+  {
+   "n": 41,
+   "speaker": "Sara",
+   "en": "C'est elle qui a ouvert sa porte la première, je parie.",
+   "ar": "هي أول واحدة فتحت بابها، أظن.",
+   "start": 242.96,
+   "end": 246.8
+  },
+  {
+   "n": 42,
+   "speaker": "Am Ahmed",
+   "en": "Oui. Quand l'électricité a été coupée, elle a allumé six bougies.",
+   "ar": "آه. لما الكهربا اتقطعت، هي ولّعت ست شمعات.",
+   "start": 247.7,
+   "end": 252.94
+  },
+  {
+   "n": 43,
+   "speaker": "Omar",
+   "en": "Six bougies, et un escalier plein de voisins. On dirait une fête.",
+   "ar": "ست شمعات، وسلم مليان جيران. شكله فرح.",
+   "start": 253.84,
+   "end": 259.4
+  },
+  {
+   "n": 44,
+   "speaker": "Sara",
+   "en": "Ce n'est pas une fête, mais ce n'est pas triste non plus.",
+   "ar": "ده مش فرح، بس مش حزين كمان.",
+   "start": 260.3,
+   "end": 264.22
+  },
+  {
+   "n": 45,
+   "speaker": "Am Ahmed",
+   "en": "Entrez. On va s'asseoir et comprendre ce qui s'est passé.",
+   "ar": "ادخلوا. هنقعد ونفهم اللي حصل.",
+   "start": 265.12,
+   "end": 269.28
+  },
+  {
+   "n": 46,
+   "speaker": "Voisine",
+   "en": "Entrez. J'ai du thé, des bougies, et une chaise pour chacun.",
+   "ar": "ادخلوا، ادخلوا. عندي شاي، وعندي شمع، وعندي كرسي لكل واحد.",
+   "start": 270.18,
+   "end": 275.62
+  },
+  {
+   "n": 47,
+   "speaker": "Omar",
+   "en": "Merci. Votre appartement est le seul endroit éclairé de l'immeuble.",
+   "ar": "شكراً. شقتك هي المكان المنوّر الوحيد في العمارة.",
+   "start": 276.52,
+   "end": 281.8
+  },
+  {
+   "n": 48,
+   "speaker": "Voisine",
+   "en": "Asseyez-vous. On va tout vous expliquer, parce que c'est une histoire bête.",
+   "ar": "اقعدوا. هنشرحلكم كل حاجة، لأن دي حكاية غبية.",
+   "start": 282.7,
+   "end": 287.22
+  },
+  {
+   "n": 49,
+   "speaker": "Sara",
+   "en": "Une histoire bête, avec une facture au milieu.",
+   "ar": "حكاية غبية، وفيها فاتورة في النص.",
+   "start": 288.12,
+   "end": 292.28
+  },
+  {
+   "n": 50,
+   "speaker": "Voisine",
+   "en": "Exactement. Une facture, et une décision prise sans nous.",
+   "ar": "بالظبط. فاتورة، وقرار اتاخد من غيرنا.",
+   "start": 293.18,
+   "end": 298.1
+  },
+  {
+   "n": 51,
+   "speaker": "Am Ahmed",
+   "en": "La lettre du syndic a été envoyée il y a deux semaines. Personne ne l'a lue.",
+   "ar": "خطاب الإدارة اتبعت من أسبوعين، بس محدش قراه.",
+   "start": 299.0,
+   "end": 305.72
+  },
+  {
+   "n": 52,
+   "speaker": "Omar",
+   "en": "Elle a été mise où, cette lettre ? Derrière la porte ?",
+   "ar": "الخطاب ده اتحط فين؟ على لوحة المدخل؟",
+   "start": 306.62,
+   "end": 310.5
+  },
+  {
+   "n": 53,
+   "speaker": "Voisine",
+   "en": "Derrière la porte, sous les publicités. C'est là que tout disparaît.",
+   "ar": "ورا الباب، تحت الإعلانات. هناك كل حاجة بتختفي.",
+   "start": 311.4,
+   "end": 316.44
+  },
+  {
+   "n": 54,
+   "speaker": "Sara",
+   "en": "Alors la décision a été prise, mais l'information n'a jamais été reçue.",
+   "ar": "يعني القرار اتاخد، بس المعلومة عمرها ما وصلت.",
+   "start": 317.34,
+   "end": 323.66
+  },
+  {
+   "n": 55,
+   "speaker": "Am Ahmed",
+   "en": "C'est exactement ça. Et ce soir, l'électricité a été coupée.",
+   "ar": "ده بالظبط. والليلة، الكهربا اتقطعت.",
+   "start": 324.56,
+   "end": 330.08
+  },
+  {
+   "n": 56,
+   "speaker": "Voisine",
+   "en": "Je paie tous les mois, en espèces, chez le syndic.",
+   "ar": "أنا بدفع كل شهر، وبدفع كاش، عند الإدارة.",
+   "start": 330.98,
+   "end": 335.22
+  },
+  {
+   "n": 57,
+   "speaker": "Sara",
+   "en": "Vous avez un reçu ? Une preuve que vous avez payé ?",
+   "ar": "عندك إيصال؟ دليل إنك دفعت؟",
+   "start": 336.12,
+   "end": 340.4
+  },
+  {
+   "n": 58,
+   "speaker": "Voisine",
+   "en": "J'ai un carnet, avec la date et la signature.",
+   "ar": "عندي كراسة، فيها التاريخ والتوقيع. في الدرج.",
+   "start": 341.3,
+   "end": 345.74
+  },
+  {
+   "n": 59,
+   "speaker": "Omar",
+   "en": "Gardez-le. Ce carnet est la preuve que la dette n'est pas la vôtre.",
+   "ar": "خليها معاك. الكراسة دي دليل إن الدين مش دينك.",
+   "start": 346.64,
+   "end": 351.32
+  },
+  {
+   "n": 60,
+   "speaker": "Am Ahmed",
+   "en": "J'ai payé en janvier, et je n'ai rien demandé. C'est normal, non ?",
+   "ar": "أنا دفعت في يناير، ومطلبتش حاجة. ده طبيعي، صح؟",
+   "start": 352.22,
+   "end": 356.46
+  },
+  {
+   "n": 61,
+   "speaker": "Sara",
+   "en": "C'est normal, mais ce n'est pas suffisant. Il faut une trace.",
+   "ar": "ده طبيعي، بس مش كفاية. لازم يبقى فيه أثر.",
+   "start": 357.36,
+   "end": 362.24
+  },
+  {
+   "n": 62,
+   "speaker": "Omar",
+   "en": "Dans cet immeuble, l'argent a été donné, et rien n'a été noté.",
+   "ar": "في العمارة دي، الفلوس اتدفعت، ومفيش حاجة اتكتبت.",
+   "start": 363.14,
+   "end": 368.14
+  },
+  {
+   "n": 63,
+   "speaker": "Voisine",
+   "en": "Le syndic dit que l'argent n'a pas été reçu. Nous disons le contraire.",
+   "ar": "الإدارة بتقول الفلوس ما وصلتش. وإحنا بنقول العكس.",
+   "start": 369.04,
+   "end": 374.32
+  },
+  {
+   "n": 64,
+   "speaker": "Sara",
+   "en": "Alors c'est un problème de preuve, pas un problème d'argent.",
+   "ar": "يبقى دي مشكلة دليل، مش مشكلة فلوس.",
+   "start": 375.22,
+   "end": 379.46
+  },
+  {
+   "n": 65,
+   "speaker": "Am Ahmed",
+   "en": "Ma fille, tu parles comme un juge. C'est bien, continue.",
+   "ar": "يا بنتي، إنت بتتكلمي زي القاضي. ده كويس، كمّلي.",
+   "start": 380.36,
+   "end": 385.24
+  },
+  {
+   "n": 66,
+   "speaker": "Omar",
+   "en": "Elle a raison. Si la preuve existe, la coupure est une erreur.",
+   "ar": "هي معاها حق. لو الدليل محفوظ، يبقى القطع غلطة.",
+   "start": 386.14,
+   "end": 391.1
+  },
+  {
+   "n": 67,
+   "speaker": "Voisine",
+   "en": "Sans preuve, c'est notre parole contre la leur.",
+   "ar": "ولو الدليل مش محفوظ، يبقى كلامنا قصاد كلامهم.",
+   "start": 392.0,
+   "end": 395.48
+  },
+  {
+   "n": 68,
+   "speaker": "Sara",
+   "en": "Ce soir, tout le monde a cherché ses papiers avec une bougie.",
+   "ar": "الليلة، كل الناس دوّرت على ورقها بشمعة.",
+   "start": 396.38,
+   "end": 401.38
+  },
+  {
+   "n": 69,
+   "speaker": "Omar",
+   "en": "Et tout le monde a trouvé quelque chose : un reçu, un carnet.",
+   "ar": "وكل الناس لقيت حاجة. إيصال، كراسة، رسالة.",
+   "start": 402.28,
+   "end": 407.76
+  },
+  {
+   "n": 70,
+   "speaker": "Am Ahmed",
+   "en": "Moi, j'ai trouvé la lettre du syndic, pliée en quatre, dans ma poche.",
+   "ar": "أنا لقيت خطاب الإدارة، مطبوق أربعة، في جيبي.",
+   "start": 408.66,
+   "end": 413.9
+  },
+  {
+   "n": 71,
+   "speaker": "Sara",
+   "en": "Vous l'avez lue ? Qu'est-ce qui est écrit exactement ?",
+   "ar": "قريته؟ مكتوب فيه إيه بالظبط؟",
+   "start": 414.8,
+   "end": 418.2
+  },
+  {
+   "n": 72,
+   "speaker": "Am Ahmed",
+   "en": "« Les charges du bâtiment n'ont pas été réglées depuis six mois. »",
+   "ar": "«مصاريف العمارة ما اتدفعتش من ست شهور».",
+   "start": 419.1,
+   "end": 423.94
+  },
+  {
+   "n": 73,
+   "speaker": "Voisine",
+   "en": "Six mois, c'est faux. Moi, j'ai payé en novembre, et en décembre.",
+   "ar": "ست شهور ده غلط. أنا دفعت في نوفمبر، وفي ديسمبر.",
+   "start": 424.84,
+   "end": 430.56
+  },
+  {
+   "n": 74,
+   "speaker": "Omar",
+   "en": "Donc la lettre est fausse, ou elle parle de certains appartements.",
+   "ar": "يعني الخطاب غلط، ولا بيتكلم عن شقق معينة بس.",
+   "start": 431.46,
+   "end": 436.66
+  },
+  {
+   "n": 75,
+   "speaker": "Sara",
+   "en": "Voilà la bonne question. Une lettre peut être vraie et injuste.",
+   "ar": "دي السؤال الصح. الخطاب ممكن يكون صح وظالم في نفس الوقت.",
+   "start": 437.56,
+   "end": 442.64
+  },
+  {
+   "n": 76,
+   "speaker": "Am Ahmed",
+   "en": "Explique, parce que je ne comprends pas bien.",
+   "ar": "اشرحيلي، لأني مش فاهم كويس.",
+   "start": 443.54,
+   "end": 446.54
+  },
+  {
+   "n": 77,
+   "speaker": "Sara",
+   "en": "Si trois appartements n'ont pas payé, « les charges n'ont pas été réglées » est vrai.",
+   "ar": "لو تلات شقق ما دفعوش، جملة «المصاريف ما اتدفعتش» تبقى صح.",
+   "start": 447.44,
+   "end": 453.08
+  },
+  {
+   "n": 78,
+   "speaker": "Sara",
+   "en": "Mais elle fait croire que personne n'a payé, et ça, c'est injuste.",
+   "ar": "بس هي بتخلّي الواحد يفتكر إن محدش دفع، وده ظلم.",
+   "start": 453.98,
+   "end": 458.82
+  },
+  {
+   "n": 79,
+   "speaker": "Omar",
+   "en": "C'est la force du passif : il cache celui qui agit.",
+   "ar": "دي قوة المبني للمجهول: بيخفي اللي عمل، وبيكبّر النتيجة.",
+   "start": 459.72,
+   "end": 463.88
+  },
+  {
+   "n": 80,
+   "speaker": "Voisine",
+   "en": "Alors il faut écrire une réponse, et nommer les gens.",
+   "ar": "يبقى لازم نكتب رد، وفي الرد، نسمّي الناس.",
+   "start": 464.78,
+   "end": 468.66
+  },
+  {
+   "n": 81,
+   "speaker": "Sara",
+   "en": "Exactement. « Nous avons payé » est plus fort que le passif.",
+   "ar": "بالظبط. «إحنا دفعنا» أقوى من «المصاريف اتدفعت».",
+   "start": 469.56,
+   "end": 474.76
+  },
+  {
+   "n": 82,
+   "speaker": "Am Ahmed",
+   "en": "Je peux écrire, mais lentement, et je fais des fautes.",
+   "ar": "أنا أقدر أكتب، بس خطي بطيء، وبعمل غلطات.",
+   "start": 475.66,
+   "end": 481.02
+  },
+  {
+   "n": 83,
+   "speaker": "Omar",
+   "en": "On écrit ensemble. Vous dictez, et Sara écrit. Elle écrit très bien.",
+   "ar": "هنكتب مع بعض. إنت تملي، وسارة تكتب. هي بتكتب كويس جداً.",
+   "start": 481.92,
+   "end": 489.0
+  },
+  {
+   "n": 84,
+   "speaker": "Voisine",
+   "en": "Et moi, j'apporte le carnet, le reçu, et les bougies.",
+   "ar": "وأنا هجيب الكراسة، والإيصال، والشمع.",
+   "start": 489.9,
+   "end": 494.78
+  },
+  {
+   "n": 85,
+   "speaker": "Sara",
+   "en": "Les bougies ne sont pas nécessaires, mais elles sont gentilles.",
+   "ar": "الشمع مش ضروري، بس هو لطف.",
+   "start": 495.68,
+   "end": 499.72
+  },
+  {
+   "n": 86,
+   "speaker": "Voisine",
+   "en": "Les bougies ont été allumées pour la première fois depuis dix ans.",
+   "ar": "الشمع اتولّع أول مرة من عشر سنين، الليلة دي.",
+   "start": 500.62,
+   "end": 506.06
+  },
+  {
+   "n": 87,
+   "speaker": "Omar",
+   "en": "Dix ans sans coupure ? Alors ce soir est un anniversaire triste.",
+   "ar": "عشر سنين من غير قطع؟ يبقى الليلة عيد ميلاد حزين.",
+   "start": 506.96,
+   "end": 512.6
+  },
+  {
+   "n": 88,
+   "speaker": "Am Ahmed",
+   "en": "Trente ans dans cet immeuble, et je n'ai jamais vu ça.",
+   "ar": "تلاتين سنة وأنا في العمارة دي، وعمري ما شفت كده.",
+   "start": 513.5,
+   "end": 517.34
+  },
+  {
+   "n": 89,
+   "speaker": "Sara",
+   "en": "Trente ans, et ce soir, la première réunion du bâtiment dans un appartement.",
+   "ar": "تلاتين سنة، والليلة أول اجتماع للعمارة في شقة.",
+   "start": 518.24,
+   "end": 524.52
+  },
+  {
+   "n": 90,
+   "speaker": "Voisine",
+   "en": "La réunion a été décidée en cinq minutes.",
+   "ar": "الاجتماع اتقرر في خمس دقايق، وكل الناس جم.",
+   "start": 525.42,
+   "end": 529.06
+  },
+  {
+   "n": 91,
+   "speaker": "Omar",
+   "en": "Parce que la panne a été vécue par tout le monde.",
+   "ar": "لأن القطعة عاشها كل الناس، مش إحنا بس.",
+   "start": 529.96,
+   "end": 533.56
+  },
+  {
+   "n": 92,
+   "speaker": "Sara",
+   "en": "Une panne partagée se règle. Une panne seule est une plainte.",
+   "ar": "قطعة مشتركة بتحلّ. قطعة لوحدك بتبقى شكوى.",
+   "start": 534.46,
+   "end": 539.58
+  },
+  {
+   "n": 93,
+   "speaker": "Am Ahmed",
+   "en": "Écris ça dans la lettre. C'est une bonne phrase.",
+   "ar": "اكتبي ده في الخطاب. دي جملة كويسة.",
+   "start": 540.48,
+   "end": 543.76
+  },
+  {
+   "n": 94,
+   "speaker": "Voisine",
+   "en": "Attendez. On frappe à la porte. C'est peut-être le troisième.",
+   "ar": "استنوا. فيه حد بيخبط. يمكن اللي في التالت.",
+   "start": 544.66,
+   "end": 549.14
+  },
+  {
+   "n": 95,
+   "speaker": "Omar",
+   "en": "Ou le syndic, qui a vu la lumière et qui vient voir.",
+   "ar": "أو الإدارة، شافت النور وجاية تشوف.",
+   "start": 550.04,
+   "end": 554.2
+  },
+  {
+   "n": 96,
+   "speaker": "Sara",
+   "en": "Dans les deux cas, la réunion continue, et elle continue bien.",
+   "ar": "في الحالتين، الاجتماع مكمّل، ومكمّل كويس.",
+   "start": 555.1,
+   "end": 559.98
+  },
+  {
+   "n": 97,
+   "speaker": "Am Ahmed",
+   "en": "Ouvre la porte, mon fils. Ici, ce soir, tout le monde entre.",
+   "ar": "افتح الباب يا ابني. هنا، الليلة، كل الناس بتدخل.",
+   "start": 560.88,
+   "end": 566.56
+  },
+  {
+   "n": 98,
+   "speaker": "Voisine",
+   "en": "C'est le monsieur du troisième, avec sa fille. Entrez, entrez.",
+   "ar": "ده الراجل بتاع التالت، ومعاه بنته. ادخلوا، ادخلوا.",
+   "start": 567.46,
+   "end": 572.34
+  },
+  {
+   "n": 99,
+   "speaker": "Voisine",
+   "en": "Vous avez une lampe de téléphone ? Parfait, on en a besoin.",
+   "ar": "عندكم كشاف موبايل؟ تمام، إحنا محتاجينه.",
+   "start": 573.24,
+   "end": 577.36
+  },
+  {
+   "n": 100,
+   "speaker": "Omar",
+   "en": "Nous avons deux téléphones, et une batterie. Ça suffit pour écrire.",
+   "ar": "عندنا تليفونين، وبطارية. ده كفاية للكتابة.",
+   "start": 578.26,
+   "end": 582.78
+  },
+  {
+   "n": 101,
+   "speaker": "Sara",
+   "en": "Asseyez-vous. On écrit au syndic, et on a besoin de vos dates.",
+   "ar": "اقعدوا. إحنا بنكتب رد للإدارة، ومحتاجين تواريخكم.",
+   "start": 583.68,
+   "end": 588.08
+  },
+  {
+   "n": 102,
+   "speaker": "Voisine",
+   "en": "Chacun donne ses dates, et Sara écrit. C'est simple, et c'est organisé.",
+   "ar": "كل واحد يقول تواريخه، وسارة بتكتب. ده بسيط، وده منظم.",
+   "start": 588.98,
+   "end": 595.06
+  },
+  {
+   "n": 103,
+   "speaker": "Am Ahmed",
+   "en": "Moi : janvier, février, et mars. Trois mois payés, trois reçus.",
+   "ar": "أنا: يناير، فبراير، ومارس. تلات شهور مدفوعة، وتلات إيصالات.",
+   "start": 595.96,
+   "end": 603.36
+  },
+  {
+   "n": 104,
+   "speaker": "Omar",
+   "en": "Et moi : les six mois, payés par virement, avec les relevés.",
+   "ar": "وأنا: الست شهور، مدفوعة بتحويل، ومعايا الكشوف.",
+   "start": 604.26,
+   "end": 608.98
+  },
+  {
+   "n": 105,
+   "speaker": "Sara",
+   "en": "Parfait. Un virement est une preuve qui ne se perd pas.",
+   "ar": "تمام. التحويل دليل مش بيضيع.",
+   "start": 609.88,
+   "end": 614.08
+  },
+  {
+   "n": 106,
+   "speaker": "Voisine",
+   "en": "Alors la lettre ne peut pas dire que rien n'a été payé.",
+   "ar": "يبقى الخطاب مش يقدر يقول إن مفيش حاجة اتدفعت.",
+   "start": 614.98,
+   "end": 619.9
+  },
+  {
+   "n": 107,
+   "speaker": "Sara",
+   "en": "La lettre dira que l'électricité a été coupée sans préavis.",
+   "ar": "الخطاب هيقول إن الكهربا اتقطعت من غير إنذار، وده صح.",
+   "start": 620.8,
+   "end": 626.28
+  },
+  {
+   "n": 108,
+   "speaker": "Omar",
+   "en": "Et que les charges ont été payées par la majorité.",
+   "ar": "وهيقول إن المصاريف اتدفعت من أغلبية الشقق.",
+   "start": 627.18,
+   "end": 630.62
+  },
+  {
+   "n": 109,
+   "speaker": "Am Ahmed",
+   "en": "Et elle demandera que l'électricité soit rétablie ce soir, pas demain.",
+   "ar": "وهيطلب إن الكهربا ترجع الليلة، مش بكره.",
+   "start": 631.52,
+   "end": 637.32
+  },
+  {
+   "n": 110,
+   "speaker": "Sara",
+   "en": "« Que l'électricité soit rétablie » : c'est un subjonctif, et c'est poli.",
+   "ar": "«إن الكهربا ترجع»: ده صيغة شرطية، وهو مؤدب.",
+   "start": 638.22,
+   "end": 644.22
+  },
+  {
+   "n": 111,
+   "speaker": "Voisine",
+   "en": "Poli, mais ferme. C'est exactement le ton qu'il faut.",
+   "ar": "مؤدب، بس حاسم. ده بالظبط الأسلوب اللي لازم.",
+   "start": 645.12,
+   "end": 649.72
+  },
+  {
+   "n": 112,
+   "speaker": "Omar",
+   "en": "Le syndic lira trois choses : ce qui s'est passé, ce qui a été payé, ce qu'on demande.",
+   "ar": "الإدارة هتقرا تلات حاجات: اللي حصل، واللي اتدفع، واللي بنطلبه.",
+   "start": 650.62,
+   "end": 658.62
+  },
+  {
+   "n": 113,
+   "speaker": "Sara",
+   "en": "Trois parties, et pas une ligne de plus. Une lettre courte est lue.",
+   "ar": "تلات أجزاء، ومش سطر زيادة. الخطاب القصير بيتقري.",
+   "start": 659.52,
+   "end": 665.12
+  },
+  {
+   "n": 114,
+   "speaker": "Am Ahmed",
+   "en": "Écris aussi que la vieille dame du quatrième est restée dans le noir.",
+   "ar": "اكتبي كمان إن الست الكبيرة اللي في التاني قعدت في الضلمة.",
+   "start": 666.02,
+   "end": 670.98
+  },
+  {
+   "n": 115,
+   "speaker": "Voisine",
+   "en": "Et que l'ascenseur a été arrêté entre deux étages.",
+   "ar": "وإن الأسانسير وقف بين دورين، بالخطر اللي إنت عارفه.",
+   "start": 671.88,
+   "end": 675.96
+  },
+  {
+   "n": 116,
+   "speaker": "Sara",
+   "en": "Je l'écris. Ce sont les deux phrases qui font comprendre le problème.",
+   "ar": "هكتبه. دول الجملتين اللي بيخلّوا المشكلة توصل.",
+   "start": 676.86,
+   "end": 681.78
+  },
+  {
+   "n": 117,
+   "speaker": "Omar",
+   "en": "Qui signe ? Tout le monde, ou seulement trois personnes ?",
+   "ar": "مين هيوقّع؟ كل الناس، ولا تلات أشخاص بس؟",
+   "start": 682.68,
+   "end": 687.4
+  },
+  {
+   "n": 118,
+   "speaker": "Am Ahmed",
+   "en": "Tout le monde. Vingt appartements signés, ça ne s'ignore pas.",
+   "ar": "كل الناس. خطاب موقّع من عشرين شقة مش ممكن يتجاهل.",
+   "start": 688.3,
+   "end": 692.86
+  },
+  {
+   "n": 119,
+   "speaker": "Voisine",
+   "en": "Vingt signatures, et vingt noms écrits lisiblement. Pas de gribouillis.",
+   "ar": "عشرين توقيع، وعشرين اسم مكتوبين بوضوح. مش خربشة.",
+   "start": 693.76,
+   "end": 699.92
+  },
+  {
+   "n": 120,
+   "speaker": "Sara",
+   "en": "Je passe l'appartement par appartement, avec la lampe, et je fais signer.",
+   "ar": "هعدّي شقة شقة، بالكشاف، وأخلي الناس توقّع.",
+   "start": 700.82,
+   "end": 706.62
+  },
+  {
+   "n": 121,
+   "speaker": "Omar",
+   "en": "Je t'accompagne. Huit étages, deux fois, ça fait beaucoup de marches.",
+   "ar": "هكون معاك. تمن أدوار، مرتين، ده درج كتير.",
+   "start": 707.52,
+   "end": 712.8
+  },
+  {
+   "n": 122,
+   "speaker": "Voisine",
+   "en": "Et moi, je reste ici avec le thé. C'est mon rôle.",
+   "ar": "وأنا هقعد هنا بالشاي والشمع. ده دوري.",
+   "start": 713.7,
+   "end": 717.94
+  },
+  {
+   "n": 123,
+   "speaker": "Am Ahmed",
+   "en": "Chacun a un rôle, et c'est pour ça que ça marche.",
+   "ar": "كل واحد له دور، وعشان كده الحكاية ماشية.",
+   "start": 718.84,
+   "end": 722.92
+  },
+  {
+   "n": 124,
+   "speaker": "Sara",
+   "en": "En haut, au quatrième, la vieille dame nous attend avec une lampe.",
+   "ar": "فوق، في التاني، الست الكبيرة مستنيانا بكشاف.",
+   "start": 723.82,
+   "end": 729.34
+  },
+  {
+   "n": 125,
+   "speaker": "Sara",
+   "en": "Elle dit : « Je paierai encore. Mais je ne peux pas monter dans le noir. »",
+   "ar": "بتقول: «أنا دفعت، وهدفع كمان. بس مش أقدر أطلع في الضلمة».",
+   "start": 730.24,
+   "end": 736.0
+  },
+  {
+   "n": 126,
+   "speaker": "Omar",
+   "en": "Elle signe lentement, et elle demande si la lettre sera vraiment lue.",
+   "ar": "بتوقّع بهدوء، وبتسأل لو الخطاب هيتقري بجد.",
+   "start": 736.9,
+   "end": 742.34
+  },
+  {
+   "n": 127,
+   "speaker": "Sara",
+   "en": "Je lui dis que oui, parce que vingt signatures, ça se lit.",
+   "ar": "بقولها آه، لأن عشرين توقيع، دول بيتقروا.",
+   "start": 743.24,
+   "end": 747.64
+  },
+  {
+   "n": 128,
+   "speaker": "Omar",
+   "en": "Au troisième, la porte s'ouvre avant qu'on frappe. Ils attendaient.",
+   "ar": "في التالت، الباب بيفتح قبل ما نخبط. كانوا مستنيين.",
+   "start": 748.54,
+   "end": 753.94
+  },
+  {
+   "n": 129,
+   "speaker": "Sara",
+   "en": "Tout le monde attendait quelque chose, ce soir, sans savoir quoi.",
+   "ar": "كل الناس كانت مستنية حاجة، الليلة، من غير ما تعرف إيه.",
+   "start": 754.84,
+   "end": 759.32
+  },
+  {
+   "n": 130,
+   "speaker": "Am Ahmed",
+   "en": "Moi, j'attendais une occasion de connaître mes voisins. Elle est arrivée.",
+   "ar": "أنا كنت مستني فرصة أعرف جيراني. وجت.",
+   "start": 760.22,
+   "end": 766.06
+  },
+  {
+   "n": 131,
+   "speaker": "Voisine",
+   "en": "Trente ans ici, et je connais le nom du monsieur du quatrième.",
+   "ar": "تلاتين سنة في العمارة دي، ودلوقتي عرفت اسم الراجل اللي في التاني.",
+   "start": 766.96,
+   "end": 771.56
+  },
+  {
+   "n": 132,
+   "speaker": "Omar",
+   "en": "C'est triste et c'est beau en même temps, et c'est très humain.",
+   "ar": "ده حزين وحلو في نفس الوقت، وده إنساني جداً.",
+   "start": 772.46,
+   "end": 776.94
+  },
+  {
+   "n": 133,
+   "speaker": "Sara",
+   "en": "La lettre est prête. Vingt-deux signatures, et une photo de l'escalier noir.",
+   "ar": "الخطاب جاهز. اتنين وعشرين توقيع، وصورة للسلم المطفي.",
+   "start": 777.84,
+   "end": 784.48
+  },
+  {
+   "n": 134,
+   "speaker": "Omar",
+   "en": "On la met dans la boîte du syndic, et on attend demain matin.",
+   "ar": "هنحطه في صندوق الإدارة، ونستنى بكره الصبح.",
+   "start": 785.38,
+   "end": 789.22
+  },
+  {
+   "n": 135,
+   "speaker": "Am Ahmed",
+   "en": "Si rien n'est fait demain, on paie nous-mêmes.",
+   "ar": "ولو مفيش حاجة اتعملت بكره، هنكلم الشركة، وندفع إحنا.",
+   "start": 790.12,
+   "end": 793.72
+  },
+  {
+   "n": 136,
+   "speaker": "Voisine",
+   "en": "Payer deux fois, ce n'est pas une solution, c'est une fatigue.",
+   "ar": "ندفع مرتين، ده مش حل، ده تعب.",
+   "start": 794.62,
+   "end": 799.42
+  },
+  {
+   "n": 137,
+   "speaker": "Sara",
+   "en": "C'est vrai. Mais ce soir, la priorité, c'est la lumière.",
+   "ar": "ده صح. بس الليلة، الأولوية هي النور.",
+   "start": 800.32,
+   "end": 805.0
+  },
+  {
+   "n": 138,
+   "speaker": "Omar",
+   "en": "La lumière d'abord, la justice ensuite. Dans cet ordre.",
+   "ar": "النور الأول، والعدل بعده. بالترتيب ده.",
+   "start": 805.9,
+   "end": 811.1
+  },
+  {
+   "n": 139,
+   "speaker": "Sara",
+   "en": "À dix heures du soir, la porte s'ouvre, et l'escalier s'allume.",
+   "ar": "الساعة عشرة بالليل، الباب بيفتح، والسلم ينوّر.",
+   "start": 812.0,
+   "end": 817.36
+  },
+  {
+   "n": 140,
+   "speaker": "Omar",
+   "en": "L'électricité a été rétablie. Tout l'immeuble fait le même bruit : un soupir.",
+   "ar": "الكهربا رجعت. العمارة كلها بتعمل نفس الصوت: تنهيدة.",
+   "start": 818.26,
+   "end": 825.02
+  },
+  {
+   "n": 141,
+   "speaker": "Am Ahmed",
+   "en": "Le compteur a été réparé par un employé, en dix minutes.",
+   "ar": "العداد اتصلّح من موظف الشركة، في عشر دقايق.",
+   "start": 825.92,
+   "end": 830.6
+  },
+  {
+   "n": 142,
+   "speaker": "Voisine",
+   "en": "Dix minutes. Six mois de factures, et dix minutes de travail.",
+   "ar": "عشر دقايق. ست شهور فواتير، وعشر دقايق شغل.",
+   "start": 831.5,
+   "end": 837.02
+  },
+  {
+   "n": 143,
+   "speaker": "Sara",
+   "en": "La leçon de ce soir n'est pas une leçon d'électricité.",
+   "ar": "درس الليلة مش درس كهربا.",
+   "start": 837.92,
+   "end": 842.36
+  },
+  {
+   "n": 144,
+   "speaker": "Omar",
+   "en": "C'est une leçon de langue. Regardez ce que nous avons dit.",
+   "ar": "ده درس لغة. بصّوا على اللي قلناه، وعلى إزاي قلناه.",
+   "start": 843.26,
+   "end": 847.42
+  },
+  {
+   "n": 145,
+   "speaker": "Sara",
+   "en": "Au début, on a dit : « l'électricité a été coupée ».",
+   "ar": "في الأول، قلنا: «الكهربا اتقطعت». مفيش حد مسؤول.",
+   "start": 848.32,
+   "end": 853.04
+  },
+  {
+   "n": 146,
+   "speaker": "Omar",
+   "en": "À la fin : « le syndic a coupé l'électricité ». Quelqu'un est responsable.",
+   "ar": "في الآخر، قلنا: «الإدارة قطعت الكهربا». فيه حد مسؤول.",
+   "start": 853.94,
+   "end": 860.18
+  },
+  {
+   "n": 147,
+   "speaker": "Sara",
+   "en": "C'est toute la différence entre le passif et la phrase active.",
+   "ar": "ده كل الفرق بين المبني للمجهول والجملة المبنية للمعلوم.",
+   "start": 861.08,
+   "end": 866.36
+  },
+  {
+   "n": 148,
+   "speaker": "Omar",
+   "en": "Le passif raconte la chose. L'actif raconte la personne.",
+   "ar": "المجهول بيحكي اللي حصل للحاجة. والمعلوم بيحكي مين عملها.",
+   "start": 867.26,
+   "end": 873.06
+  },
+  {
+   "n": 149,
+   "speaker": "Sara",
+   "en": "« La lettre a été envoyée. » « Le syndic a envoyé la lettre. »",
+   "ar": "«الخطاب اتبعت». «الإدارة بعتت الخطاب».",
+   "start": 873.96,
+   "end": 879.28
+  },
+  {
+   "n": 150,
+   "speaker": "Omar",
+   "en": "Les deux phrases sont vraies, mais la deuxième demande une réponse.",
+   "ar": "الجملتين صح، بس التانية بتطلب رد.",
+   "start": 880.18,
+   "end": 884.94
+  },
+  {
+   "n": 151,
+   "speaker": "Sara",
+   "en": "Et voilà pourquoi le passif est si utile, et parfois si dangereux.",
+   "ar": "وعشان كده المبني للمجهول مفيد جداً، وأحياناً خطير جداً.",
+   "start": 885.84,
+   "end": 890.8
+  },
+  {
+   "n": 152,
+   "speaker": "Omar",
+   "en": "Utile dans un rapport, dangereux dans une excuse.",
+   "ar": "مفيد في تقرير، وخطير في اعتذار.",
+   "start": 891.7,
+   "end": 896.34
+  },
+  {
+   "n": 153,
+   "speaker": "Sara",
+   "en": "« Une erreur a été commise » ne nomme personne.",
+   "ar": "«حصلت غلطة» جملة مش بتسمّي حد.",
+   "start": 897.24,
+   "end": 901.4
+  },
+  {
+   "n": 154,
+   "speaker": "Omar",
+   "en": "« J'ai commis une erreur » nomme quelqu'un. C'est courageux.",
+   "ar": "«أنا عملت غلطة» جملة بتسمّي حد. ودي شجاعة.",
+   "start": 902.3,
+   "end": 907.18
+  },
+  {
+   "n": 155,
+   "speaker": "Sara",
+   "en": "Formons le passif, maintenant, parce que la forme est simple.",
+   "ar": "نكوّن المبني للمجهول، دلوقتي، لأن الشكل بسيط.",
+   "start": 908.08,
+   "end": 912.6
+  },
+  {
+   "n": 156,
+   "speaker": "Omar",
+   "en": "Être au présent, plus le participe passé : la porte est ouverte.",
+   "ar": "فعل «يكون» في الحاضر، وبعده اسم المفعول: «الباب مفتوح».",
+   "start": 913.5,
+   "end": 918.82
+  },
+  {
+   "n": 157,
+   "speaker": "Sara",
+   "en": "Être au passé composé, plus le participe : la porte a été ouverte.",
+   "ar": "«كان» في الماضي المركّب، وبعده اسم المفعول: «الباب اتفتح».",
+   "start": 919.72,
+   "end": 925.56
+  },
+  {
+   "n": 158,
+   "speaker": "Omar",
+   "en": "Le participe s'accorde : la lettre a été envoyée, le compteur réparé.",
+   "ar": "واسم المفعول بيتطابق مع الفاعل: «الخطاب اتبعت»، «العداد اتصلّح».",
+   "start": 926.46,
+   "end": 932.9
+  },
+  {
+   "n": 159,
+   "speaker": "Sara",
+   "en": "Au pluriel, on entend le s : les lettres sont envoyées.",
+   "ar": "«الخطابات اتبعتت»، «العدادات اتصلّحت»: في الجمع بنسمع حرف الـ«s».",
+   "start": 933.8,
+   "end": 939.4
+  },
+  {
+   "n": 160,
+   "speaker": "Omar",
+   "en": "Le passif a besoin de « être », jamais de « avoir ».",
+   "ar": "حاجة ما تتنسيش: المبني للمجهول محتاج «être»، وعمره ما بياخد «avoir».",
+   "start": 940.3,
+   "end": 945.86
+  },
+  {
+   "n": 161,
+   "speaker": "Sara",
+   "en": "Maintenant, à vous. Trois exercices, à voix haute, comme toujours.",
+   "ar": "دلوقتي، دوركم. تلات تمارين، بصوت عالي، زي دايماً.",
+   "start": 946.76,
+   "end": 952.04
+  },
+  {
+   "n": 162,
+   "speaker": "Omar",
+   "en": "Premier exercice : transformez « on a coupé l'électricité » au passif.",
+   "ar": "التمرين الأول: حوّلوا «حد قطع الكهربا» للمبني للمجهول.",
+   "start": 952.94,
+   "end": 958.86
+  },
+  {
+   "n": 163,
+   "speaker": "Sara",
+   "en": "La réponse est : l'électricité a été coupée.",
+   "ar": "الإجابة هي: «الكهربا اتقطعت».",
+   "start": 959.76,
+   "end": 963.8
+  },
+  {
+   "n": 164,
+   "speaker": "Omar",
+   "en": "Deuxième exercice : transformez « le compteur a été réparé » à l'actif.",
+   "ar": "التمرين التاني: حوّلوا «العداد اتصلّح» للمبني للمعلوم.",
+   "start": 964.7,
+   "end": 971.94
+  },
+  {
+   "n": 165,
+   "speaker": "Sara",
+   "en": "La réponse est : l'employé a réparé le compteur.",
+   "ar": "الإجابة هي: «الموظف صلّح العداد».",
+   "start": 972.84,
+   "end": 977.8
+  },
+  {
+   "n": 166,
+   "speaker": "Omar",
+   "en": "Troisième exercice : dites une phrase au passif sur votre immeuble.",
+   "ar": "التمرين التالت: قولوا جملة بالمبني للمجهول عن عمارتكم.",
+   "start": 978.7,
+   "end": 983.78
+  },
+  {
+   "n": 167,
+   "speaker": "Sara",
+   "en": "Par exemple : l'ascenseur a été réparé la semaine dernière.",
+   "ar": "مثلاً: «الأسانسير اتصلّح الأسبوع اللي فات».",
+   "start": 984.68,
+   "end": 989.32
+  },
+  {
+   "n": 168,
+   "speaker": "Omar",
+   "en": "Ou : les charges ont été payées en retard, encore une fois.",
+   "ar": "أو: «المصاريف اتدفعت متأخرة، تاني مرة».",
+   "start": 990.22,
+   "end": 994.82
+  },
+  {
+   "n": 169,
+   "speaker": "Sara",
+   "en": "Faites les trois exercices lentement, et répétez-les demain.",
+   "ar": "اعملوا التلات تمارين بهدوء، وكرّروها بكره.",
+   "start": 995.72,
+   "end": 1000.56
+  },
+  {
+   "n": 170,
+   "speaker": "Omar",
+   "en": "Et si vous pouvez, écrivez la troisième phrase sur un papier.",
+   "ar": "ولو تقدروا، اكتبوا الجملة التالتة على ورقة.",
+   "start": 1001.46,
+   "end": 1006.22
+  },
+  {
+   "n": 171,
+   "speaker": "Sara",
+   "en": "Une phrase écrite reste plus longtemps qu'une phrase écoutée.",
+   "ar": "الجملة المكتوبة بتفضل أطول من الجملة المسموعة.",
+   "start": 1007.12,
+   "end": 1012.28
+  },
+  {
+   "n": 172,
+   "speaker": "Omar",
+   "en": "Ce soir, l'immeuble a appris deux choses : la lumière revient, les mots comptent.",
+   "ar": "الليلة، العمارة اتعلمت حاجتين: إن النور بيرجع، وإن الكلام له قيمة.",
+   "start": 1013.18,
+   "end": 1020.14
+  },
+  {
+   "n": 173,
+   "speaker": "Sara",
+   "en": "La lumière est revenue en dix minutes, les mots ont pris deux heures.",
+   "ar": "النور رجع في عشر دقايق. أما الكلام، خد ساعتين.",
+   "start": 1021.04,
+   "end": 1027.28
+  },
+  {
+   "n": 174,
+   "speaker": "Omar",
+   "en": "Et c'est les mots qui ont réglé le problème, pas la lumière.",
+   "ar": "والكلام هو اللي حلّ المشكلة، مش النور.",
+   "start": 1028.18,
+   "end": 1032.5
+  },
+  {
+   "n": 175,
+   "speaker": "Sara",
+   "en": "Voilà l'histoire de ce soir. Une panne, un escalier noir, et vingt-deux signatures.",
+   "ar": "دي حكاية الليلة. قطعة، وسلم مطفي، واتنين وعشرين توقيع.",
+   "start": 1033.4,
+   "end": 1040.4
+  },
+  {
+   "n": 176,
+   "speaker": "Omar",
+   "en": "Maintenant, la révision. Dix phrases clés, et vous répétez après nous.",
+   "ar": "دلوقتي، المراجعة. عشر جمل أساسية، وتكرّروا ورانا.",
+   "start": 1041.3,
+   "end": 1046.98
+  },
+  {
+   "n": 177,
+   "speaker": "Sara",
+   "en": "Écoutez-les une fois, puis répétez-les à voix haute.",
+   "ar": "اسمعوهم مرة، وبعدين كرّروهم بصوت عالي.",
+   "start": 1047.88,
+   "end": 1052.32
+  },
+  {
+   "n": 178,
+   "speaker": "Sara",
+   "en": "L'électricité a été coupée à cinq heures, et personne ne nous a prévenus.",
+   "ar": "«الكهربا اتقطعت الساعة خمسة، ومحدش بلّغنا».",
+   "start": 1053.22,
+   "end": 1058.78
+  },
+  {
+   "n": 179,
+   "speaker": "Omar",
+   "en": "La décision a été prise par le syndic, mais la lettre n'a pas été lue.",
+   "ar": "«القرار اتاخد من الإدارة، بس الخطاب ما اتقراش».",
+   "start": 1059.68,
+   "end": 1065.72
+  },
+  {
+   "n": 180,
+   "speaker": "Sara",
+   "en": "Les charges ont été payées par la majorité des appartements.",
+   "ar": "«المصاريف اتدفعت من أغلبية الشقق».",
+   "start": 1066.62,
+   "end": 1070.78
+  },
+  {
+   "n": 181,
+   "speaker": "Omar",
+   "en": "Le syndic a coupé l'électricité : voilà la phrase active.",
+   "ar": "«الإدارة قطعت الكهربا»: دي الجملة المبنية للمعلوم.",
+   "start": 1071.68,
+   "end": 1077.4
+  },
+  {
+   "n": 182,
+   "speaker": "Sara",
+   "en": "L'ascenseur a été arrêté entre deux étages, mais il était vide.",
+   "ar": "«الأسانسير وقف بين دورين، بس كان فاضي».",
+   "start": 1078.3,
+   "end": 1083.9
+  },
+  {
+   "n": 183,
+   "speaker": "Omar",
+   "en": "Le compteur a été réparé par un employé, en dix minutes.",
+   "ar": "«العداد اتصلّح من موظف، في عشر دقايق».",
+   "start": 1084.8,
+   "end": 1089.72
+  },
+  {
+   "n": 184,
+   "speaker": "Sara",
+   "en": "Une erreur a été commise : cette phrase ne nomme personne.",
+   "ar": "«حصلت غلطة»: الجملة دي مش بتسمّي حد.",
+   "start": 1090.62,
+   "end": 1095.5
+  },
+  {
+   "n": 185,
+   "speaker": "Omar",
+   "en": "J'ai commis une erreur : cette phrase nomme quelqu'un.",
+   "ar": "«أنا عملت غلطة»: الجملة دي بتسمّي حد.",
+   "start": 1096.4,
+   "end": 1100.6
+  },
+  {
+   "n": 186,
+   "speaker": "Sara",
+   "en": "La lettre a été envoyée hier, et elle sera lue demain matin.",
+   "ar": "«الخطاب اتبعت إمبارح، وهيتقري بكره الصبح».",
+   "start": 1101.5,
+   "end": 1107.14
+  },
+  {
+   "n": 187,
+   "speaker": "Omar",
+   "en": "Vingt-deux signatures, et une photo de l'escalier noir.",
+   "ar": "«اتنين وعشرين توقيع، وصورة للسلم المطفي».",
+   "start": 1108.04,
+   "end": 1113.28
+  },
+  {
+   "n": 188,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, nous avons écouté une panne d'électricité, et appris le passif.",
+   "ar": "النهارده سمعنا حكاية قطعة الكهربا، واتعلمنا المبني للمجهول.",
+   "start": 1114.18,
+   "end": 1120.26
+  },
+  {
+   "n": 189,
+   "speaker": "Sara",
+   "en": "Dans le prochain épisode, un dossier est refusé, et il faut répondre.",
+   "ar": "في الحلقة الجاية، ملف بيترفض، ولازم نرد.",
+   "start": 1121.16,
+   "end": 1125.64
+  },
+  {
+   "n": 190,
+   "speaker": "Sara",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "البودكاست ده جزء من رحلتكم في الفرنساوي مع فيديوهاتكم اليومية.",
+   "start": 1126.54,
+   "end": 1132.98
+  },
+  {
+   "n": 191,
+   "speaker": "Sara",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "اتفرجوا على الفيديو كل يوم، احفظوا جملكم، واسمعوا البودكاست.",
+   "start": 1133.88,
+   "end": 1140.76
+  },
+  {
+   "n": 192,
+   "speaker": "Sara",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شويّة شويّة، يوم بعد يوم، هتتكلموا فرنساوي.",
+   "start": 1141.66,
+   "end": 1147.66
+  },
+  {
+   "n": 193,
+   "speaker": "Sara",
+   "en": "Merci d'avoir écouté Français Facile, niveau B1.",
+   "ar": "شكراً إنكم سمعتوا «فرنسي فاسيل»، المستوى B1.",
+   "start": 1148.56,
+   "end": 1153.12
+  },
+  {
+   "n": 194,
+   "speaker": "Sara",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "كمّلوا تمرين، وكمّلوا ابتسامة، وأشوفكم قريب.",
+   "start": 1154.02,
+   "end": 1159.78
+  },
+  {
+   "n": 195,
+   "speaker": "Sara",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "آخر مرة، شعارنا: اسمع، كرّر، احفظ.",
+   "start": 1160.68,
+   "end": 1167.4
+  },
+  {
+   "n": 196,
+   "speaker": "Sara",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "اسمع. كرّر. احفظ.",
+   "start": 1168.3,
+   "end": 1172.82
+  },
+  {
+   "n": 197,
+   "speaker": "Sara",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "لحد الحلقة الجاية على «فرنسي فاسيل».",
+   "start": 1173.72,
+   "end": 1176.36
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep01/lines/",
+  "ext": "mp3",
+  "count": 197,
+  "ver": "2611422d",
+  "prefix": "fr-b1-ep01",
+  "bytes": 8134881
+ }
+}

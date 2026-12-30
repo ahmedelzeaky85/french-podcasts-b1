@@ -1,0 +1,42 @@
+{
+ "id": "fr-b1-ep01",
+ "order": 1,
+ "level": "B1",
+ "language": "fr",
+ "titleFr": "La panne d'électricité",
+ "titleAr": "القطعة الكهربا",
+ "durationSeconds": 1176.36,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 26573735,
+   "sha256": "1ca02f15067a0f184824bd3cb0e92d99adff10983f4f3234537f7dcd0f8c1012"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 21264611,
+   "sha256": "0e40a8395dd0ecc4d96752294fbcbd1083d4731d3e171ddd835b050ea3a16b42"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12638966,
+   "sha256": "36ea074638011cd6837b64d1aa5a9852f299306da107663f53504e70a9388fea"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 197,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep01/lines/",
+  "ext": "mp3",
+  "count": 197,
+  "ver": "2611422d",
+  "prefix": "fr-b1-ep01",
+  "bytes": 8134881
+ },
+ "arVtt": "ep01.ar.vtt",
+ "arVttBytes": 22877,
+ "arVttSha256": "dc0ec5b87b1f829dfb3c926ebe888b29d38f4bbea7a5dddc31b351b67a058d75",
+ "arabicLatinLines": []
+}
