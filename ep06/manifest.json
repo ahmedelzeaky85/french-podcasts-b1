@@ -1,0 +1,42 @@
+{
+ "id": "fr-b1-ep06",
+ "order": 6,
+ "level": "B1",
+ "language": "fr",
+ "titleFr": "Le travail dont je parle",
+ "titleAr": "الشغل اللي بتكلم عنه",
+ "durationSeconds": 1137.08,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24587236,
+   "sha256": "8768c061a55f2f68fbb25f3ec55b62e144c9872294b4838ed79f236772097ad7"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 19994099,
+   "sha256": "0e008d94e33e94f84eb2868d596bbef21dc057036eac1d095b8423e3a891c876"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12011897,
+   "sha256": "b8df809227b8e3fe90b5f4da56c369aacc24e40853fc1715f2325a53c93154ef"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 197,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep06/lines/",
+  "ext": "mp3",
+  "count": 197,
+  "ver": "e15b1aa4",
+  "prefix": "fr-b1-ep06",
+  "bytes": 7820193
+ },
+ "arVtt": "ep06.ar.vtt",
+ "arVttBytes": 19695,
+ "arVttSha256": "ea4285bcce75883c947709585d6e1ef7512bc39c455075f25350fc705aac7d1c",
+ "arabicLatinLines": []
+}

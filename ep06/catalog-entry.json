@@ -1,0 +1,1633 @@
+{
+ "id": "fr-b1-ep06",
+ "kind": "podcast",
+ "level": "B1",
+ "order": 6,
+ "titleEn": "Le travail dont je parle",
+ "titleAr": "الشغل اللي بتكلم عنه",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-kore-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1137.08,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep06/720.mp4",
+   "bytes": 24587236,
+   "producerVerified": false,
+   "sha256": "8768c061a55f2f68fbb25f3ec55b62e144c9872294b4838ed79f236772097ad7"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep06/480.mp4",
+   "bytes": 19994099,
+   "producerVerified": false,
+   "sha256": "0e008d94e33e94f84eb2868d596bbef21dc057036eac1d095b8423e3a891c876"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep06/240.mp4",
+   "bytes": 12011897,
+   "producerVerified": false,
+   "sha256": "b8df809227b8e3fe90b5f4da56c369aacc24e40853fc1715f2325a53c93154ef"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "ep06.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Sara",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بيكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.52
+  },
+  {
+   "n": 2,
+   "speaker": "Sara",
+   "en": "C'est le niveau B1, épisode six.",
+   "ar": "ده المستوى B1، الحلقة السادسة.",
+   "start": 7.42,
+   "end": 10.94
+  },
+  {
+   "n": 3,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, Omar a un entretien d'embauche, et il a un peu peur.",
+   "ar": "النهارده عمر عنده انترفيو شغل، وهو خايف شويّة.",
+   "start": 11.84,
+   "end": 17.2
+  },
+  {
+   "n": 4,
+   "speaker": "Sara",
+   "en": "Dans un entretien, on ne parle pas comme dans la rue, et c'est tout le sujet.",
+   "ar": "في الانترفيو مش بنتكلم زي الشارع، وده موضوع الحلقة.",
+   "start": 18.1,
+   "end": 23.02
+  },
+  {
+   "n": 5,
+   "speaker": "Sara",
+   "en": "Nous allons voir le passif de politesse, celui qui évite de dire je.",
+   "ar": "هنشوف المبني للمجهول المهذّب، اللي بيمنع كلمة «أنا».",
+   "start": 23.92,
+   "end": 29.04
+  },
+  {
+   "n": 6,
+   "speaker": "Sara",
+   "en": "Nous allons revoir dont, et nous allons voir pour que avec le subjonctif.",
+   "ar": "هنراجع «اللي بتكلم عنه»، وهنشوف «عشان» مع صيغة الشك.",
+   "start": 29.94,
+   "end": 35.86
+  },
+  {
+   "n": 7,
+   "speaker": "Sara",
+   "en": "Écoutez la conversation, puis écoutez encore, et répétez les phrases utiles.",
+   "ar": "اسمعوا الحوار، وبعدين اسمعوه تاني، وكرّروا الجمل المفيدة.",
+   "start": 36.76,
+   "end": 43.64
+  },
+  {
+   "n": 8,
+   "speaker": "Sara",
+   "en": "Les mots de cet épisode : entretien, équipe, décision, contrat, responsabilité.",
+   "ar": "كلمات الحلقة: الانترفيو، الفريق، القرار، العقد، المسؤولية.",
+   "start": 44.54,
+   "end": 54.1
+  },
+  {
+   "n": 9,
+   "speaker": "Sara",
+   "en": "Omar arrive une demi-heure en avance, et il attend dans le couloir.",
+   "ar": "عمر وصل نص ساعة بدري، ومستني في الكوريدور.",
+   "start": 55.0,
+   "end": 59.84
+  },
+  {
+   "n": 10,
+   "speaker": "Sara",
+   "en": "Vous êtes prêts ? Commençons.",
+   "ar": "جاهزين؟ يلا نبدأ.",
+   "start": 60.74,
+   "end": 63.14
+  },
+  {
+   "n": 11,
+   "speaker": "Karim",
+   "en": "Omar ! Tu es venu une demi-heure en avance, et personne ne fait ça.",
+   "ar": "عمر! جيت نص ساعة بدري، ومحدش بيعمل كده.",
+   "start": 64.04,
+   "end": 69.64
+  },
+  {
+   "n": 12,
+   "speaker": "Omar",
+   "en": "Je préfère attendre trente minutes que d'arriver en retard de deux.",
+   "ar": "أفضّل أستنى تلاتين دقيقة من إني أتأخر دقيقتين.",
+   "start": 70.54,
+   "end": 75.5
+  },
+  {
+   "n": 13,
+   "speaker": "Karim",
+   "en": "C'est une bonne réponse, et tu la diras peut-être dans l'entretien, si on te demande.",
+   "ar": "ده رد كويس، ويمكن تقوله في الانترفيو.",
+   "start": 76.4,
+   "end": 81.48
+  },
+  {
+   "n": 14,
+   "speaker": "Omar",
+   "en": "Karim, comment ça se passe ici ? Tu travailles dans ce bureau depuis un an.",
+   "ar": "يا كريم، الشغل هنا ماشي إزاي؟ انت في المكتب ده من سنة.",
+   "start": 82.38,
+   "end": 87.5
+  },
+  {
+   "n": 15,
+   "speaker": "Karim",
+   "en": "Ici, tout est décidé par un comité, et rien n'est décidé par une seule personne.",
+   "ar": "هنا كل حاجة بيتقررها لجنة، ومفيش حاجة بيقررها شخص واحد.",
+   "start": 88.4,
+   "end": 95.36
+  },
+  {
+   "n": 16,
+   "speaker": "Omar",
+   "en": "Un comité, c'est plus lent, c'est plus juste, et il faut apprendre à attendre.",
+   "ar": "اللجنة أبطأ، بس يمكن أعدل.",
+   "start": 96.26,
+   "end": 103.58
+  },
+  {
+   "n": 17,
+   "speaker": "Karim",
+   "en": "C'est plus lent, et c'est plus juste, et il faut apprendre à attendre.",
+   "ar": "أبطأ، وأعدل، ولازم تتعلم تستنى.",
+   "start": 104.48,
+   "end": 110.08
+  },
+  {
+   "n": 18,
+   "speaker": "Omar",
+   "en": "Attendre, je sais faire depuis des années. C'est parler de moi qui est difficile.",
+   "ar": "الاستنى بعرفه. المشكلة إني أتكلم عن نفسي.",
+   "start": 110.98,
+   "end": 117.38
+  },
+  {
+   "n": 19,
+   "speaker": "Karim",
+   "en": "Alors ne parle pas de toi. Parle du travail, et le travail parlera de toi.",
+   "ar": "يبقى متتكلمش عن نفسك. اتكلم عن الشغل، والشغل هيتكلم عنك.",
+   "start": 118.28,
+   "end": 124.52
+  },
+  {
+   "n": 20,
+   "speaker": "Omar",
+   "en": "C'est joli, ça. Tu l'as lu quelque part ?",
+   "ar": "ده كلام جميل. قريته في حتة؟",
+   "start": 125.42,
+   "end": 128.34
+  },
+  {
+   "n": 21,
+   "speaker": "Karim",
+   "en": "Je l'ai entendu dans un entretien, je l'ai répété, et je n'ai pas eu le poste.",
+   "ar": "سمعته في انترفيو، وماخدتش الوظيفة.",
+   "start": 129.24,
+   "end": 136.04
+  },
+  {
+   "n": 22,
+   "speaker": "Omar",
+   "en": "Merci pour la confiance.",
+   "ar": "شكراً على الثقة.",
+   "start": 136.94,
+   "end": 139.18
+  },
+  {
+   "n": 23,
+   "speaker": "Karim",
+   "en": "La directrice arrive dans dix minutes, elle est très directe, et elle n'aime pas les détours.",
+   "ar": "المديرة هتوصل في عشر دقايق، وهي مباشرة جداً.",
+   "start": 140.08,
+   "end": 146.24
+  },
+  {
+   "n": 24,
+   "speaker": "Omar",
+   "en": "Directe comment ?",
+   "ar": "مباشرة إزاي؟",
+   "start": 147.14,
+   "end": 148.86
+  },
+  {
+   "n": 25,
+   "speaker": "Karim",
+   "en": "Elle pose une question, elle écoute la réponse jusqu'au bout, et elle ne sourit pas.",
+   "ar": "بتسأل سؤال، وتسمع الرد، ومبتتبسمش.",
+   "start": 149.76,
+   "end": 156.52
+  },
+  {
+   "n": 26,
+   "speaker": "Omar",
+   "en": "Donc je ne souris pas non plus.",
+   "ar": "يبقى أنا كمان مبتبسمش.",
+   "start": 157.42,
+   "end": 160.1
+  },
+  {
+   "n": 27,
+   "speaker": "Karim",
+   "en": "Tu peux sourire, mais pas pour cacher une réponse que tu ne connais pas, ça se voit.",
+   "ar": "ممكن تتبسم، بس مش عشان تخبي رد مش عارفه.",
+   "start": 161.0,
+   "end": 166.56
+  },
+  {
+   "n": 28,
+   "speaker": "Omar",
+   "en": "Le poste, c'est quoi exactement ? La description était courte.",
+   "ar": "الوظيفة بالظبط إيه؟ الوصف كان قصير.",
+   "start": 167.46,
+   "end": 171.82
+  },
+  {
+   "n": 29,
+   "speaker": "Karim",
+   "en": "Assistant de projet, dans l'équipe qui prépare les livraisons et qui parle aux clients.",
+   "ar": "مساعد مشروع، في الفريق اللي بيجهز التسليمات.",
+   "start": 172.72,
+   "end": 178.48
+  },
+  {
+   "n": 30,
+   "speaker": "Omar",
+   "en": "Et le travail dont je parle dans ma lettre, c'est le même ?",
+   "ar": "والشغل اللي بتكلم عنه في الجواب، هو هو؟",
+   "start": 179.38,
+   "end": 182.86
+  },
+  {
+   "n": 31,
+   "speaker": "Karim",
+   "en": "Presque. Ici, la responsabilité est partagée, personne ne travaille seul, et c'est écrit.",
+   "ar": "تقريباً. هنا المسؤولية مشتركة، ومحدش بيشتغل لوحده.",
+   "start": 183.76,
+   "end": 191.6
+  },
+  {
+   "n": 32,
+   "speaker": "Omar",
+   "en": "Partagée, ça veut dire que je ne décide rien.",
+   "ar": "مشتركة يعني إني مش بقرر حاجة.",
+   "start": 192.5,
+   "end": 196.22
+  },
+  {
+   "n": 33,
+   "speaker": "Karim",
+   "en": "Ça veut dire que tu décides avec d'autres, que tu signes avec d'autres, et que tu assumes avec eux.",
+   "ar": "يعني بتقرر مع ناس، وبتوقّع مع ناس.",
+   "start": 197.12,
+   "end": 204.44
+  },
+  {
+   "n": 34,
+   "speaker": "Omar",
+   "en": "D'accord. Et si une erreur arrive ?",
+   "ar": "ماشي. ولو حصل غلطة؟",
+   "start": 205.34,
+   "end": 208.46
+  },
+  {
+   "n": 35,
+   "speaker": "Karim",
+   "en": "Une erreur est signalée tout de suite, elle est corrigée par l'équipe, et personne n'est puni.",
+   "ar": "الغلطة بتتبلّغ على طول، وبتتصحح من الفريق.",
+   "start": 209.36,
+   "end": 216.8
+  },
+  {
+   "n": 36,
+   "speaker": "Omar",
+   "en": "Signalée par celui qui l'a faite, ou par celui qui l'a vue ?",
+   "ar": "بتتبلّغ من اللي عملها، ولا من اللي شافها؟",
+   "start": 217.7,
+   "end": 221.94
+  },
+  {
+   "n": 37,
+   "speaker": "Karim",
+   "en": "Par les deux, et c'est écrit dans le règlement intérieur, à la page quatre.",
+   "ar": "من الاتنين، ومكتوب في اللائحة الداخلية.",
+   "start": 222.84,
+   "end": 227.68
+  },
+  {
+   "n": 38,
+   "speaker": "Omar",
+   "en": "Il y a un règlement, et il est long à lire ?",
+   "ar": "فيه لائحة، وهي طويلة؟",
+   "start": 228.58,
+   "end": 232.02
+  },
+  {
+   "n": 39,
+   "speaker": "Karim",
+   "en": "Douze pages, et la moitié parle de la sécurité et des horaires de livraison.",
+   "ar": "اتناشر صفحة، ونصها بيتكلم عن السلامة.",
+   "start": 232.92,
+   "end": 238.88
+  },
+  {
+   "n": 40,
+   "speaker": "Omar",
+   "en": "La sécurité, ça me va. J'ai travaillé trois ans dans un entrepôt, et je sais ce que c'est.",
+   "ar": "السلامة دي حاجة تهمني. اشتغلت تلات سنين في مخزن.",
+   "start": 239.78,
+   "end": 245.42
+  },
+  {
+   "n": 41,
+   "speaker": "Karim",
+   "en": "Alors tu as un avantage, et tu ne le sais peut-être pas.",
+   "ar": "يبقى عندك ميزة، ويمكن مش عارفها.",
+   "start": 246.32,
+   "end": 250.92
+  },
+  {
+   "n": 42,
+   "speaker": "Omar",
+   "en": "Lequel ?",
+   "ar": "إيه هي؟",
+   "start": 251.82,
+   "end": 252.9
+  },
+  {
+   "n": 43,
+   "speaker": "Karim",
+   "en": "Tu connais le bruit d'une machine qui va tomber. Ça ne s'apprend pas, ça se vit.",
+   "ar": "انت عارف صوت الماكينة اللي هتقع. ده مش بيتعلم.",
+   "start": 253.8,
+   "end": 259.36
+  },
+  {
+   "n": 44,
+   "speaker": "Omar",
+   "en": "Ça, c'est vrai. On l'entend avant, et on ne sait pas pourquoi.",
+   "ar": "ده صح. بنسمعه قبل، ومش عارفين ليه.",
+   "start": 260.26,
+   "end": 264.94
+  },
+  {
+   "n": 45,
+   "speaker": "Karim",
+   "en": "Tu diras ça à la directrice, avec les mêmes mots, et sans baisser la voix.",
+   "ar": "هتقول ده للمديرة، بنفس الكلام.",
+   "start": 265.84,
+   "end": 271.48
+  },
+  {
+   "n": 46,
+   "speaker": "Omar",
+   "en": "Je vais essayer, mais les mots changent quand elle est là.",
+   "ar": "هحاول، بس الكلام بيتغير وهي موجودة.",
+   "start": 272.38,
+   "end": 276.58
+  },
+  {
+   "n": 47,
+   "speaker": "Karim",
+   "en": "Les mots changent, la vérité reste, et elle est plus lente que la peur. Dis-la lentement.",
+   "ar": "الكلام بيتغير، والحقيقة بتفضل. قول الحقيقة بهدوء.",
+   "start": 277.48,
+   "end": 286.2
+  },
+  {
+   "n": 48,
+   "speaker": "Omar",
+   "en": "Lentement. D'accord.",
+   "ar": "بهدوء. ماشي.",
+   "start": 287.1,
+   "end": 289.5
+  },
+  {
+   "n": 49,
+   "speaker": "Karim",
+   "en": "Elle arrive. Je te laisse, et je reste derrière la porte, sans faire de bruit.",
+   "ar": "هي جاية. هسيبك، وهقعد ورا الباب.",
+   "start": 290.4,
+   "end": 295.8
+  },
+  {
+   "n": 50,
+   "speaker": "Omar",
+   "en": "Derrière la porte ?",
+   "ar": "ورا الباب؟",
+   "start": 296.7,
+   "end": 298.34
+  },
+  {
+   "n": 51,
+   "speaker": "Karim",
+   "en": "Pour que tu ne sois pas seul, même si tu ne me vois pas.",
+   "ar": "عشان متبقاش لوحدك، حتى لو مش شايفني.",
+   "start": 299.24,
+   "end": 303.32
+  },
+  {
+   "n": 52,
+   "speaker": "Directrice",
+   "en": "Bonjour. Vous êtes Monsieur Omar, et vous êtes arrivé tôt.",
+   "ar": "أهلاً. حضرتك مستر عمر، ووصلت بدري.",
+   "start": 304.22,
+   "end": 308.9
+  },
+  {
+   "n": 53,
+   "speaker": "Omar",
+   "en": "Bonjour, madame. Oui, je préfère arriver tôt.",
+   "ar": "أهلاً يا مدام. أيوه، أفضّل أوصل بدري.",
+   "start": 309.8,
+   "end": 314.04
+  },
+  {
+   "n": 54,
+   "speaker": "Directrice",
+   "en": "Asseyez-vous. Avant de commencer, une chose a été décidée par le comité.",
+   "ar": "اتفضل اقعد. قبل ما نبدأ، فيه حاجة اتقررت من اللجنة.",
+   "start": 314.94,
+   "end": 321.66
+  },
+  {
+   "n": 55,
+   "speaker": "Omar",
+   "en": "Je vous écoute.",
+   "ar": "بسمع حضرتك.",
+   "start": 322.56,
+   "end": 323.96
+  },
+  {
+   "n": 56,
+   "speaker": "Directrice",
+   "en": "Cette année, deux postes ont été ouverts, un seul sera occupé en janvier, et le second en juin.",
+   "ar": "السنة دي، اتفتح وظيفتين، وواحدة بس هتتملى في يناير.",
+   "start": 324.86,
+   "end": 333.62
+  },
+  {
+   "n": 57,
+   "speaker": "Omar",
+   "en": "Un seul poste, et deux candidats ?",
+   "ar": "وظيفة واحدة، واتنين متقدمين؟",
+   "start": 334.52,
+   "end": 337.88
+  },
+  {
+   "n": 58,
+   "speaker": "Directrice",
+   "en": "Trois candidats, et la décision sera prise la semaine prochaine.",
+   "ar": "تلاتة، والقرار هيتاخد الأسبوع الجاي.",
+   "start": 338.78,
+   "end": 344.34
+  },
+  {
+   "n": 59,
+   "speaker": "Omar",
+   "en": "D'accord. Et qu'est-ce qui sera décidé exactement ?",
+   "ar": "ماشي. وهيتقرر إيه بالظبط؟",
+   "start": 345.24,
+   "end": 349.16
+  },
+  {
+   "n": 60,
+   "speaker": "Directrice",
+   "en": "La personne, la date de début, et la période d'essai. Tout est noté ici, noir sur blanc.",
+   "ar": "الشخص، وتاريخ البداية، وفترة التجربة. كله مكتوب هنا.",
+   "start": 350.06,
+   "end": 358.1
+  },
+  {
+   "n": 61,
+   "speaker": "Omar",
+   "en": "La période d'essai, elle est de combien de temps ?",
+   "ar": "فترة التجربة مدتها قد إيه؟",
+   "start": 359.0,
+   "end": 362.2
+  },
+  {
+   "n": 62,
+   "speaker": "Directrice",
+   "en": "Trois mois, et elle peut être renouvelée une fois, pour que l'équipe soit sûre de son choix.",
+   "ar": "تلات شهور، وممكن تتجدد مرة، عشان الفريق يتأكد.",
+   "start": 363.1,
+   "end": 370.5
+  },
+  {
+   "n": 63,
+   "speaker": "Omar",
+   "en": "Trois mois, c'est long, quand on a un loyer et deux enfants.",
+   "ar": "تلات شهور كتير، لما يكون عندك إيجار.",
+   "start": 371.4,
+   "end": 375.84
+  },
+  {
+   "n": 64,
+   "speaker": "Directrice",
+   "en": "C'est long, c'est la règle pour tout le monde, y compris pour moi, et personne n'y échappe.",
+   "ar": "كتير، وده القانون على الكل، وأنا كمان.",
+   "start": 376.74,
+   "end": 383.62
+  },
+  {
+   "n": 65,
+   "speaker": "Omar",
+   "en": "Vous avez aussi fait une période d'essai ?",
+   "ar": "حضرتك كمان عملتي فترة تجربة؟",
+   "start": 384.52,
+   "end": 387.36
+  },
+  {
+   "n": 66,
+   "speaker": "Directrice",
+   "en": "J'ai été engagée il y a huit ans, avec trois mois d'essai et un rapport écrit que j'ai lu.",
+   "ar": "اتعيّنت من تمان سنين، بتلات شهور تجربة وتقرير مكتوب.",
+   "start": 388.26,
+   "end": 395.14
+  },
+  {
+   "n": 67,
+   "speaker": "Omar",
+   "en": "Et le rapport, il est lu par qui ?",
+   "ar": "والتقرير، بيقراه مين؟",
+   "start": 396.04,
+   "end": 398.6
+  },
+  {
+   "n": 68,
+   "speaker": "Directrice",
+   "en": "Par le comité, et par la personne elle-même. Rien n'est secret ici, ni les rapports ni les salaires.",
+   "ar": "اللجنة، والشخص نفسه. مفيش حاجة سر هنا.",
+   "start": 399.5,
+   "end": 406.9
+  },
+  {
+   "n": 69,
+   "speaker": "Omar",
+   "en": "C'est bien. Dans mon ancien travail, rien n'était écrit.",
+   "ar": "ده كويس. في شغلي القديم، مفيش حاجة كانت مكتوبة.",
+   "start": 407.8,
+   "end": 412.2
+  },
+  {
+   "n": 70,
+   "speaker": "Directrice",
+   "en": "Rien ? Pas même les horaires ?",
+   "ar": "مفيش؟ ولا المواعيد؟",
+   "start": 413.1,
+   "end": 415.82
+  },
+  {
+   "n": 71,
+   "speaker": "Omar",
+   "en": "Les horaires étaient dits le matin, changés le soir, et personne ne les écrivait.",
+   "ar": "المواعيد كانت بتتقال الصبح، وبتتغير بالليل.",
+   "start": 416.72,
+   "end": 424.2
+  },
+  {
+   "n": 72,
+   "speaker": "Directrice",
+   "en": "Et vous êtes resté trois ans ?",
+   "ar": "وقعدت تلات سنين؟",
+   "start": 425.1,
+   "end": 427.54
+  },
+  {
+   "n": 73,
+   "speaker": "Omar",
+   "en": "Trois ans, parce que l'équipe était bonne, parce que j'apprenais, et parce que je n'avais pas le choix.",
+   "ar": "تلات سنين، لأن الفريق كان كويس، ولأني كنت بتعلم.",
+   "start": 428.44,
+   "end": 435.08
+  },
+  {
+   "n": 74,
+   "speaker": "Directrice",
+   "en": "Alors le travail dont vous parlez dans votre lettre, c'est celui-là ?",
+   "ar": "يبقى الشغل اللي بتتكلم عنه في جوابك، هو ده؟",
+   "start": 435.98,
+   "end": 440.9
+  },
+  {
+   "n": 75,
+   "speaker": "Omar",
+   "en": "C'est celui-là. Le travail dont je parle, c'est un travail dur, avec une bonne équipe et des horaires impossibles.",
+   "ar": "هو ده. الشغل اللي بتكلم عنه شغل تقيل، مع فريق كويس.",
+   "start": 441.8,
+   "end": 449.8
+  },
+  {
+   "n": 76,
+   "speaker": "Directrice",
+   "en": "Et pourquoi partir, si l'équipe était bonne ?",
+   "ar": "وليه تمشي، لو الفريق كويس؟",
+   "start": 450.7,
+   "end": 454.1
+  },
+  {
+   "n": 77,
+   "speaker": "Omar",
+   "en": "Parce que rien n'était écrit, et qu'un jour j'ai été accusé d'une erreur qui n'était pas la mienne.",
+   "ar": "لأن مفيش حاجة كانت مكتوبة، ويوم اتهمت بغلطة مش بتاعتي.",
+   "start": 455.0,
+   "end": 461.52
+  },
+  {
+   "n": 78,
+   "speaker": "Directrice",
+   "en": "Accusé par qui ?",
+   "ar": "اتهمت من مين؟",
+   "start": 462.42,
+   "end": 464.26
+  },
+  {
+   "n": 79,
+   "speaker": "Omar",
+   "en": "Par un chef qui ne m'aimait pas, devant tout le monde.",
+   "ar": "من رئيس مش بيحبني، قدام الكل.",
+   "start": 465.16,
+   "end": 469.32
+  },
+  {
+   "n": 80,
+   "speaker": "Directrice",
+   "en": "Et vous avez répondu ?",
+   "ar": "وردّيت؟",
+   "start": 470.22,
+   "end": 472.3
+  },
+  {
+   "n": 81,
+   "speaker": "Omar",
+   "en": "J'ai répondu calmement, personne n'a écouté, et le lendemain j'ai donné ma démission.",
+   "ar": "رديت بهدوء، ومحدش سمع. تاني يوم، قدمت استقالتي.",
+   "start": 473.2,
+   "end": 480.28
+  },
+  {
+   "n": 82,
+   "speaker": "Directrice",
+   "en": "Une démission donnée comme ça, c'est un choix difficile.",
+   "ar": "استقالة بالشكل ده، ده قرار صعب.",
+   "start": 481.18,
+   "end": 485.62
+  },
+  {
+   "n": 83,
+   "speaker": "Omar",
+   "en": "C'était difficile, c'était le bon choix, et je ne voulais pas devenir amer à trente ans.",
+   "ar": "كان صعب، وكان القرار الصح. مكنتش عايز أبقى مرّ.",
+   "start": 486.52,
+   "end": 493.24
+  },
+  {
+   "n": 84,
+   "speaker": "Directrice",
+   "en": "Amer. C'est un mot fort, et il est juste.",
+   "ar": "مرّ. دي كلمة قوية، وهي صح.",
+   "start": 494.14,
+   "end": 498.22
+  },
+  {
+   "n": 85,
+   "speaker": "Omar",
+   "en": "J'ai vu des collègues devenir amers, et je ne voulais pas être comme eux, à la fin.",
+   "ar": "شفت زمايل بقوا مرّين، ومكنتش عايز أبقى زيهم.",
+   "start": 499.12,
+   "end": 504.96
+  },
+  {
+   "n": 86,
+   "speaker": "Directrice",
+   "en": "Bien. Maintenant, une question désagréable, et elle est posée à tous les candidats.",
+   "ar": "كويس. دلوقتي سؤال مش لطيف، وبيتسأل لكل المتقدمين.",
+   "start": 505.86,
+   "end": 511.9
+  },
+  {
+   "n": 87,
+   "speaker": "Omar",
+   "en": "Allez-y, je vous écoute.",
+   "ar": "بسمع حضرتك.",
+   "start": 512.8,
+   "end": 515.2
+  },
+  {
+   "n": 88,
+   "speaker": "Directrice",
+   "en": "Qu'est-ce qui a été mal fait, dans votre dernier travail, et par vous ?",
+   "ar": "إيه اللي اتعمل غلط في شغلك الأخير، ومنك انت؟",
+   "start": 516.1,
+   "end": 521.3
+  },
+  {
+   "n": 89,
+   "speaker": "Omar",
+   "en": "Une fois, j'ai signé une livraison sans compter les cartons. Il en manquait six.",
+   "ar": "مرة، وقعت تسليم من غير ما أعد الكراتين. كان ناقص ستة.",
+   "start": 522.2,
+   "end": 528.76
+  },
+  {
+   "n": 90,
+   "speaker": "Directrice",
+   "en": "Et qu'est-ce qui a été fait, après ?",
+   "ar": "واتعمل إيه بعد كده؟",
+   "start": 529.66,
+   "end": 532.46
+  },
+  {
+   "n": 91,
+   "speaker": "Omar",
+   "en": "La livraison a été vérifiée le lendemain, et les cartons ont été retrouvés au dépôt.",
+   "ar": "التسليم اتشاف تاني يوم، والكراتين اتلقت في المخزن.",
+   "start": 533.36,
+   "end": 540.04
+  },
+  {
+   "n": 92,
+   "speaker": "Directrice",
+   "en": "Et vous ?",
+   "ar": "وانت؟",
+   "start": 540.94,
+   "end": 541.98
+  },
+  {
+   "n": 93,
+   "speaker": "Omar",
+   "en": "J'ai écrit la procédure de comptage, et elle a été affichée dans l'entrepôt.",
+   "ar": "كتبت طريقة العد، واتعلقت في المخزن.",
+   "start": 542.88,
+   "end": 548.72
+  },
+  {
+   "n": 94,
+   "speaker": "Directrice",
+   "en": "Vous avez écrit une procédure, après votre erreur. Ça, c'est une réponse.",
+   "ar": "كتبت طريقة، بعد غلطتك. ده رد.",
+   "start": 549.62,
+   "end": 555.58
+  },
+  {
+   "n": 95,
+   "speaker": "Directrice",
+   "en": "Parlons du poste. L'équipe prépare les livraisons, et elle est composée de six personnes.",
+   "ar": "نتكلم في الوظيفة. الفريق بيجهز التسليمات، ومكوّن من ستة أشخاص.",
+   "start": 556.48,
+   "end": 564.16
+  },
+  {
+   "n": 96,
+   "speaker": "Omar",
+   "en": "Six personnes, et combien de livraisons par semaine ?",
+   "ar": "ستة أشخاص، وكام تسليم في الأسبوع؟",
+   "start": 565.06,
+   "end": 569.22
+  },
+  {
+   "n": 97,
+   "speaker": "Directrice",
+   "en": "Quarante environ, et le chiffre monte en décembre.",
+   "ar": "حوالي أربعين، والرقم بيزيد في ديسمبر.",
+   "start": 570.12,
+   "end": 574.4
+  },
+  {
+   "n": 98,
+   "speaker": "Omar",
+   "en": "Quarante livraisons, six personnes, et une camionnette. C'est serré, mais c'est faisable.",
+   "ar": "أربعين تسليم، وستة أشخاص. ده مضغوط، بس ممكن.",
+   "start": 575.3,
+   "end": 582.66
+  },
+  {
+   "n": 99,
+   "speaker": "Directrice",
+   "en": "C'est serré, et c'est pour ça que la ponctualité est demandée à tout le monde, chaque matin.",
+   "ar": "مضغوط، وعشان كده الالتزام بالوقت مطلوب من الكل.",
+   "start": 583.56,
+   "end": 590.76
+  },
+  {
+   "n": 100,
+   "speaker": "Omar",
+   "en": "La ponctualité, ça n'a jamais été mon problème.",
+   "ar": "الالتزام بالوقت عمري ما كان مشكلتي.",
+   "start": 591.66,
+   "end": 595.18
+  },
+  {
+   "n": 101,
+   "speaker": "Directrice",
+   "en": "Tant mieux. Et l'ordinateur ? Le poste demande un tableur tous les jours.",
+   "ar": "كويس. والكمبيوتر؟ الوظيفة بتحتاج جدول كل يوم.",
+   "start": 596.08,
+   "end": 601.72
+  },
+  {
+   "n": 102,
+   "speaker": "Omar",
+   "en": "J'ai appris le tableur seul, et j'ai fait les plannings de l'entrepôt pendant un an, tous les vendredis.",
+   "ar": "اتعلمت الجدول لوحدي، وعملت جداول المخزن سنة.",
+   "start": 602.62,
+   "end": 609.58
+  },
+  {
+   "n": 103,
+   "speaker": "Directrice",
+   "en": "Seul, sans cours ?",
+   "ar": "لوحدك، من غير كورس؟",
+   "start": 610.48,
+   "end": 612.6
+  },
+  {
+   "n": 104,
+   "speaker": "Omar",
+   "en": "Sans cours, avec un livre et beaucoup d'erreurs.",
+   "ar": "من غير كورس، بكتاب وغلطات كتير.",
+   "start": 613.5,
+   "end": 617.82
+  },
+  {
+   "n": 105,
+   "speaker": "Directrice",
+   "en": "Et si je vous demande de faire un tableau devant moi, maintenant ?",
+   "ar": "ولو طلبت منك تعمل جدول قدامي، دلوقتي؟",
+   "start": 618.72,
+   "end": 623.16
+  },
+  {
+   "n": 106,
+   "speaker": "Omar",
+   "en": "Je le fais, mais je serai lent, parce qu'on me regarde et que mes mains le savent.",
+   "ar": "هعمله، بس هكون بطيء، لأن حد بيبص.",
+   "start": 624.06,
+   "end": 629.94
+  },
+  {
+   "n": 107,
+   "speaker": "Directrice",
+   "en": "La lenteur ne me dérange pas. Le silence, si.",
+   "ar": "البطء مش بيضايقني. السكوت، أيوه.",
+   "start": 630.84,
+   "end": 635.08
+  },
+  {
+   "n": 108,
+   "speaker": "Omar",
+   "en": "Alors je parlerai en travaillant, et vous saurez tout.",
+   "ar": "يبقى هتكلم وأنا بشتغل، وحضرتك هتعرفي كل حاجة.",
+   "start": 635.98,
+   "end": 640.74
+  },
+  {
+   "n": 109,
+   "speaker": "Directrice",
+   "en": "Bien. Une dernière chose a été décidée par la direction, et elle concerne l'équipe.",
+   "ar": "كويس. فيه حاجة أخيرة اتقررت من الإدارة، وبتخص الفريق.",
+   "start": 641.64,
+   "end": 648.08
+  },
+  {
+   "n": 110,
+   "speaker": "Omar",
+   "en": "Bien sûr, je vous écoute.",
+   "ar": "بسمع حضرتك.",
+   "start": 648.98,
+   "end": 651.3
+  },
+  {
+   "n": 111,
+   "speaker": "Directrice",
+   "en": "L'année prochaine, l'équipe travaillera aussi le samedi, une fois par mois, et personne ne sera obligé.",
+   "ar": "السنة الجاية، الفريق هيشتغل السبت كمان، مرة في الشهر.",
+   "start": 652.2,
+   "end": 660.56
+  },
+  {
+   "n": 112,
+   "speaker": "Omar",
+   "en": "Une fois par mois. C'est noté dans le contrat, ou c'est un accord verbal ?",
+   "ar": "مرة في الشهر. ده مكتوب في العقد، ولا اتفاق شفهي؟",
+   "start": 661.46,
+   "end": 666.02
+  },
+  {
+   "n": 113,
+   "speaker": "Directrice",
+   "en": "C'est écrit, c'est payé double, et rien n'est demandé gratuitement ici.",
+   "ar": "مكتوب، وبيتدفع دبل. مفيش حاجة بتتطلب ببلاش هنا.",
+   "start": 666.92,
+   "end": 673.08
+  },
+  {
+   "n": 114,
+   "speaker": "Omar",
+   "en": "Alors ça me va. Le travail dont on parle est clair, et c'est exactement ce que je cherche.",
+   "ar": "يبقى تمام. الشغل اللي بنتكلم عنه واضح، وده اللي بدور عليه.",
+   "start": 673.98,
+   "end": 680.22
+  },
+  {
+   "n": 115,
+   "speaker": "Directrice",
+   "en": "Clair, oui. Et fatigant, aussi. Je préfère le dire avant.",
+   "ar": "واضح، أيوه. ومتعب كمان. بفضّل أقول قبل.",
+   "start": 681.12,
+   "end": 685.92
+  },
+  {
+   "n": 116,
+   "speaker": "Omar",
+   "en": "Je préfère un travail fatigant et clair à un travail facile et flou, qui ne m'apprend rien.",
+   "ar": "أفضّل شغل متعب وواضح، على شغل ساهل ومبهم.",
+   "start": 686.82,
+   "end": 695.86
+  },
+  {
+   "n": 117,
+   "speaker": "Directrice",
+   "en": "C'est la meilleure phrase de cet entretien.",
+   "ar": "دي أحسن جملة في الانترفيو ده.",
+   "start": 696.76,
+   "end": 699.6
+  },
+  {
+   "n": 118,
+   "speaker": "Omar",
+   "en": "Merci. Je l'ai préparée dans le couloir.",
+   "ar": "شكراً. جهزتها في الكوريدور.",
+   "start": 700.5,
+   "end": 703.9
+  },
+  {
+   "n": 119,
+   "speaker": "Directrice",
+   "en": "Au moins, vous êtes honnête sur la préparation. Beaucoup ne le sont pas.",
+   "ar": "على الأقل انت صادق في التحضير. كتير مش صادقين.",
+   "start": 704.8,
+   "end": 709.68
+  },
+  {
+   "n": 120,
+   "speaker": "Omar",
+   "en": "Mentir dans un entretien, c'est mentir le premier jour, et ça se paie plus tard.",
+   "ar": "الكدب في الانترفيو، كدب أول يوم.",
+   "start": 710.58,
+   "end": 716.7
+  },
+  {
+   "n": 121,
+   "speaker": "Directrice",
+   "en": "Exactement. Et maintenant, parlons de l'équipe dont vous ferez partie.",
+   "ar": "بالظبط. ودلوقتي، نتكلم في الفريق اللي هتكون جزء منه.",
+   "start": 717.6,
+   "end": 722.84
+  },
+  {
+   "n": 122,
+   "speaker": "Omar",
+   "en": "Six personnes, dont un chef ?",
+   "ar": "ستة أشخاص، منهم رئيس؟",
+   "start": 723.74,
+   "end": 726.3
+  },
+  {
+   "n": 123,
+   "speaker": "Directrice",
+   "en": "Six personnes, dont un chef et une assistante. Le chef s'appelle Karim, et il est là depuis un an.",
+   "ar": "ستة، منهم رئيس ومساعدة. الرئيس اسمه كريم.",
+   "start": 727.2,
+   "end": 735.2
+  },
+  {
+   "n": 124,
+   "speaker": "Omar",
+   "en": "Karim ? Je le connais. Il m'a parlé de ce bureau.",
+   "ar": "كريم؟ أنا أعرفه. هو اللي كلمني عن المكتب ده.",
+   "start": 736.1,
+   "end": 739.94
+  },
+  {
+   "n": 125,
+   "speaker": "Directrice",
+   "en": "Il ne me l'a pas dit. C'est une bonne surprise, et une petite règle.",
+   "ar": "هو مقلش. دي مفاجأة حلوة، وقاعدة صغيرة.",
+   "start": 740.84,
+   "end": 746.76
+  },
+  {
+   "n": 126,
+   "speaker": "Omar",
+   "en": "Laquelle ?",
+   "ar": "إيه هي؟",
+   "start": 747.66,
+   "end": 748.82
+  },
+  {
+   "n": 127,
+   "speaker": "Directrice",
+   "en": "Ici, une recommandation est notée, mais elle n'est pas décisive, et Karim le sait.",
+   "ar": "هنا، التوصية بتتسجل، بس مش هي اللي بتقرر.",
+   "start": 749.72,
+   "end": 756.52
+  },
+  {
+   "n": 128,
+   "speaker": "Omar",
+   "en": "Alors je serai choisi pour mon travail, et pas pour mon ami.",
+   "ar": "يبقى هتختاروني لشغلي، مش لصاحبي.",
+   "start": 757.42,
+   "end": 762.02
+  },
+  {
+   "n": 129,
+   "speaker": "Directrice",
+   "en": "C'est exactement ça, et c'est plus dur, et c'est plus juste, et c'est plus lent.",
+   "ar": "بالظبط كده. وده أصعب، وأعدل.",
+   "start": 762.92,
+   "end": 770.36
+  },
+  {
+   "n": 130,
+   "speaker": "Omar",
+   "en": "Je préfère plus dur et plus juste.",
+   "ar": "أفضّل أصعب وأعدل.",
+   "start": 771.26,
+   "end": 775.22
+  },
+  {
+   "n": 131,
+   "speaker": "Directrice",
+   "en": "Vous répétez cette phrase souvent.",
+   "ar": "انت بتكرر الجملة دي كتير.",
+   "start": 776.12,
+   "end": 778.84
+  },
+  {
+   "n": 132,
+   "speaker": "Omar",
+   "en": "Parce que j'y crois, et parce qu'elle est vraie dans les deux sens, pour eux comme pour moi.",
+   "ar": "لأني مصدقها، ولأنها صح في الاتجاهين.",
+   "start": 779.74,
+   "end": 785.86
+  },
+  {
+   "n": 133,
+   "speaker": "Directrice",
+   "en": "Bien. L'entretien est fini, et une réponse sera donnée vendredi.",
+   "ar": "كويس. الانترفيو خلص، والرد هييجي الجمعة.",
+   "start": 786.76,
+   "end": 792.04
+  },
+  {
+   "n": 134,
+   "speaker": "Omar",
+   "en": "Vendredi. D'accord.",
+   "ar": "الجمعة. ماشي.",
+   "start": 792.94,
+   "end": 795.18
+  },
+  {
+   "n": 135,
+   "speaker": "Directrice",
+   "en": "Une dernière question, et elle n'est pas notée.",
+   "ar": "سؤال أخير، ومش هيتسجل.",
+   "start": 796.08,
+   "end": 799.36
+  },
+  {
+   "n": 136,
+   "speaker": "Omar",
+   "en": "Je vous suis.",
+   "ar": "بسمع حضرتك.",
+   "start": 800.26,
+   "end": 801.54
+  },
+  {
+   "n": 137,
+   "speaker": "Directrice",
+   "en": "Pourquoi ce poste, et pas un autre ?",
+   "ar": "ليه الوظيفة دي، مش غيرها؟",
+   "start": 802.44,
+   "end": 805.28
+  },
+  {
+   "n": 138,
+   "speaker": "Omar",
+   "en": "Parce qu'ici, une erreur est signalée et corrigée, et pas cachée. J'ai besoin de ça.",
+   "ar": "لأن هنا الغلطة بتتبلّغ وتتصحح، مش بتتخبى. أنا محتاج ده.",
+   "start": 806.18,
+   "end": 813.22
+  },
+  {
+   "n": 139,
+   "speaker": "Directrice",
+   "en": "Merci. Vous pouvez attendre dehors, et Karim va vous raccompagner.",
+   "ar": "شكراً. استنى بره، وكريم هيوصلك.",
+   "start": 814.12,
+   "end": 818.92
+  },
+  {
+   "n": 140,
+   "speaker": "Karim",
+   "en": "Alors ? Tu as tenu combien de temps sans sourire ?",
+   "ar": "وإيه؟ صمدت قد إيه من غير ما تتبسم؟",
+   "start": 819.82,
+   "end": 823.34
+  },
+  {
+   "n": 141,
+   "speaker": "Omar",
+   "en": "Je ne sais pas, mais j'ai parlé lentement, comme tu m'as dit.",
+   "ar": "مش عارف، بس اتكلمت بهدوء، زي ما قلتلي.",
+   "start": 824.24,
+   "end": 828.08
+  },
+  {
+   "n": 142,
+   "speaker": "Karim",
+   "en": "Et la question désagréable ? Elle est posée à tout le monde.",
+   "ar": "والسؤال الوحش؟ بيتسأل للكل.",
+   "start": 828.98,
+   "end": 833.62
+  },
+  {
+   "n": 143,
+   "speaker": "Omar",
+   "en": "Elle est venue, et j'ai raconté l'histoire des six cartons.",
+   "ar": "جه، وحكيت حكاية الست كراتين.",
+   "start": 834.52,
+   "end": 838.6
+  },
+  {
+   "n": 144,
+   "speaker": "Karim",
+   "en": "Tu as raconté l'erreur ? Volontairement, devant elle ?",
+   "ar": "حكيت الغلطة؟ بقصد؟",
+   "start": 839.5,
+   "end": 844.06
+  },
+  {
+   "n": 145,
+   "speaker": "Omar",
+   "en": "Volontairement, et j'ai expliqué ce que j'ai fait après.",
+   "ar": "بقصد، وشرحت عملت إيه بعدها.",
+   "start": 844.96,
+   "end": 848.96
+  },
+  {
+   "n": 146,
+   "speaker": "Karim",
+   "en": "C'est risqué, et c'est peut-être la meilleure chose que tu pouvais faire aujourd'hui.",
+   "ar": "ده مخاطرة، ويمكن أحسن حاجة كنت تعملها.",
+   "start": 849.86,
+   "end": 855.06
+  },
+  {
+   "n": 147,
+   "speaker": "Omar",
+   "en": "Elle a dit que c'était une réponse, pas une excuse.",
+   "ar": "قالت إن ده رد، مش عذر.",
+   "start": 855.96,
+   "end": 859.64
+  },
+  {
+   "n": 148,
+   "speaker": "Karim",
+   "en": "Alors tu as une chance. Viens, on va boire un café en bas.",
+   "ar": "يبقى عندك فرصة. تعال، نشرب قهوة تحت.",
+   "start": 860.54,
+   "end": 864.42
+  },
+  {
+   "n": 149,
+   "speaker": "Omar",
+   "en": "En bas, il y a un café, ou seulement des distributeurs ?",
+   "ar": "تحت فيه قهوة؟",
+   "start": 865.32,
+   "end": 869.52
+  },
+  {
+   "n": 150,
+   "speaker": "Karim",
+   "en": "Il y a un café, et il y a la table dont je t'ai parlé. Celle près de la fenêtre.",
+   "ar": "فيه قهوة، وفيه الترابيزة اللي قلتلك عليها. اللي جنب الشباك.",
+   "start": 870.42,
+   "end": 876.26
+  },
+  {
+   "n": 151,
+   "speaker": "Omar",
+   "en": "La table dont tu parles, c'est celle où on entend tout ?",
+   "ar": "الترابيزة اللي بتتكلم عنها، هي اللي بنسمع فيها كل حاجة؟",
+   "start": 877.16,
+   "end": 880.56
+  },
+  {
+   "n": 152,
+   "speaker": "Karim",
+   "en": "Celle où on entend tout, et où personne ne regarde.",
+   "ar": "اللي بنسمع فيها كل حاجة، ومحدش بيبص.",
+   "start": 881.46,
+   "end": 886.06
+  },
+  {
+   "n": 153,
+   "speaker": "Omar",
+   "en": "D'accord. Et après le café, j'attends vendredi.",
+   "ar": "ماشي. وبعد القهوة، هستنى الجمعة.",
+   "start": 886.96,
+   "end": 891.36
+  },
+  {
+   "n": 154,
+   "speaker": "Karim",
+   "en": "Vendredi, c'est deux jours. Tu vas faire quoi ?",
+   "ar": "الجمعة بعد يومين. هتعمل إيه؟",
+   "start": 892.26,
+   "end": 895.94
+  },
+  {
+   "n": 155,
+   "speaker": "Omar",
+   "en": "Je vais relire la description du poste, préparer des questions, et dormir un peu.",
+   "ar": "هراجع وصف الوظيفة، وأجهز أسئلة.",
+   "start": 896.84,
+   "end": 903.2
+  },
+  {
+   "n": 156,
+   "speaker": "Karim",
+   "en": "Des questions pour qui, et sur quoi ?",
+   "ar": "أسئلة لمين؟",
+   "start": 904.1,
+   "end": 907.26
+  },
+  {
+   "n": 157,
+   "speaker": "Omar",
+   "en": "Pour eux, au cas où la réponse soit oui.",
+   "ar": "لهم، لو الرد كان أيوه.",
+   "start": 908.16,
+   "end": 911.84
+  },
+  {
+   "n": 158,
+   "speaker": "Karim",
+   "en": "Au cas où la réponse soit oui. Tu es déjà dans l'équipe, dans ta tête.",
+   "ar": "لو الرد أيوه. انت أصلاً في الفريق، في دماغك.",
+   "start": 912.74,
+   "end": 917.82
+  },
+  {
+   "n": 159,
+   "speaker": "Omar",
+   "en": "C'est pour que je ne sois pas surpris, le jour où ça arrive.",
+   "ar": "عشان متفاجئش، يوم ما يحصل.",
+   "start": 918.72,
+   "end": 922.8
+  },
+  {
+   "n": 160,
+   "speaker": "Karim",
+   "en": "Tu penses à tout, et c'est pour ça que je t'ai donné le nom du bureau et celui du chef.",
+   "ar": "انت بتفكر في كل حاجة، وعشان كده اديتك اسم المكتب.",
+   "start": 923.7,
+   "end": 929.38
+  },
+  {
+   "n": 161,
+   "speaker": "Omar",
+   "en": "Merci, Karim. Vraiment.",
+   "ar": "شكراً يا كريم. بجد.",
+   "start": 930.28,
+   "end": 932.44
+  },
+  {
+   "n": 162,
+   "speaker": "Karim",
+   "en": "Ne me remercie pas encore. Le comité décide, et il est lent.",
+   "ar": "متشكرنيش لسه. اللجنة بتقرر، وهي بطيئة.",
+   "start": 933.34,
+   "end": 938.62
+  },
+  {
+   "n": 163,
+   "speaker": "Omar",
+   "en": "Lent et juste, comme tu dis, et c'est rare.",
+   "ar": "بطيئة وعادلة، زي ما بتقول.",
+   "start": 939.52,
+   "end": 943.04
+  },
+  {
+   "n": 164,
+   "speaker": "Karim",
+   "en": "Lent et juste. Et maintenant, la grammaire, parce que tu as entendu beaucoup de passif.",
+   "ar": "بطيئة وعادلة. ودلوقتي القواعد، لأنك سمعت مجهول كتير.",
+   "start": 943.94,
+   "end": 951.06
+  },
+  {
+   "n": 165,
+   "speaker": "Omar",
+   "en": "J'ai entendu qu'une chose a été décidée, et ça m'a calmé tout de suite.",
+   "ar": "سمعت «حاجة اتقررت»، وده هداني.",
+   "start": 951.96,
+   "end": 957.24
+  },
+  {
+   "n": 166,
+   "speaker": "Karim",
+   "en": "Pourquoi ça t'a calmé ?",
+   "ar": "ليه هداك؟",
+   "start": 958.14,
+   "end": 959.78
+  },
+  {
+   "n": 167,
+   "speaker": "Omar",
+   "en": "Parce que ce n'était pas elle qui décidait, et ce n'était pas dirigé contre moi.",
+   "ar": "لأنها مش هي اللي بتقرر، ومش ضدي.",
+   "start": 960.68,
+   "end": 966.28
+  },
+  {
+   "n": 168,
+   "speaker": "Karim",
+   "en": "Voilà le passif de politesse. Il enlève la personne, et il enlève l'agression de la phrase.",
+   "ar": "أهو المجهول المهذّب. بيشيل الشخص، وبيشيل العدوان.",
+   "start": 967.18,
+   "end": 974.1
+  },
+  {
+   "n": 169,
+   "speaker": "Omar",
+   "en": "Une décision a été prise. Une erreur a été signalée. Une réponse sera donnée vendredi.",
+   "ar": "قرار اتاخد. غلطة اتبلّغت. رد هييجي.",
+   "start": 975.0,
+   "end": 984.12
+  },
+  {
+   "n": 170,
+   "speaker": "Karim",
+   "en": "Et pour que, avec le subjonctif ?",
+   "ar": "و«عشان» مع صيغة الشك؟",
+   "start": 985.02,
+   "end": 988.18
+  },
+  {
+   "n": 171,
+   "speaker": "Omar",
+   "en": "Pour que l'équipe soit sûre. Pour que je ne sois pas seul.",
+   "ar": "عشان الفريق يتأكد. عشان مبقاش لوحدي.",
+   "start": 989.08,
+   "end": 992.84
+  },
+  {
+   "n": 172,
+   "speaker": "Karim",
+   "en": "Très bien. Et dont ?",
+   "ar": "ممتاز. و«اللي بتكلم عنه»؟",
+   "start": 993.74,
+   "end": 996.54
+  },
+  {
+   "n": 173,
+   "speaker": "Omar",
+   "en": "Le travail dont je parle. La table dont tu parles. Le bureau dont je connais le nom.",
+   "ar": "الشغل اللي بتكلم عنه. الترابيزة اللي بتتكلم عنها. المكتب اللي أعرف اسمه.",
+   "start": 997.44,
+   "end": 1005.0
+  },
+  {
+   "n": 174,
+   "speaker": "Karim",
+   "en": "Trois phrases, et tu as tout l'entretien dans la poche.",
+   "ar": "تلات جمل، وعندك الانترفيو كله.",
+   "start": 1005.9,
+   "end": 1009.42
+  },
+  {
+   "n": 175,
+   "speaker": "Omar",
+   "en": "Vendredi, je saurai si j'ai le poste, ou si je recommence ailleurs.",
+   "ar": "الجمعة، هعرف إذا كان عندي الوظيفة.",
+   "start": 1010.32,
+   "end": 1015.04
+  },
+  {
+   "n": 176,
+   "speaker": "Karim",
+   "en": "Vendredi, tu sauras, et tu m'appelles avant tout le monde.",
+   "ar": "الجمعة هتعرف، وهتتصل بيا قبل الكل.",
+   "start": 1015.94,
+   "end": 1020.22
+  },
+  {
+   "n": 177,
+   "speaker": "Omar",
+   "en": "Avant tout le monde, promis.",
+   "ar": "قبل الكل، أوعدك.",
+   "start": 1021.12,
+   "end": 1023.64
+  },
+  {
+   "n": 178,
+   "speaker": "Sara",
+   "en": "Une chose a été décidée par le comité.",
+   "ar": "حاجة اتقررت من اللجنة.",
+   "start": 1024.54,
+   "end": 1028.14
+  },
+  {
+   "n": 179,
+   "speaker": "Sara",
+   "en": "Une réponse sera donnée vendredi.",
+   "ar": "الرد هييجي الجمعة.",
+   "start": 1029.04,
+   "end": 1032.12
+  },
+  {
+   "n": 180,
+   "speaker": "Sara",
+   "en": "Les cartons ont été retrouvés au dépôt.",
+   "ar": "الكراتين اتلقت في المخزن.",
+   "start": 1033.02,
+   "end": 1036.3
+  },
+  {
+   "n": 181,
+   "speaker": "Sara",
+   "en": "Le travail dont je parle est un travail dur.",
+   "ar": "الشغل اللي بتكلم عنه شغل تقيل.",
+   "start": 1037.2,
+   "end": 1040.76
+  },
+  {
+   "n": 182,
+   "speaker": "Sara",
+   "en": "La table dont tu parles est près de la fenêtre.",
+   "ar": "الترابيزة اللي بتتكلم عنها جنب الشباك.",
+   "start": 1041.66,
+   "end": 1045.38
+  },
+  {
+   "n": 183,
+   "speaker": "Sara",
+   "en": "Pour que l'équipe soit sûre, une période d'essai est prévue.",
+   "ar": "عشان الفريق يتأكد، فيه فترة تجربة.",
+   "start": 1046.28,
+   "end": 1050.92
+  },
+  {
+   "n": 184,
+   "speaker": "Sara",
+   "en": "Le passif de politesse enlève la personne, et il enlève l'agression.",
+   "ar": "المجهول المهذّب بيشيل الشخص، وبيشيل العدوان.",
+   "start": 1051.82,
+   "end": 1056.94
+  },
+  {
+   "n": 185,
+   "speaker": "Sara",
+   "en": "Une erreur signalée est une erreur corrigée.",
+   "ar": "الغلطة اللي بتتبلّغ هي الغلطة اللي بتتصحح.",
+   "start": 1057.84,
+   "end": 1061.88
+  },
+  {
+   "n": 186,
+   "speaker": "Sara",
+   "en": "Dont remplace de quelque chose : le poste dont j'ai besoin.",
+   "ar": "«اللي» بتعوّض «عن حاجة»: الوظيفة اللي محتاجها.",
+   "start": 1062.78,
+   "end": 1068.66
+  },
+  {
+   "n": 187,
+   "speaker": "Sara",
+   "en": "Dans un entretien, on parle lentement, et on dit la vérité.",
+   "ar": "في الانترفيو بنتكلم بهدوء، وبنقول الحقيقة.",
+   "start": 1069.56,
+   "end": 1075.24
+  },
+  {
+   "n": 188,
+   "speaker": "Sara",
+   "en": "Nous avons passé un entretien, et appris le passif de politesse.",
+   "ar": "قضينا انترفيو، واتعلمنا المجهول المهذّب.",
+   "start": 1076.14,
+   "end": 1081.58
+  },
+  {
+   "n": 189,
+   "speaker": "Sara",
+   "en": "Dans le prochain épisode, une lettre arrive, et personne ne veut l'ouvrir.",
+   "ar": "في الحلقة الجاية، جواب بيوصل، ومحدش عايز يفتحه.",
+   "start": 1082.48,
+   "end": 1087.76
+  },
+  {
+   "n": 190,
+   "speaker": "Sara",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "البودكاست ده جزء من رحلتكم في الفرنساوي مع فيديوهاتكم اليومية.",
+   "start": 1088.66,
+   "end": 1094.86
+  },
+  {
+   "n": 191,
+   "speaker": "Sara",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "اتفرجوا على الفيديو كل يوم، احفظوا جملكم، واسمعوا البودكاست.",
+   "start": 1095.76,
+   "end": 1102.44
+  },
+  {
+   "n": 192,
+   "speaker": "Sara",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شويّة شويّة، يوم بعد يوم، هتتكلموا فرنساوي.",
+   "start": 1103.34,
+   "end": 1108.78
+  },
+  {
+   "n": 193,
+   "speaker": "Sara",
+   "en": "Merci d'avoir écouté Français Facile, niveau B1.",
+   "ar": "شكراً إنكم سمعتوا «فرنسي فاسيل»، المستوى B1.",
+   "start": 1109.68,
+   "end": 1114.76
+  },
+  {
+   "n": 194,
+   "speaker": "Sara",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "كمّلوا تمرين، وكمّلوا ابتسامة، وأشوفكم قريب.",
+   "start": 1115.66,
+   "end": 1120.82
+  },
+  {
+   "n": 195,
+   "speaker": "Sara",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "آخر مرة، شعارنا: اسمع، كرّر، احفظ.",
+   "start": 1121.72,
+   "end": 1127.56
+  },
+  {
+   "n": 196,
+   "speaker": "Sara",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "اسمع. كرّر. احفظ.",
+   "start": 1128.46,
+   "end": 1133.38
+  },
+  {
+   "n": 197,
+   "speaker": "Sara",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "لحد الحلقة الجاية على «فرنسي فاسيل».",
+   "start": 1134.28,
+   "end": 1137.08
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep06/lines/",
+  "ext": "mp3",
+  "count": 197,
+  "ver": "e15b1aa4",
+  "prefix": "fr-b1-ep06",
+  "bytes": 7820193
+ }
+}
