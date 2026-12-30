@@ -1,0 +1,1657 @@
+{
+ "id": "fr-b1-ep03",
+ "kind": "podcast",
+ "level": "B1",
+ "order": 3,
+ "titleEn": "Ce que ma mère m'a dit",
+ "titleAr": "اللي أمي قالته لي",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1112.1,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep03/720.mp4",
+   "bytes": 24940454,
+   "producerVerified": false,
+   "sha256": "a3c59897ea433e05bf395e7b36ab7a147fd8d0bb5dae64c5440bee09ade9d550"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep03/480.mp4",
+   "bytes": 20095858,
+   "producerVerified": false,
+   "sha256": "778a0bb0a0189a8567f35b7e36b42095f9df17d9243768743645e1c5fc74444b"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep03/240.mp4",
+   "bytes": 11850526,
+   "producerVerified": false,
+   "sha256": "e74f672bd5008b76a20263239fb7d5bd5fc9d09d77b5a2a0f95b0901368e2096"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "ep03.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Sara",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بيكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 7.52
+  },
+  {
+   "n": 2,
+   "speaker": "Sara",
+   "en": "C'est le niveau B1, épisode trois.",
+   "ar": "ده المستوى B1، الحلقة التالتة.",
+   "start": 8.42,
+   "end": 12.1
+  },
+  {
+   "n": 3,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, nous sommes chez Amina, dans le village, et nous parlons du travail.",
+   "ar": "النهارده إحنا عند أمينة، في البلد، وبنتكلم عن الشغل.",
+   "start": 13.0,
+   "end": 18.84
+  },
+  {
+   "n": 4,
+   "speaker": "Sara",
+   "en": "Omar raconte ce que sa mère lui disait quand il était jeune.",
+   "ar": "عمر بيحكي اللي أمه كانت بتقوله وهو صغير.",
+   "start": 19.74,
+   "end": 24.14
+  },
+  {
+   "n": 5,
+   "speaker": "Sara",
+   "en": "Et quand on raconte ce que quelqu'un a dit, on ne le répète pas.",
+   "ar": "ولما نحكي اللي حد قاله، إحنا مش بنكرر كلامه.",
+   "start": 25.04,
+   "end": 29.08
+  },
+  {
+   "n": 6,
+   "speaker": "Sara",
+   "en": "On rapporte l'idée, et le temps du verbe change : c'est le discours indirect.",
+   "ar": "إحنا بننقل الفكرة، وبنغيّر زمن الفعل: ده الكلام غير المباشر.",
+   "start": 29.98,
+   "end": 36.62
+  },
+  {
+   "n": 7,
+   "speaker": "Sara",
+   "en": "Nous allons aussi apprendre deux petits mots utiles : ce qui, ce que.",
+   "ar": "وهنتعلم كمان كلمتين صغيرين ومفيدين جداً: «ce qui» و«ce que».",
+   "start": 37.52,
+   "end": 43.4
+  },
+  {
+   "n": 8,
+   "speaker": "Sara",
+   "en": "Ce qui est le sujet, ce que est l'objet.",
+   "ar": "«ce qui» للفاعل، و«ce que» للمفعول: «اللي يهم»، «اللي أنا عايزه».",
+   "start": 44.3,
+   "end": 48.82
+  },
+  {
+   "n": 9,
+   "speaker": "Sara",
+   "en": "Évidemment, et c'est toute la difficulté de la famille.",
+   "ar": "طبعاً، ودي كل صعوبة العيلة.",
+   "start": 49.72,
+   "end": 53.68
+  },
+  {
+   "n": 10,
+   "speaker": "Sara",
+   "en": "Écoutez la conversation, puis écoutez encore, et répétez les phrases utiles.",
+   "ar": "اسمعوا المحادثة، وبعدين اسمعوا تاني، وكرّروا الجمل المفيدة.",
+   "start": 54.58,
+   "end": 61.62
+  },
+  {
+   "n": 11,
+   "speaker": "Sara",
+   "en": "Les mots de l'histoire sont ceux du travail et de la famille.",
+   "ar": "كلمات الحكاية دي هي كلمات العيلة والشغل: نصيحة، مهنة، فخر.",
+   "start": 62.52,
+   "end": 67.2
+  },
+  {
+   "n": 12,
+   "speaker": "Sara",
+   "en": "Asseyez-vous avec nous, à la même table.",
+   "ar": "اقعدوا معانا، على نفس الترابيزة.",
+   "start": 68.1,
+   "end": 71.1
+  },
+  {
+   "n": 13,
+   "speaker": "Sara",
+   "en": "Vous êtes prêts ? Commençons.",
+   "ar": "جاهزين؟ نبدأ.",
+   "start": 72.0,
+   "end": 74.36
+  },
+  {
+   "n": 14,
+   "speaker": "Amina",
+   "en": "Entrez. Le déjeuner est prêt, et il y a assez pour tout le monde.",
+   "ar": "ادخلوا، ادخلوا. الغدا جاهز، وفيه كفاية للكل.",
+   "start": 75.26,
+   "end": 80.06
+  },
+  {
+   "n": 15,
+   "speaker": "Sara",
+   "en": "Ça sent le riz et la tomate, et ça sent mon enfance.",
+   "ar": "الريحة ريحة رز وطماطم، وريحة طفولتي.",
+   "start": 80.96,
+   "end": 84.84
+  },
+  {
+   "n": 16,
+   "speaker": "Amina",
+   "en": "C'est la recette de ta grand-mère, et tu le sais.",
+   "ar": "دي نفس وصفة جدتك، وإنت عارفة ده كويس.",
+   "start": 85.74,
+   "end": 88.94
+  },
+  {
+   "n": 17,
+   "speaker": "Omar",
+   "en": "Alors je vais manger deux fois, et je ne m'excuserai pas.",
+   "ar": "يبقى هكل مرتين، ومش هعتذر.",
+   "start": 89.84,
+   "end": 94.0
+  },
+  {
+   "n": 18,
+   "speaker": "Amina",
+   "en": "Bien. Un homme qui mange, c'est un homme qui va bien.",
+   "ar": "كويس. الراجل اللي بياكل، ده راجل كويس.",
+   "start": 94.9,
+   "end": 99.1
+  },
+  {
+   "n": 19,
+   "speaker": "Sara",
+   "en": "Amina, tu sais qu'Omar a posé un dossier pour une formation ?",
+   "ar": "أمينة، عارفة إن عمر قدّم ملف لتدريب؟",
+   "start": 100.0,
+   "end": 104.36
+  },
+  {
+   "n": 20,
+   "speaker": "Amina",
+   "en": "Non ! Raconte. Une formation dans quoi, et pour combien de temps ?",
+   "ar": "لأ! احكي. تدريب في إيه، ولمدة قد إيه؟",
+   "start": 105.26,
+   "end": 110.46
+  },
+  {
+   "n": 21,
+   "speaker": "Omar",
+   "en": "Six mois, dans ma société, pour devenir formateur.",
+   "ar": "ست شهور، في شركتي، عشان أبقى مدرّب.",
+   "start": 111.36,
+   "end": 116.24
+  },
+  {
+   "n": 22,
+   "speaker": "Amina",
+   "en": "Formateur. C'est un vrai métier, ça, maintenant ?",
+   "ar": "مدرّب. ده بقة شغل بجد دلوقتي؟",
+   "start": 117.14,
+   "end": 120.54
+  },
+  {
+   "n": 23,
+   "speaker": "Omar",
+   "en": "C'est un métier, et c'est même un métier qu'on apprend.",
+   "ar": "ده شغل، وده كمان شغل بيتعلم.",
+   "start": 121.44,
+   "end": 125.08
+  },
+  {
+   "n": 24,
+   "speaker": "Amina",
+   "en": "Ma mère disait que le travail, c'est la sécurité, et rien d'autre.",
+   "ar": "أمي كانت بتقول إن الشغل أمان، ومش حاجة تانية.",
+   "start": 125.98,
+   "end": 131.5
+  },
+  {
+   "n": 25,
+   "speaker": "Omar",
+   "en": "La mienne disait presque la même chose, mais avec d'autres mots.",
+   "ar": "أمي كانت بتقول تقريباً نفس الحاجة، بس بكلام تاني.",
+   "start": 132.4,
+   "end": 137.32
+  },
+  {
+   "n": 26,
+   "speaker": "Sara",
+   "en": "Quels mots ? Répète-les, parce que ça vaut la peine.",
+   "ar": "إيه الكلام؟ قوله تاني، لأن ده يستاهل.",
+   "start": 138.22,
+   "end": 141.78
+  },
+  {
+   "n": 27,
+   "speaker": "Omar",
+   "en": "Elle disait : « Un métier, personne ne peut te le prendre. »",
+   "ar": "كانت بتقول: «الصنعة حاجة مفيش حد يقدر ياخدها منك».",
+   "start": 142.68,
+   "end": 146.8
+  },
+  {
+   "n": 28,
+   "speaker": "Amina",
+   "en": "C'est vrai, et c'est encore plus vrai pour une femme.",
+   "ar": "ده صح. وده أصح للستات أكتر من الرجالة.",
+   "start": 147.7,
+   "end": 151.02
+  },
+  {
+   "n": 29,
+   "speaker": "Omar",
+   "en": "Elle disait que je devais apprendre avec mes mains, pas ma bouche.",
+   "ar": "وكانت بتقول كمان إني لازم أتعلم بإيديا، مش ببوقي.",
+   "start": 151.92,
+   "end": 156.48
+  },
+  {
+   "n": 30,
+   "speaker": "Sara",
+   "en": "Apprendre avec ses mains. Qu'est-ce que ça voulait dire exactement ?",
+   "ar": "تتعلم بإيديك. ده كان معناه إيه بالظبط؟",
+   "start": 157.38,
+   "end": 161.94
+  },
+  {
+   "n": 31,
+   "speaker": "Omar",
+   "en": "Elle voulait dire : fais une chose que tu peux montrer.",
+   "ar": "كانت عايزة تقول: اعمل حاجة تقدر توريها، مش بس تحكيها.",
+   "start": 162.84,
+   "end": 167.12
+  },
+  {
+   "n": 32,
+   "speaker": "Omar",
+   "en": "Probablement, parce que la peur ne se traduit pas facilement.",
+   "ar": "على الأغلب، لأن الخوف مش بيتترجم بسهولة.",
+   "start": 168.02,
+   "end": 171.86
+  },
+  {
+   "n": 33,
+   "speaker": "Amina",
+   "en": "Et maintenant, tu veux être formateur. C'est parler, ça, non ?",
+   "ar": "ودلوقتي عايز تبقى مدرّب. ده كلام، صح؟",
+   "start": 172.76,
+   "end": 177.12
+  },
+  {
+   "n": 34,
+   "speaker": "Omar",
+   "en": "C'est parler, mais c'est aussi montrer. Un formateur montre avant d'expliquer.",
+   "ar": "ده كلام، بس كمان تورية. المدرّب بيوري قبل ما يشرح.",
+   "start": 178.02,
+   "end": 185.02
+  },
+  {
+   "n": 35,
+   "speaker": "Sara",
+   "en": "Voilà ce qui a changé : tu ne répètes pas sa phrase, tu la continues.",
+   "ar": "ده اللي اتغيّر: إنت مش بتكرر جملتها، إنت بتكمّلها.",
+   "start": 185.92,
+   "end": 191.24
+  },
+  {
+   "n": 36,
+   "speaker": "Omar",
+   "en": "Ma mère disait que je devais choisir un métier stable.",
+   "ar": "أمي كانت بتقول إني لازم أختار شغل ثابت، وأنا اخترت الأمان.",
+   "start": 192.14,
+   "end": 196.5
+  },
+  {
+   "n": 37,
+   "speaker": "Amina",
+   "en": "La sécurité, c'est bien, mais ça n'a jamais réveillé personne.",
+   "ar": "الأمان كويس. بس الأمان عمره ما صحّى حد بالليل.",
+   "start": 197.4,
+   "end": 201.84
+  },
+  {
+   "n": 38,
+   "speaker": "Amina",
+   "en": "L'inquiétude d'une mère ressemble beaucoup à une interdiction.",
+   "ar": "قلق الأم بيشبه التحريم جداً.",
+   "start": 202.74,
+   "end": 207.34
+  },
+  {
+   "n": 39,
+   "speaker": "Sara",
+   "en": "Qu'est-ce que tu veux dire, Amina ?",
+   "ar": "قصدك إيه يا أمينة؟",
+   "start": 208.24,
+   "end": 210.28
+  },
+  {
+   "n": 40,
+   "speaker": "Amina",
+   "en": "Ce qui réveille les gens, c'est ce qu'ils n'ont pas fait.",
+   "ar": "بقول إن اللي بيصحّي الناس هو اللي لسه ما عملوهوش.",
+   "start": 211.18,
+   "end": 214.58
+  },
+  {
+   "n": 41,
+   "speaker": "Omar",
+   "en": "Ma mère aurait ri, si elle avait entendu ça.",
+   "ar": "أمي كانت هتضحك، لو سمعت الكلام ده.",
+   "start": 215.48,
+   "end": 219.2
+  },
+  {
+   "n": 42,
+   "speaker": "Amina",
+   "en": "Elle aurait ri, puis réfléchi, puis dit le contraire.",
+   "ar": "كانت هتضحك، وبعدين تفكر، وبعدين تقول العكس.",
+   "start": 220.1,
+   "end": 224.66
+  },
+  {
+   "n": 43,
+   "speaker": "Sara",
+   "en": "C'est ça, les mères : elles disent une chose et pensent une autre.",
+   "ar": "دي الأمهات. بيقولوا حاجة، وبيفكروا في حاجة تانية.",
+   "start": 225.56,
+   "end": 229.84
+  },
+  {
+   "n": 44,
+   "speaker": "Omar",
+   "en": "La mienne disait : « Fais ce que tu veux, mais fais-le bien. »",
+   "ar": "أمي كانت بتقول: «اعمل اللي إنت عايزه، بس اعمله كويس».",
+   "start": 230.74,
+   "end": 235.46
+  },
+  {
+   "n": 45,
+   "speaker": "Amina",
+   "en": "C'est une phrase de mère : elle donne la liberté et garde le contrôle.",
+   "ar": "دي جملة أمهات. بتدي الحرية، وبتحتفظ بالسيطرة.",
+   "start": 236.36,
+   "end": 241.88
+  },
+  {
+   "n": 46,
+   "speaker": "Amina",
+   "en": "Absolument. Une phrase entendue n'est jamais une phrase prononcée.",
+   "ar": "بالظبط. الجملة اللي بتتسمع عمرها ما بتبقى الجملة اللي اتقالت.",
+   "start": 242.78,
+   "end": 248.46
+  },
+  {
+   "n": 47,
+   "speaker": "Sara",
+   "en": "Et toi, qu'est-ce que tu as entendu dans cette phrase ?",
+   "ar": "وإنت، سمعت إيه في الجملة دي؟",
+   "start": 249.36,
+   "end": 252.8
+  },
+  {
+   "n": 48,
+   "speaker": "Omar",
+   "en": "J'ai entendu « fais-le bien », et oublié « fais ce que tu veux ».",
+   "ar": "سمعت «اعمله كويس»، ونسيت «اعمل اللي إنت عايزه».",
+   "start": 253.7,
+   "end": 259.06
+  },
+  {
+   "n": 49,
+   "speaker": "Amina",
+   "en": "On entend la moitié, et on garde la moitié la plus dure.",
+   "ar": "دي المشكلة. بنسمع نص الكلام، وبنحفظ النص الأصعب.",
+   "start": 259.96,
+   "end": 264.56
+  },
+  {
+   "n": 50,
+   "speaker": "Sara",
+   "en": "Naturellement, et personne ne le dit jamais clairement.",
+   "ar": "طبيعي، ومحدش بيقولها بوضوح.",
+   "start": 265.46,
+   "end": 269.46
+  },
+  {
+   "n": 51,
+   "speaker": "Sara",
+   "en": "C'est exactement pour ça que le discours indirect est utile.",
+   "ar": "وعشان كده بالظبط الكلام غير المباشر مفيد.",
+   "start": 270.36,
+   "end": 275.32
+  },
+  {
+   "n": 52,
+   "speaker": "Omar",
+   "en": "Parce qu'il oblige à choisir ce qu'on rapporte, et comment on le rapporte.",
+   "ar": "لأنه بيجبرك تختار تنقل إيه، وتنقله إزاي.",
+   "start": 276.22,
+   "end": 281.46
+  },
+  {
+   "n": 53,
+   "speaker": "Amina",
+   "en": "Et quand on rapporte mal, on se fâche contre un innocent.",
+   "ar": "ولما ننقل غلط، بنتخانق مع حد مقالش حاجة.",
+   "start": 282.36,
+   "end": 286.72
+  },
+  {
+   "n": 54,
+   "speaker": "Sara",
+   "en": "Une phrase mal rapportée peut durer vingt ans dans une famille.",
+   "ar": "الجملة اللي بتتنقل غلط ممكن تعيش عشرين سنة في عيلة.",
+   "start": 287.62,
+   "end": 292.3
+  },
+  {
+   "n": 55,
+   "speaker": "Omar",
+   "en": "Vingt ans, c'est exactement le temps que j'ai mis à comprendre la phrase.",
+   "ar": "عشرين سنة، ده بالظبط الوقت اللي أخدته عشان أفهم الجملة.",
+   "start": 293.2,
+   "end": 298.6
+  },
+  {
+   "n": 56,
+   "speaker": "Amina",
+   "en": "Alors raconte-nous la phrase entière, comme elle était.",
+   "ar": "يبقى احكيلنا الجملة كلها، زي ما كانت.",
+   "start": 299.5,
+   "end": 303.78
+  },
+  {
+   "n": 57,
+   "speaker": "Omar",
+   "en": "Elle disait : « Je ne veux pas que tu portes des sacs toute ta vie. »",
+   "ar": "كانت بتقول: «مش عايزاك تشيل شنط طول عمرك».",
+   "start": 304.68,
+   "end": 308.92
+  },
+  {
+   "n": 58,
+   "speaker": "Sara",
+   "en": "Ça, c'est une phrase qui explique tout le reste.",
+   "ar": "دي جملة بتشرح كل الباقي.",
+   "start": 309.82,
+   "end": 313.54
+  },
+  {
+   "n": 59,
+   "speaker": "Omar",
+   "en": "Mon père portait des sacs, et elle ne voulait pas ça pour moi.",
+   "ar": "أبويا كان بيشيل شنط، وهي كانت بتحبه، ومكانتش عايزة ده ليّا.",
+   "start": 314.44,
+   "end": 318.84
+  },
+  {
+   "n": 60,
+   "speaker": "Amina",
+   "en": "Attends. Tu viens de dire deux choses différentes dans la même phrase.",
+   "ar": "استنى. إنت قلت حاجتين مختلفتين في نفس الجملة.",
+   "start": 319.74,
+   "end": 324.18
+  },
+  {
+   "n": 61,
+   "speaker": "Omar",
+   "en": "Lesquelles ? J'ai dit ce que je pense.",
+   "ar": "إيه هما؟ أنا قلت اللي بفكر فيه.",
+   "start": 325.08,
+   "end": 327.84
+  },
+  {
+   "n": 62,
+   "speaker": "Amina",
+   "en": "Tu as dit qu'elle l'aimait, et refusait sa vie pour toi.",
+   "ar": "قلت إنها كانت بتحبه، وإنها مكانتش عايزة حياته ليك.",
+   "start": 328.74,
+   "end": 333.38
+  },
+  {
+   "n": 63,
+   "speaker": "Omar",
+   "en": "C'est vrai, et ce n'est pas une contradiction.",
+   "ar": "ده صح، وده مش تناقض.",
+   "start": 334.28,
+   "end": 337.16
+  },
+  {
+   "n": 64,
+   "speaker": "Sara",
+   "en": "Ce n'est pas une contradiction, mais c'est difficile à entendre.",
+   "ar": "ده مش تناقض، بس صعب يتسمع.",
+   "start": 338.06,
+   "end": 342.14
+  },
+  {
+   "n": 65,
+   "speaker": "Omar",
+   "en": "Ma mère a travaillé trente ans, et compté chaque livre gagné.",
+   "ar": "أمي اشتغلت تلاتين سنة، وعدّت كل جنيه كسبته.",
+   "start": 343.04,
+   "end": 347.56
+  },
+  {
+   "n": 66,
+   "speaker": "Omar",
+   "en": "Elle disait que l'argent gagné lentement ne part pas vite.",
+   "ar": "كانت بتقول إن الفلوس اللي بتتكسب بهدوء مش بتمشي بسرعة.",
+   "start": 348.46,
+   "end": 353.02
+  },
+  {
+   "n": 67,
+   "speaker": "Amina",
+   "en": "Ma tante disait la même chose, dans la même cuisine.",
+   "ar": "خالتي كانت بتقول نفس الحاجة، بنفس الكلام، في نفس المطبخ.",
+   "start": 353.92,
+   "end": 357.96
+  },
+  {
+   "n": 68,
+   "speaker": "Amina",
+   "en": "Absolument. Ma mère parlait toujours par phrases courtes et définitives.",
+   "ar": "بالظبط. أمي كانت دايماً بتتكلم بجمل قصيرة وحاسمة.",
+   "start": 358.86,
+   "end": 364.38
+  },
+  {
+   "n": 69,
+   "speaker": "Sara",
+   "en": "Deux sœurs, deux cuisines, et une seule phrase. C'est une famille.",
+   "ar": "أختين، مطبخين، وجملة واحدة. دي عيلة.",
+   "start": 365.28,
+   "end": 371.36
+  },
+  {
+   "n": 70,
+   "speaker": "Omar",
+   "en": "Et maintenant, je dois expliquer à ma mère que je change de métier.",
+   "ar": "ودلوقتي، لازم أشرح لأمي إني عايز أغيّر شغلتي.",
+   "start": 372.26,
+   "end": 377.3
+  },
+  {
+   "n": 71,
+   "speaker": "Amina",
+   "en": "Tu dois lui expliquer, ou tu veux lui demander la permission ?",
+   "ar": "لازم تشرحلها، ولا عايز تاخد منها إذن؟",
+   "start": 378.2,
+   "end": 383.44
+  },
+  {
+   "n": 72,
+   "speaker": "Omar",
+   "en": "Je ne sais pas. C'est peut-être la même chose dans ma tête.",
+   "ar": "مش عارف. يمكن ده نفس الحاجة في دماغي.",
+   "start": 384.34,
+   "end": 388.02
+  },
+  {
+   "n": 73,
+   "speaker": "Sara",
+   "en": "Ce n'est pas la même chose, et il faut le savoir avant de parler.",
+   "ar": "ده مش نفس الحاجة، ومهم تعرف ده قبل ما تتكلم.",
+   "start": 388.92,
+   "end": 393.6
+  },
+  {
+   "n": 74,
+   "speaker": "Amina",
+   "en": "Si tu demandes la permission, elle dira non, parce que c'est son rôle.",
+   "ar": "لو طلبت إذن، هتقول لأ، لأن ده دورها.",
+   "start": 394.5,
+   "end": 399.54
+  },
+  {
+   "n": 75,
+   "speaker": "Omar",
+   "en": "Et si j'explique, elle écoutera, et elle posera vingt questions.",
+   "ar": "ولو شرحت، هتسمع، وهتسأل عشرين سؤال.",
+   "start": 400.44,
+   "end": 405.32
+  },
+  {
+   "n": 76,
+   "speaker": "Sara",
+   "en": "Vingt questions, c'est mieux qu'un non. Un non ferme la porte.",
+   "ar": "عشرين سؤال أحسن من «لأ». «لأ» بتقفل الباب.",
+   "start": 406.22,
+   "end": 410.94
+  },
+  {
+   "n": 77,
+   "speaker": "Amina",
+   "en": "Et une mère qui pose des questions cherche déjà à dire oui.",
+   "ar": "والأم اللي بتسأل بتكون خلاص بتحاول تقول آه.",
+   "start": 411.84,
+   "end": 415.96
+  },
+  {
+   "n": 78,
+   "speaker": "Omar",
+   "en": "Vous êtes sûres ? Parce que moi, j'entends encore le non.",
+   "ar": "إنتوا متأكدين؟ لأني أنا لسه سامع «لأ».",
+   "start": 416.86,
+   "end": 420.1
+  },
+  {
+   "n": 79,
+   "speaker": "Sara",
+   "en": "On entend le non pendant des années, et le oui une seconde.",
+   "ar": "ده طبيعي. بنسمع «لأ» سنين، و«آه» ثانية.",
+   "start": 421.0,
+   "end": 426.28
+  },
+  {
+   "n": 80,
+   "speaker": "Sara",
+   "en": "Naturellement, une mère ne parle jamais exactement comme on l'entend.",
+   "ar": "طبيعي إن الأم عمرها ما بتتكلم بالظبط زي ما بنسمع.",
+   "start": 427.18,
+   "end": 432.82
+  },
+  {
+   "n": 81,
+   "speaker": "Amina",
+   "en": "Ma mère m'a dit : « Je ne te dis pas non, je te dis attention. »",
+   "ar": "أمي قالتلي مرة: «أنا مش بقولك لأ، أنا بقولك خد بالك».",
+   "start": 433.72,
+   "end": 439.08
+  },
+  {
+   "n": 82,
+   "speaker": "Omar",
+   "en": "Attention. C'est le mot que ma mère utilise quand elle a peur.",
+   "ar": "«خد بالك». دي الكلمة اللي أمي بتستخدمها لما تخاف.",
+   "start": 439.98,
+   "end": 444.54
+  },
+  {
+   "n": 83,
+   "speaker": "Sara",
+   "en": "Et la peur, chez une mère, ça ressemble toujours à un ordre.",
+   "ar": "والخوف، عند الأم، دايماً شكله أمر.",
+   "start": 445.44,
+   "end": 449.96
+  },
+  {
+   "n": 84,
+   "speaker": "Amina",
+   "en": "Sauf que ce n'est pas un ordre : c'est sa phrase à elle-même.",
+   "ar": "بس ده مش أمر. دي جملة بتكررها لنفسها.",
+   "start": 450.86,
+   "end": 455.26
+  },
+  {
+   "n": 85,
+   "speaker": "Omar",
+   "en": "Alors quand elle dit « fais attention », elle se parle à elle ?",
+   "ar": "يبقى لما تقولي «خد بالك»، هي بتكلم نفسها؟",
+   "start": 456.16,
+   "end": 460.56
+  },
+  {
+   "n": 86,
+   "speaker": "Sara",
+   "en": "En partie. Une mère parle toujours un peu à sa propre peur.",
+   "ar": "جزئياً. الأم دايماً بتتكلم شويّة مع خوفها.",
+   "start": 461.46,
+   "end": 466.26
+  },
+  {
+   "n": 87,
+   "speaker": "Amina",
+   "en": "Il faut l'écouter deux fois : pour les mots, et pour la peur.",
+   "ar": "وعشان كده لازم تسمعها مرتين: مرة للكلام، ومرة للخوف.",
+   "start": 467.16,
+   "end": 472.24
+  },
+  {
+   "n": 88,
+   "speaker": "Omar",
+   "en": "Deux fois. Je n'ai jamais écouté deux fois.",
+   "ar": "مرتين. أنا عمري ما سمعت مرتين.",
+   "start": 473.14,
+   "end": 476.7
+  },
+  {
+   "n": 89,
+   "speaker": "Sara",
+   "en": "Alors commençons maintenant. Redis-moi ce qu'elle a dit, exactement.",
+   "ar": "يبقى نبدأ دلوقتي. قوللي تاني هي قالت إيه، بالظبط.",
+   "start": 477.6,
+   "end": 482.36
+  },
+  {
+   "n": 90,
+   "speaker": "Omar",
+   "en": "Elle a dit : « Je ne veux pas que tu portes des sacs toute ta vie. »",
+   "ar": "قالت: «مش عايزاك تشيل شنط طول عمرك».",
+   "start": 483.26,
+   "end": 488.26
+  },
+  {
+   "n": 91,
+   "speaker": "Sara",
+   "en": "Et toi, tu as entendu : « Tu n'es pas capable d'autre chose. »",
+   "ar": "وإنت سمعت: «إنت مش قادر تعمل حاجة تانية».",
+   "start": 489.16,
+   "end": 493.88
+  },
+  {
+   "n": 92,
+   "speaker": "Omar",
+   "en": "C'est exactement ce que j'ai entendu. Comment tu sais ça ?",
+   "ar": "ده بالظبط اللي سمعته. إنت عارفة ده إزاي؟",
+   "start": 494.78,
+   "end": 498.94
+  },
+  {
+   "n": 93,
+   "speaker": "Sara",
+   "en": "Parce que c'est ce que j'aurais entendu, à ta place.",
+   "ar": "لأني كنت هسمع كده، لو كنت مكانك.",
+   "start": 499.84,
+   "end": 502.96
+  },
+  {
+   "n": 94,
+   "speaker": "Amina",
+   "en": "Parce que toutes les mères disent ça, avec les mêmes mots.",
+   "ar": "ولأن ده اللي كل أمهات الدنيا بتقوله، بنفس الكلام.",
+   "start": 503.86,
+   "end": 508.22
+  },
+  {
+   "n": 95,
+   "speaker": "Omar",
+   "en": "Alors la phrase n'était pas contre moi. Elle était pour moi, mal dite.",
+   "ar": "يبقى الجملة مكانتش ضدي. كانت معايا، بس متقالة غلط.",
+   "start": 509.12,
+   "end": 515.16
+  },
+  {
+   "n": 96,
+   "speaker": "Sara",
+   "en": "Mal dite, et mal entendue. Ça arrive dans toutes les familles.",
+   "ar": "متقالة غلط، ومتسمعة غلط. ده بيحصل في كل العيل.",
+   "start": 516.06,
+   "end": 521.02
+  },
+  {
+   "n": 97,
+   "speaker": "Amina",
+   "en": "Et le repas refroidit pendant qu'on parle de choses graves.",
+   "ar": "والأكل بيبرد وإحنا بنتكلم في حاجات كبيرة.",
+   "start": 521.92,
+   "end": 526.56
+  },
+  {
+   "n": 98,
+   "speaker": "Omar",
+   "en": "Alors mangeons, et après, je vous raconte la suite.",
+   "ar": "يبقى ناكل، وبعدين أحكيلكم الباقي.",
+   "start": 527.46,
+   "end": 532.06
+  },
+  {
+   "n": 99,
+   "speaker": "Amina",
+   "en": "La suite ? Il y a une suite ?",
+   "ar": "الباقي؟ فيه باقي؟",
+   "start": 532.96,
+   "end": 535.68
+  },
+  {
+   "n": 100,
+   "speaker": "Omar",
+   "en": "Il y a une suite, et elle est meilleure que le début.",
+   "ar": "فيه باقي، وهو أحسن من البداية.",
+   "start": 536.58,
+   "end": 540.18
+  },
+  {
+   "n": 101,
+   "speaker": "Sara",
+   "en": "Alors mange vite, parce que maintenant, je veux savoir.",
+   "ar": "يبقى كل بسرعة، لأني دلوقتي عايزة أعرف.",
+   "start": 541.08,
+   "end": 545.32
+  },
+  {
+   "n": 102,
+   "speaker": "Amina",
+   "en": "Mangez, mangez. Les histoires sont meilleures après le riz.",
+   "ar": "كلوا، كلوا. الحكايات بتبقى أحسن بعد الرز.",
+   "start": 546.22,
+   "end": 550.9
+  },
+  {
+   "n": 103,
+   "speaker": "Omar",
+   "en": "La suite, c'est il y a deux mois, chez ma mère, seul.",
+   "ar": "الباقي، ده من شهرين. رحت عند أمي، لوحدي.",
+   "start": 551.8,
+   "end": 556.8
+  },
+  {
+   "n": 104,
+   "speaker": "Omar",
+   "en": "Je lui ai dit que je voulais une formation de six mois.",
+   "ar": "قلتلها إني عايز أعمل تدريب، وإنه هياخد ست شهور.",
+   "start": 557.7,
+   "end": 561.78
+  },
+  {
+   "n": 105,
+   "speaker": "Sara",
+   "en": "Et elle a dit quoi ? Exactement, pas la version courte.",
+   "ar": "وهي قالت إيه؟ بالظبط، مش النسخة القصيرة.",
+   "start": 562.68,
+   "end": 566.0
+  },
+  {
+   "n": 106,
+   "speaker": "Omar",
+   "en": "Elle a dit : « Six mois, ce n'est pas long. Qui va payer ? »",
+   "ar": "قالت: «ست شهور مش كتير. بس مين هيدفع؟»",
+   "start": 566.9,
+   "end": 571.42
+  },
+  {
+   "n": 107,
+   "speaker": "Amina",
+   "en": "Une mère entend « formation » et pense « facture ».",
+   "ar": "دي الأم. بتسمع «تدريب» وتفكر «فاتورة».",
+   "start": 572.32,
+   "end": 576.88
+  },
+  {
+   "n": 108,
+   "speaker": "Omar",
+   "en": "L'administration utilise les mêmes phrases, mais sans la tendresse.",
+   "ar": "الإدارة بتستخدم نفس الجمل، بس من غير حنية.",
+   "start": 577.78,
+   "end": 583.18
+  },
+  {
+   "n": 109,
+   "speaker": "Omar",
+   "en": "Je lui ai dit que la société paierait la moitié.",
+   "ar": "قلتلها إن الشركة هتدفع النص، وأنا هدفع النص التاني.",
+   "start": 584.08,
+   "end": 588.24
+  },
+  {
+   "n": 110,
+   "speaker": "Omar",
+   "en": "Et elle a dit : « Tu as déjà décidé. Pourquoi me le dire ? »",
+   "ar": "وقالت: «يبقى إنت قررت خلاص. بتقوللي ليه؟»",
+   "start": 589.14,
+   "end": 593.3
+  },
+  {
+   "n": 111,
+   "speaker": "Sara",
+   "en": "Aïe. Cette phrase fait mal, et elle est juste en même temps.",
+   "ar": "آخ. الجملة دي بتوجع، وهي صح في نفس الوقت.",
+   "start": 594.2,
+   "end": 598.64
+  },
+  {
+   "n": 112,
+   "speaker": "Amina",
+   "en": "Elle est juste, parce qu'elle a compris avant toi que tu avais décidé.",
+   "ar": "هي صح، لأنها فهمت قبلك إنك قررت.",
+   "start": 599.54,
+   "end": 604.3
+  },
+  {
+   "n": 113,
+   "speaker": "Omar",
+   "en": "Je n'avais pas décidé. Je voulais juste qu'elle soit d'accord.",
+   "ar": "أنا ما قررتش. أنا كنت عايز بس إنها تكون موافقة.",
+   "start": 605.2,
+   "end": 609.08
+  },
+  {
+   "n": 114,
+   "speaker": "Sara",
+   "en": "Ce n'est pas la même chose : demander n'est pas raconter.",
+   "ar": "ده مش نفس الحاجة، وده كل الفرق بين إنك تسأل وإنك تحكي.",
+   "start": 609.98,
+   "end": 614.34
+  },
+  {
+   "n": 115,
+   "speaker": "Omar",
+   "en": "Probablement, et c'est pour ça que le discours indirect est difficile.",
+   "ar": "على الأغلب، وعشان كده الكلام غير المباشر صعب.",
+   "start": 615.24,
+   "end": 620.12
+  },
+  {
+   "n": 116,
+   "speaker": "Omar",
+   "en": "Alors je lui ai raconté le métier, les six mois, l'argent.",
+   "ar": "فأنا حكيتلها. حكيت عن الشغل، والست شهور، والفلوس.",
+   "start": 621.02,
+   "end": 626.62
+  },
+  {
+   "n": 117,
+   "speaker": "Omar",
+   "en": "Et elle a écouté sans m'interrompre, ce qui est rare chez elle.",
+   "ar": "وهي سمعت من غير ما تقاطعني، وده نادر عندها.",
+   "start": 627.52,
+   "end": 631.76
+  },
+  {
+   "n": 118,
+   "speaker": "Amina",
+   "en": "Une mère qui écoute sans interrompre, c'est une mère qui réfléchit.",
+   "ar": "الأم اللي بتسمع من غير ما تقاطع، دي أم بتفكر.",
+   "start": 632.66,
+   "end": 637.62
+  },
+  {
+   "n": 119,
+   "speaker": "Omar",
+   "en": "Puis elle a dit : « Ce qui me fait peur, ce n'est pas la formation. »",
+   "ar": "بعدين قالت: «اللي بيخوّفني مش التدريب».",
+   "start": 638.52,
+   "end": 642.92
+  },
+  {
+   "n": 120,
+   "speaker": "Sara",
+   "en": "Ce qui. Voilà notre mot du jour, dans une vraie phrase.",
+   "ar": "«ce qui». دي كلمت النهارده، في جملة حقيقية.",
+   "start": 643.82,
+   "end": 648.74
+  },
+  {
+   "n": 121,
+   "speaker": "Omar",
+   "en": "Elle a dit : « Ce qui me fait peur, c'est que tu sois déçu. »",
+   "ar": "قالت: «اللي بيخوّفني إنك تتحبط».",
+   "start": 649.64,
+   "end": 653.92
+  },
+  {
+   "n": 122,
+   "speaker": "Amina",
+   "en": "Ah. Alors elle ne parlait pas d'argent du tout.",
+   "ar": "آه. يبقى هي مكانتش بتتكلم عن فلوس خالص.",
+   "start": 654.82,
+   "end": 658.54
+  },
+  {
+   "n": 123,
+   "speaker": "Omar",
+   "en": "Elle parlait de moi, et je ne l'ai pas entendu pendant deux mois.",
+   "ar": "كانت بتتكلم عني، وأنا ما سمعتهاش شهرين.",
+   "start": 659.44,
+   "end": 664.68
+  },
+  {
+   "n": 124,
+   "speaker": "Sara",
+   "en": "Et qu'est-ce que tu as répondu, ce jour-là ?",
+   "ar": "وردّيت إيه، اليوم ده؟",
+   "start": 665.58,
+   "end": 668.54
+  },
+  {
+   "n": 125,
+   "speaker": "Omar",
+   "en": "J'ai répondu : « Je ne serai pas déçu, je sais ce que je veux. »",
+   "ar": "ردّيت: «مش هتحبط، لأني عارف أنا عايز إيه».",
+   "start": 669.44,
+   "end": 674.2
+  },
+  {
+   "n": 126,
+   "speaker": "Amina",
+   "en": "Ce que je veux : le deuxième mot du jour, bien placé.",
+   "ar": "«ce que je veux». الكلمة التانية، ومكانها كويس.",
+   "start": 675.1,
+   "end": 679.14
+  },
+  {
+   "n": 127,
+   "speaker": "Sara",
+   "en": "Ce qui me fait peur, ce que je veux : deux rôles.",
+   "ar": "«اللي بيخوّفني»، «اللي أنا عايزه»: شكلين، ودورين.",
+   "start": 680.04,
+   "end": 684.04
+  },
+  {
+   "n": 128,
+   "speaker": "Omar",
+   "en": "Et ma mère a souri : « Alors fais-le, et raconte-moi tout. »",
+   "ar": "وأمي ابتسمت، وقالت: «يبقى اعمله، واحكيلي كل حاجة».",
+   "start": 684.94,
+   "end": 688.98
+  },
+  {
+   "n": 129,
+   "speaker": "Amina",
+   "en": "Elle a dit ça ? Exactement ça ?",
+   "ar": "قالت كده؟ بالظبط كده؟",
+   "start": 689.88,
+   "end": 692.64
+  },
+  {
+   "n": 130,
+   "speaker": "Omar",
+   "en": "Puis elle a ajouté : « Mais ne me demande pas d'argent. »",
+   "ar": "بالظبط كده. وبعدين زادت: «بس متطلبش مني فلوس».",
+   "start": 693.54,
+   "end": 697.7
+  },
+  {
+   "n": 131,
+   "speaker": "Sara",
+   "en": "Voilà une mère : elle donne la liberté et garde le portefeuille.",
+   "ar": "دي أم كاملة: بتدي الحرية، وبتحتفظ بالمحفظة.",
+   "start": 698.6,
+   "end": 704.28
+  },
+  {
+   "n": 132,
+   "speaker": "Omar",
+   "en": "L'administration aussi parle par phrases courtes, mais elle les écrit.",
+   "ar": "الإدارة كمان بتتكلم بجمل قصيرة، بس بتكتبها.",
+   "start": 705.18,
+   "end": 710.3
+  },
+  {
+   "n": 133,
+   "speaker": "Amina",
+   "en": "Et c'est très bien comme ça. La liberté sans portefeuille, c'est un piège.",
+   "ar": "وده كويس جداً. الحرية من غير محفظة فخ.",
+   "start": 711.2,
+   "end": 716.56
+  },
+  {
+   "n": 134,
+   "speaker": "Omar",
+   "en": "Alors j'ai payé moi-même, et le dossier compte pour moi.",
+   "ar": "فأنا دفعت بنفسي، وعشان كده الملف مهم عندي.",
+   "start": 717.46,
+   "end": 722.5
+  },
+  {
+   "n": 135,
+   "speaker": "Sara",
+   "en": "Ce que tu as payé, c'est ce que tu respectes.",
+   "ar": "اللي إنت دفعته، هو اللي بتحترمه.",
+   "start": 723.4,
+   "end": 726.84
+  },
+  {
+   "n": 136,
+   "speaker": "Omar",
+   "en": "Ma mère m'a rappelé hier. Elle a demandé si la réponse était arrivée.",
+   "ar": "أمي كلمتني إمبارح. سألت لو الإجابة وصلت.",
+   "start": 727.74,
+   "end": 733.1
+  },
+  {
+   "n": 137,
+   "speaker": "Amina",
+   "en": "Elle a demandé, ou elle a demandé si tu avais besoin d'argent ?",
+   "ar": "سألت، ولا سألت عشان تعرف لو محتاج فلوس؟",
+   "start": 734.0,
+   "end": 738.88
+  },
+  {
+   "n": 138,
+   "speaker": "Omar",
+   "en": "Les deux, probablement. Elle demande toujours deux choses dans une phrase.",
+   "ar": "الاتنين، على الأغلب. هي دايماً بتسأل حاجتين في جملة واحدة.",
+   "start": 739.78,
+   "end": 745.1
+  },
+  {
+   "n": 139,
+   "speaker": "Sara",
+   "en": "Et tu lui as dit pour le refus ?",
+   "ar": "وقلتلها عن الرفض؟",
+   "start": 746.0,
+   "end": 748.24
+  },
+  {
+   "n": 140,
+   "speaker": "Omar",
+   "en": "Je lui ai dit que le dossier avait été refusé, et que j'avais fait un recours.",
+   "ar": "قلتلها إن الملف اترفض، وإني عملت تظلم.",
+   "start": 749.14,
+   "end": 755.06
+  },
+  {
+   "n": 141,
+   "speaker": "Amina",
+   "en": "Et elle a répondu quoi ? C'est la phrase que je veux entendre.",
+   "ar": "وردّت إيه؟ دي الجملة اللي عايزة أسمعها.",
+   "start": 755.96,
+   "end": 759.88
+  },
+  {
+   "n": 142,
+   "speaker": "Omar",
+   "en": "Elle a dit : « Bien. Maintenant tu es comme tout le monde : tu attends. »",
+   "ar": "قالت: «كويس. دلوقتي إنت زي كل الناس: بتشتغل، وبتستنى».",
+   "start": 760.78,
+   "end": 766.62
+  },
+  {
+   "n": 143,
+   "speaker": "Amina",
+   "en": "Naturellement, une phrase écrite reste plus longtemps qu'une phrase dite.",
+   "ar": "طبيعي، الجملة المكتوبة بتفضل أكتر من المتقالة.",
+   "start": 767.52,
+   "end": 772.68
+  },
+  {
+   "n": 144,
+   "speaker": "Sara",
+   "en": "C'est dur et tendre en même temps : sa façon de parler.",
+   "ar": "ده قاسي، وده حنين في نفس الوقت. دي بالظبط طريقتها في الكلام.",
+   "start": 773.58,
+   "end": 777.94
+  },
+  {
+   "n": 145,
+   "speaker": "Sara",
+   "en": "Évidemment, et c'est pour ça qu'on les retient si longtemps.",
+   "ar": "طبعاً، وعشان كده بنفتكرها سنين.",
+   "start": 778.84,
+   "end": 783.44
+  },
+  {
+   "n": 146,
+   "speaker": "Amina",
+   "en": "Ma tante a toujours parlé comme ça. Elle console avec une chose dure.",
+   "ar": "خالتي دايماً بتتكلم كده. بتواسي بحاجة قاسية.",
+   "start": 784.34,
+   "end": 790.1
+  },
+  {
+   "n": 147,
+   "speaker": "Omar",
+   "en": "Et c'est pour ça que je l'aime et que je l'évite.",
+   "ar": "وعشان كده بحبها، وبتهرب منها، في نفس الأسبوع.",
+   "start": 791.0,
+   "end": 794.28
+  },
+  {
+   "n": 148,
+   "speaker": "Omar",
+   "en": "Probablement. C'est pour ça que je préfère discuter avec elle qu'écrire.",
+   "ar": "على الأغلب. عشان كده بفضّل أتكلم معاها بدل ما أكتب.",
+   "start": 795.18,
+   "end": 800.42
+  },
+  {
+   "n": 149,
+   "speaker": "Sara",
+   "en": "Voilà une phrase pour ta vie entière, et elle est très honnête.",
+   "ar": "دي جملة لعمرك كله، وهي صادقة جداً.",
+   "start": 801.32,
+   "end": 806.36
+  },
+  {
+   "n": 150,
+   "speaker": "Sara",
+   "en": "Maintenant, la grammaire, et elle est plus simple que cette famille.",
+   "ar": "دلوقتي، القواعد، وهي أبسط من العيلة دي.",
+   "start": 807.26,
+   "end": 811.94
+  },
+  {
+   "n": 151,
+   "speaker": "Omar",
+   "en": "Le discours indirect, c'est répéter l'idée de quelqu'un, pas ses mots.",
+   "ar": "الكلام غير المباشر هو تكرار فكرة حد، مش كلامه.",
+   "start": 812.84,
+   "end": 817.88
+  },
+  {
+   "n": 152,
+   "speaker": "Sara",
+   "en": "Et quand le verbe qui introduit est au passé, le temps change.",
+   "ar": "ولما الفعل اللي بيقدّم يكون في الماضي، الزمن بيتغير.",
+   "start": 818.78,
+   "end": 824.26
+  },
+  {
+   "n": 153,
+   "speaker": "Omar",
+   "en": "Présent devient imparfait : « je veux » devient « il a dit qu'il voulait ».",
+   "ar": "الحاضر يبقى ماضي ناقص: «عايز» تبقى «قال إنه عايز».",
+   "start": 825.16,
+   "end": 831.52
+  },
+  {
+   "n": 154,
+   "speaker": "Sara",
+   "en": "Le passé composé devient plus-que-parfait : « il a dit qu'il avait payé ».",
+   "ar": "الماضي المركّب يبقى ماضي أسبق: «دفعت» تبقى «قال إنه كان دفع».",
+   "start": 832.42,
+   "end": 838.14
+  },
+  {
+   "n": 155,
+   "speaker": "Sara",
+   "en": "Probablement, et c'est pour ça que les lettres font si mal.",
+   "ar": "على الأغلب، وعشان كده الخطابات بتوجع أوي.",
+   "start": 839.04,
+   "end": 843.0
+  },
+  {
+   "n": 156,
+   "speaker": "Omar",
+   "en": "Futur devient conditionnel : « je ferai » devient « il a dit qu'il ferait ».",
+   "ar": "المستقبل يبقى شرطي: «هعمل» تبقى «قال إنه هيعمل».",
+   "start": 843.9,
+   "end": 850.66
+  },
+  {
+   "n": 157,
+   "speaker": "Omar",
+   "en": "Absolument. Une lettre de refus est courte, définitive, et sans nuance.",
+   "ar": "بالظبط. خطاب الرفض قصير، وحاسم، ومن غير تفاصيل.",
+   "start": 851.56,
+   "end": 858.16
+  },
+  {
+   "n": 158,
+   "speaker": "Sara",
+   "en": "« Ce qui » et « ce que » remplacent une chose, pas une personne.",
+   "ar": "و«ce qui» و«ce que» بيحلّوا محل حاجة، مش شخص.",
+   "start": 859.06,
+   "end": 864.46
+  },
+  {
+   "n": 159,
+   "speaker": "Omar",
+   "en": "Ce qui est le sujet : ce qui compte, c'est la famille.",
+   "ar": "«ce qui» فاعل الفعل اللي بعده: «اللي يهم هو العيلة».",
+   "start": 865.36,
+   "end": 869.8
+  },
+  {
+   "n": 160,
+   "speaker": "Sara",
+   "en": "L'inquiétude d'une mère est maladroite, mais elle n'est jamais définitive.",
+   "ar": "قلق الأم بيتقال غلط، بس عمره ما بيكون نهائي.",
+   "start": 870.7,
+   "end": 876.9
+  },
+  {
+   "n": 161,
+   "speaker": "Sara",
+   "en": "Ce que est l'objet : ce que je veux, c'est la formation.",
+   "ar": "«ce que» مفعول: «اللي أنا عايزه هو التدريب».",
+   "start": 877.8,
+   "end": 882.52
+  },
+  {
+   "n": 162,
+   "speaker": "Omar",
+   "en": "Une façon de choisir : si un nom peut suivre, c'est ce que.",
+   "ar": "طريقة للاختيار: لو ينفع اسم ييجي بعدها، تبقى «ce que».",
+   "start": 883.42,
+   "end": 888.58
+  },
+  {
+   "n": 163,
+   "speaker": "Sara",
+   "en": "Trois exercices, maintenant, à voix haute, comme toujours.",
+   "ar": "تلات تمارين، دلوقتي، بصوت عالي، زي دايماً.",
+   "start": 889.48,
+   "end": 893.8
+  },
+  {
+   "n": 164,
+   "speaker": "Omar",
+   "en": "Premier exercice : « ma mère dit : je suis fière de toi ».",
+   "ar": "التمرين الأول: «أمي بتقول: أنا فخورة بيك». انقلوها.",
+   "start": 894.7,
+   "end": 899.58
+  },
+  {
+   "n": 165,
+   "speaker": "Sara",
+   "en": "La réponse est : ma mère a dit qu'elle était fière de moi.",
+   "ar": "الإجابة هي: «أمي قالت إنها فخورة بيا».",
+   "start": 900.48,
+   "end": 905.52
+  },
+  {
+   "n": 166,
+   "speaker": "Omar",
+   "en": "Deuxième exercice : complétez « ... me fait peur, c'est l'attente ».",
+   "ar": "التمرين التاني: كمّلوا «... بيخوّفني هو الانتظار».",
+   "start": 906.42,
+   "end": 912.54
+  },
+  {
+   "n": 167,
+   "speaker": "Sara",
+   "en": "La réponse est : ce qui me fait peur, c'est l'attente.",
+   "ar": "الإجابة هي: «اللي بيخوّفني هو الانتظار».",
+   "start": 913.44,
+   "end": 918.32
+  },
+  {
+   "n": 168,
+   "speaker": "Omar",
+   "en": "Troisième exercice : dites ce que vous voulez, avec « ce que ».",
+   "ar": "التمرين التالت: قولوا عايزين إيه، بـ«ce que».",
+   "start": 919.22,
+   "end": 924.58
+  },
+  {
+   "n": 169,
+   "speaker": "Sara",
+   "en": "Par exemple : ce que je veux, c'est parler français sans préparer.",
+   "ar": "مثلاً: «اللي أنا عايزه إني أتكلم فرنساوي من غير تحضير».",
+   "start": 925.48,
+   "end": 930.72
+  },
+  {
+   "n": 170,
+   "speaker": "Omar",
+   "en": "Faites les trois lentement, et répétez-les demain.",
+   "ar": "اعملوا التلاتة بهدوء، وكرّروها بكره.",
+   "start": 931.62,
+   "end": 936.5
+  },
+  {
+   "n": 171,
+   "speaker": "Sara",
+   "en": "Et si vous avez une phrase de votre mère jamais comprise, rapportez-la.",
+   "ar": "ولو عندكم جملة من أمكم عمركم ما فهمتوها، انقلوها.",
+   "start": 937.4,
+   "end": 942.12
+  },
+  {
+   "n": 172,
+   "speaker": "Omar",
+   "en": "Rapportez-la à voix haute, lentement, et écoutez-la comme si c'était quelqu'un d'autre.",
+   "ar": "انقلوها بصوت عالي، بهدوء، واسمعوها كأنها من حد تاني.",
+   "start": 943.02,
+   "end": 948.54
+  },
+  {
+   "n": 173,
+   "speaker": "Sara",
+   "en": "C'est ce que j'ai fait ce soir : la phrase était moins dure.",
+   "ar": "ده اللي عملته الليلة، والجملة كانت أقل قسوة من اللي فاكره.",
+   "start": 949.44,
+   "end": 953.8
+  },
+  {
+   "n": 174,
+   "speaker": "Amina",
+   "en": "Absolument, et c'est pour ça que le déjeuner dure trois heures.",
+   "ar": "بالظبط، وعشان كده الغدا بياخد تلات ساعات.",
+   "start": 954.7,
+   "end": 959.74
+  },
+  {
+   "n": 175,
+   "speaker": "Omar",
+   "en": "Les phrases dures vieillissent mal. Elles se calment quand on les répète.",
+   "ar": "الجمل القاسية بتقدم وحش. بتهدى لما نكررها.",
+   "start": 960.64,
+   "end": 966.12
+  },
+  {
+   "n": 176,
+   "speaker": "Sara",
+   "en": "Naturellement. Les familles règlent tout à table, et jamais par lettre.",
+   "ar": "طبيعي. العيل بتحل كل حاجة على السفرة، وعمرها ما بتحلها بخطاب.",
+   "start": 967.02,
+   "end": 973.62
+  },
+  {
+   "n": 177,
+   "speaker": "Sara",
+   "en": "Voilà l'histoire de ce déjeuner : du riz, une phrase, et vingt ans.",
+   "ar": "دي حكاية الغدا ده: رز، وجملة، وعشرين سنة.",
+   "start": 974.52,
+   "end": 980.76
+  },
+  {
+   "n": 178,
+   "speaker": "Omar",
+   "en": "Maintenant, la révision. Dix phrases clés, et vous répétez après nous.",
+   "ar": "دلوقتي، المراجعة. عشر جمل أساسية، وتكرّروا ورانا.",
+   "start": 981.66,
+   "end": 986.78
+  },
+  {
+   "n": 179,
+   "speaker": "Sara",
+   "en": "Écoutez-les une fois, puis répétez-les à voix haute.",
+   "ar": "اسمعوهم مرة، وبعدين كرّروهم بصوت عالي.",
+   "start": 987.68,
+   "end": 992.04
+  },
+  {
+   "n": 180,
+   "speaker": "Sara",
+   "en": "Ma mère disait qu'un métier, c'est une chose que personne ne peut te prendre.",
+   "ar": "«أمي كانت بتقول إن الصنعة حاجة مفيش حد يقدر ياخدها منك».",
+   "start": 992.94,
+   "end": 999.06
+  },
+  {
+   "n": 181,
+   "speaker": "Omar",
+   "en": "Elle disait que je devais apprendre avec mes mains, pas avec ma bouche.",
+   "ar": "«كانت بتقول إني لازم أتعلم بإيديا، مش ببوقي».",
+   "start": 999.96,
+   "end": 1004.76
+  },
+  {
+   "n": 182,
+   "speaker": "Sara",
+   "en": "Elle m'a dit qu'elle ne voulait pas que je porte des sacs toute ma vie.",
+   "ar": "«قالتلي إنها مكانتش عايزة إني أشيل شنط طول عمري».",
+   "start": 1005.66,
+   "end": 1009.94
+  },
+  {
+   "n": 183,
+   "speaker": "Omar",
+   "en": "Ce qui me fait peur, ce n'est pas la formation, c'est que tu sois déçu.",
+   "ar": "«اللي بيخوّفني مش التدريب، إنك تتحبط».",
+   "start": 1010.84,
+   "end": 1015.96
+  },
+  {
+   "n": 184,
+   "speaker": "Sara",
+   "en": "Ce que je veux, c'est apprendre un métier et le faire bien.",
+   "ar": "«اللي أنا عايزه إني أتعلم صنعة وأعملها كويس».",
+   "start": 1016.86,
+   "end": 1020.7
+  },
+  {
+   "n": 185,
+   "speaker": "Omar",
+   "en": "Elle a dit qu'elle était fière de moi, et qu'elle ne me donnerait pas d'argent.",
+   "ar": "«قالت إنها فخورة بيا، وإنها مش هتديني فلوس».",
+   "start": 1021.6,
+   "end": 1026.72
+  },
+  {
+   "n": 186,
+   "speaker": "Sara",
+   "en": "Quand on rapporte, le présent devient l'imparfait.",
+   "ar": "«لما بننقل، الحاضر يبقى ماضي ناقص».",
+   "start": 1027.62,
+   "end": 1031.22
+  },
+  {
+   "n": 187,
+   "speaker": "Omar",
+   "en": "Le passé composé devient le plus-que-parfait.",
+   "ar": "«الماضي المركّب يبقى ماضي أسبق».",
+   "start": 1032.12,
+   "end": 1036.0
+  },
+  {
+   "n": 188,
+   "speaker": "Sara",
+   "en": "Ce qui est le sujet, ce que est l'objet.",
+   "ar": "«ce qui» للفاعل، و«ce que» للمفعول.",
+   "start": 1036.9,
+   "end": 1042.22
+  },
+  {
+   "n": 189,
+   "speaker": "Sara",
+   "en": "Évidemment, et c'est toute la difficulté de la famille.",
+   "ar": "طبعاً، ودي كل صعوبة العيلة.",
+   "start": 1043.12,
+   "end": 1047.52
+  },
+  {
+   "n": 190,
+   "speaker": "Omar",
+   "en": "Une phrase mal rapportée peut durer vingt ans dans une famille.",
+   "ar": "«الجملة اللي بتتنقل غلط ممكن تعيش عشرين سنة في عيلة».",
+   "start": 1048.42,
+   "end": 1053.58
+  },
+  {
+   "n": 191,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, Omar a rapporté ce que sa mère lui avait dit du travail.",
+   "ar": "النهارده، عمر نقل اللي أمه كانت قالته له عن الشغل.",
+   "start": 1054.48,
+   "end": 1059.48
+  },
+  {
+   "n": 192,
+   "speaker": "Sara",
+   "en": "Dans le prochain épisode, nous allons à un mariage.",
+   "ar": "في الحلقة الجاية، هنروح فرح، وهنشوف اللي كان حصل قبل كده.",
+   "start": 1060.38,
+   "end": 1064.98
+  },
+  {
+   "n": 193,
+   "speaker": "Sara",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "البودكاست ده جزء من رحلتكم في الفرنساوي مع فيديوهاتكم اليومية.",
+   "start": 1065.88,
+   "end": 1071.48
+  },
+  {
+   "n": 194,
+   "speaker": "Sara",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "اتفرجوا على الفيديو كل يوم، احفظوا جملكم، واسمعوا البودكاست.",
+   "start": 1072.38,
+   "end": 1079.38
+  },
+  {
+   "n": 195,
+   "speaker": "Sara",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شويّة شويّة، يوم بعد يوم، هتتكلموا فرنساوي.",
+   "start": 1080.28,
+   "end": 1085.76
+  },
+  {
+   "n": 196,
+   "speaker": "Sara",
+   "en": "Merci d'avoir écouté Français Facile, niveau B1.",
+   "ar": "شكراً إنكم سمعتوا «فرنسي فاسيل»، المستوى B1.",
+   "start": 1086.66,
+   "end": 1091.1
+  },
+  {
+   "n": 197,
+   "speaker": "Sara",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "كمّلوا تمرين، وكمّلوا ابتسامة، وأشوفكم قريب.",
+   "start": 1092.0,
+   "end": 1097.16
+  },
+  {
+   "n": 198,
+   "speaker": "Sara",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "آخر مرة، شعارنا: اسمع، كرّر، احفظ.",
+   "start": 1098.06,
+   "end": 1103.42
+  },
+  {
+   "n": 199,
+   "speaker": "Sara",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "اسمع. كرّر. احفظ.",
+   "start": 1104.32,
+   "end": 1108.4
+  },
+  {
+   "n": 200,
+   "speaker": "Sara",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "لحد الحلقة الجاية على «فرنسي فاسيل».",
+   "start": 1109.3,
+   "end": 1112.1
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep03/lines/",
+  "ext": "mp3",
+  "count": 200,
+  "ver": "8be8df43",
+  "prefix": "fr-b1-ep03",
+  "bytes": 7601640
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "id": "fr-b1-ep03",
+ "order": 3,
+ "level": "B1",
+ "language": "fr",
+ "titleFr": "Ce que ma mère m'a dit",
+ "titleAr": "اللي أمي قالته لي",
+ "durationSeconds": 1112.1,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24940454,
+   "sha256": "a3c59897ea433e05bf395e7b36ab7a147fd8d0bb5dae64c5440bee09ade9d550"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 20095858,
+   "sha256": "778a0bb0a0189a8567f35b7e36b42095f9df17d9243768743645e1c5fc74444b"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11850526,
+   "sha256": "e74f672bd5008b76a20263239fb7d5bd5fc9d09d77b5a2a0f95b0901368e2096"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 200,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep03/lines/",
+  "ext": "mp3",
+  "count": 200,
+  "ver": "8be8df43",
+  "prefix": "fr-b1-ep03",
+  "bytes": 7601640
+ },
+ "arVtt": "ep03.ar.vtt",
+ "arVttBytes": 22430,
+ "arVttSha256": "eed5404376731dd22eed7ce11937bba5b3e6e4991be9ca0d54d73fdb86608379",
+ "arabicLatinLines": []
+}
