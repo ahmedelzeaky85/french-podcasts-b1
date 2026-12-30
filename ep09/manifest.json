@@ -1,0 +1,42 @@
+{
+ "id": "fr-b1-ep09",
+ "order": 9,
+ "level": "B1",
+ "language": "fr",
+ "titleFr": "Ce dont on a besoin",
+ "titleAr": "اللي إحنا محتاجينه",
+ "durationSeconds": 1116.38,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 25397526,
+   "sha256": "01d0d29365c7940516191133b587a719f493ecfc05ec521e47874ade429b4b2d"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 20271702,
+   "sha256": "13aa3bce70478e84325fa91ecdebfd926c41efb2d4f99d167e5f05ff2138f880"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12003084,
+   "sha256": "f5d3712f0b3bb0d2c0fae019974fa3d728b1a09cbb1ae39268754b45076684bb"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 200,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep09/lines/",
+  "ext": "mp3",
+  "count": 200,
+  "ver": "34d1dd39",
+  "prefix": "fr-b1-ep09",
+  "bytes": 7635240
+ },
+ "arVtt": "ep09.ar.vtt",
+ "arVttBytes": 20911,
+ "arVttSha256": "d836967bcbcf21402e2fe127b757cf98c891189ad511053384332cca78ed5f93",
+ "arabicLatinLines": []
+}

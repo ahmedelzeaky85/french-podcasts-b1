@@ -1,0 +1,1657 @@
+{
+ "id": "fr-b1-ep09",
+ "kind": "podcast",
+ "level": "B1",
+ "order": 9,
+ "titleEn": "Ce dont on a besoin",
+ "titleAr": "اللي إحنا محتاجينه",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-umbriel-vindemiatrix-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1116.38,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep09/720.mp4",
+   "bytes": 25397526,
+   "producerVerified": false,
+   "sha256": "01d0d29365c7940516191133b587a719f493ecfc05ec521e47874ade429b4b2d"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep09/480.mp4",
+   "bytes": 20271702,
+   "producerVerified": false,
+   "sha256": "13aa3bce70478e84325fa91ecdebfd926c41efb2d4f99d167e5f05ff2138f880"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep09/240.mp4",
+   "bytes": 12003084,
+   "producerVerified": false,
+   "sha256": "f5d3712f0b3bb0d2c0fae019974fa3d728b1a09cbb1ae39268754b45076684bb"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "ep09.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Sara",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بيكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 8.2
+  },
+  {
+   "n": 2,
+   "speaker": "Sara",
+   "en": "C'est le niveau B1, épisode neuf.",
+   "ar": "ده المستوى B1، الحلقة التاسعة.",
+   "start": 9.1,
+   "end": 13.26
+  },
+  {
+   "n": 3,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, on vide un appartement, et chaque objet pose une question.",
+   "ar": "النهارده بنفضّي شقة، وكل حاجة بتسأل سؤال.",
+   "start": 14.16,
+   "end": 18.92
+  },
+  {
+   "n": 4,
+   "speaker": "Sara",
+   "en": "Ce qu'on garde, ce qu'on donne, et ce dont on n'a plus besoin.",
+   "ar": "اللي بنحتفظ بيه، واللي بنديه، واللي مبقناش محتاجينه.",
+   "start": 19.82,
+   "end": 24.98
+  },
+  {
+   "n": 5,
+   "speaker": "Sara",
+   "en": "Nous allons voir ce dont, et dont après un verbe, et le passif des objets donnés.",
+   "ar": "هنشوف «اللي محتاجينه»، و«اللي» بعد الفعل، ومجهول الحاجات اللي بتتدي.",
+   "start": 25.88,
+   "end": 32.88
+  },
+  {
+   "n": 6,
+   "speaker": "Sara",
+   "en": "Nous allons revoir le plus-que-parfait, parce qu'un déménagement réveille le passé.",
+   "ar": "هنراجع الماضي الأسبق، لأن النقل بيصحّي الماضي.",
+   "start": 33.78,
+   "end": 39.5
+  },
+  {
+   "n": 7,
+   "speaker": "Sara",
+   "en": "Écoutez la conversation, puis écoutez encore, et répétez les phrases utiles.",
+   "ar": "اسمعوا الحوار، وبعدين اسمعوه تاني، وكرّروا الجمل المفيدة.",
+   "start": 40.4,
+   "end": 47.2
+  },
+  {
+   "n": 8,
+   "speaker": "Sara",
+   "en": "Les mots de cet épisode : carton, meuble, donner, garder, déménagement.",
+   "ar": "كلمات الحلقة: الكرتونة، الأثاثة، يدّي، يحتفظ، النقل.",
+   "start": 48.1,
+   "end": 56.22
+  },
+  {
+   "n": 9,
+   "speaker": "Sara",
+   "en": "Omar déménage dans deux semaines, et il n'a encore rempli aucun carton.",
+   "ar": "عمر هينقل بعد أسبوعين، ولسه مملاش ولا كرتونة.",
+   "start": 57.12,
+   "end": 63.12
+  },
+  {
+   "n": 10,
+   "speaker": "Sara",
+   "en": "Vous êtes prêts ? Commençons.",
+   "ar": "جاهزين؟ يلا نبدأ.",
+   "start": 64.02,
+   "end": 66.5
+  },
+  {
+   "n": 11,
+   "speaker": "Omar",
+   "en": "Le déménagement est dans deux semaines, et l'appartement est encore plein.",
+   "ar": "النقل بعد أسبوعين، والشقة لسه مليانة.",
+   "start": 67.4,
+   "end": 72.8
+  },
+  {
+   "n": 12,
+   "speaker": "Sara",
+   "en": "Deux semaines, c'est long, si on commence aujourd'hui, et c'est court, si on commence demain.",
+   "ar": "أسبوعين كتير لو بدأنا النهارده، وقليل لو بدأنا بكرة.",
+   "start": 73.7,
+   "end": 80.3
+  },
+  {
+   "n": 13,
+   "speaker": "Omar",
+   "en": "Alors on commence aujourd'hui, et on commence par les livres.",
+   "ar": "يبقى نبدأ النهارده، ونبدأ بالكتب.",
+   "start": 81.2,
+   "end": 86.36
+  },
+  {
+   "n": 14,
+   "speaker": "Sara",
+   "en": "Combien de livres ?",
+   "ar": "كام كتاب؟",
+   "start": 87.26,
+   "end": 89.06
+  },
+  {
+   "n": 15,
+   "speaker": "Omar",
+   "en": "Je ne sais pas, et je ne veux pas savoir.",
+   "ar": "مش عارف، ومش عايز أعرف.",
+   "start": 89.96,
+   "end": 93.4
+  },
+  {
+   "n": 16,
+   "speaker": "Sara",
+   "en": "Alors on compte les étagères, et on multiplie par trente.",
+   "ar": "يبقى نعد الرفوف، ونضرب في تلاتين.",
+   "start": 94.3,
+   "end": 99.34
+  },
+  {
+   "n": 17,
+   "speaker": "Sara",
+   "en": "Deux cents livres, et combien tu en as lu cette année ?",
+   "ar": "ميتين كتاب، وقريت منهم كام السنة دي؟",
+   "start": 100.24,
+   "end": 104.0
+  },
+  {
+   "n": 18,
+   "speaker": "Omar",
+   "en": "J'en ai lu quatre, et j'en ai acheté vingt.",
+   "ar": "قريت أربعة، واشتريت عشرين.",
+   "start": 104.9,
+   "end": 109.26
+  },
+  {
+   "n": 19,
+   "speaker": "Sara",
+   "en": "Alors on garde les quatre, et on donne les autres.",
+   "ar": "يبقى نحتفظ بالأربعة، وندّي الباقي.",
+   "start": 110.16,
+   "end": 114.08
+  },
+  {
+   "n": 20,
+   "speaker": "Omar",
+   "en": "Donner deux cents livres, c'est perdre deux cents livres.",
+   "ar": "أدّي ميتين كتاب، ده خسارة ميتين كتاب.",
+   "start": 114.98,
+   "end": 119.5
+  },
+  {
+   "n": 21,
+   "speaker": "Sara",
+   "en": "C'est les donner, ce n'est pas les perdre, et quelqu'un les lira.",
+   "ar": "ده إدّية، مش خسارة، وحد هقراهم.",
+   "start": 120.4,
+   "end": 124.28
+  },
+  {
+   "n": 22,
+   "speaker": "Omar",
+   "en": "Et si personne ne les lit ?",
+   "ar": "ولو محدش قراهم؟",
+   "start": 125.18,
+   "end": 127.34
+  },
+  {
+   "n": 23,
+   "speaker": "Sara",
+   "en": "Alors ils seront lus par quelqu'un que tu ne verras pas, et c'est déjà ça.",
+   "ar": "يبقى هيتقروا من حد مش هتشوفه، وده كفاية.",
+   "start": 128.24,
+   "end": 132.92
+  },
+  {
+   "n": 24,
+   "speaker": "Omar",
+   "en": "Tu es très calme, pour quelqu'un qui ne déménage pas.",
+   "ar": "انتي هادية أوي، لواحدة مش بتنقل.",
+   "start": 133.82,
+   "end": 137.66
+  },
+  {
+   "n": 25,
+   "speaker": "Sara",
+   "en": "Je suis calme parce que je ne déménage pas, et c'est tout mon avantage.",
+   "ar": "أنا هادية لأني مش بنقل، وده كل ميزتي.",
+   "start": 138.56,
+   "end": 143.52
+  },
+  {
+   "n": 26,
+   "speaker": "Omar",
+   "en": "Alors aide-moi, et commence par les objets dont tu ne veux pas.",
+   "ar": "يبقى ساعديني، وابدئي بالحاجات اللي مش عايزاها.",
+   "start": 144.42,
+   "end": 148.7
+  },
+  {
+   "n": 27,
+   "speaker": "Sara",
+   "en": "Je commence par les objets dont personne n'a besoin, et il y en a beaucoup.",
+   "ar": "هبدأ بالحاجات اللي محدش محتاجها، وفيه منها كتير.",
+   "start": 149.6,
+   "end": 155.08
+  },
+  {
+   "n": 28,
+   "speaker": "Omar",
+   "en": "Comme quoi ?",
+   "ar": "زي إيه؟",
+   "start": 155.98,
+   "end": 157.18
+  },
+  {
+   "n": 29,
+   "speaker": "Sara",
+   "en": "Comme les trois machines à café dont une seule marche, et dont tu parles depuis deux ans.",
+   "ar": "زي التلات ماكينات القهوة، واحدة بس شغالة، وانت بتتكلم عنهم من سنتين.",
+   "start": 158.08,
+   "end": 163.12
+  },
+  {
+   "n": 30,
+   "speaker": "Omar",
+   "en": "Elles ont été données par mon père, et je ne peux pas les jeter.",
+   "ar": "اتدّوا من أبويا، ومش قادر أرميهم.",
+   "start": 164.02,
+   "end": 168.14
+  },
+  {
+   "n": 31,
+   "speaker": "Sara",
+   "en": "Elles peuvent être données à quelqu'un d'autre, et ton père ne le saura pas.",
+   "ar": "ممكن يتدّوا لحد تاني، وأبوك مش هيعرف.",
+   "start": 169.04,
+   "end": 174.32
+  },
+  {
+   "n": 32,
+   "speaker": "Omar",
+   "en": "Ce n'est pas une question de savoir, c'est une question de respect.",
+   "ar": "دي مش مسألة يعرف، دي مسألة احترام.",
+   "start": 175.22,
+   "end": 179.82
+  },
+  {
+   "n": 33,
+   "speaker": "Sara",
+   "en": "Alors on garde une machine, celle qui marche, et on donne les deux autres.",
+   "ar": "يبقى نحتفظ بواحدة، اللي شغالة، وندّي الاتنين التانيين.",
+   "start": 180.72,
+   "end": 186.24
+  },
+  {
+   "n": 34,
+   "speaker": "Omar",
+   "en": "Une seule, et les deux autres partent aujourd'hui ?",
+   "ar": "واحدة بس، والاتنين التانيين يمشوا النهارده؟",
+   "start": 187.14,
+   "end": 190.5
+  },
+  {
+   "n": 35,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, oui, parce qu'après elles deviennent des meubles.",
+   "ar": "النهارده، أيوه، لأن بعد كده بيبقوا أثاثة.",
+   "start": 191.4,
+   "end": 195.08
+  },
+  {
+   "n": 36,
+   "speaker": "Omar",
+   "en": "C'est vrai. Tout ce qui reste trop longtemps devient un meuble.",
+   "ar": "صح. كل حاجة تقعد كتير بتبقى أثاثة.",
+   "start": 195.98,
+   "end": 200.3
+  },
+  {
+   "n": 37,
+   "speaker": "Sara",
+   "en": "Et un meuble dont on n'a pas besoin prend la place de ce dont on a besoin.",
+   "ar": "والأثاثة اللي مش محتاجينها بتاخد مكان اللي محتاجينه.",
+   "start": 201.2,
+   "end": 206.64
+  },
+  {
+   "n": 38,
+   "speaker": "Omar",
+   "en": "Alors commençons par les machines, et finissons par les papiers.",
+   "ar": "يبقى نبدأ بالماكينات، ونخلص بالورق.",
+   "start": 207.54,
+   "end": 212.7
+  },
+  {
+   "n": 39,
+   "speaker": "Sara",
+   "en": "Les papiers sont le plus difficile, et les papiers sont le dernier carton.",
+   "ar": "الورق أصعب حاجة، والورق آخر كرتونة.",
+   "start": 213.6,
+   "end": 219.36
+  },
+  {
+   "n": 40,
+   "speaker": "Omar",
+   "en": "Pourquoi le dernier ?",
+   "ar": "ليه الأخير؟",
+   "start": 220.26,
+   "end": 221.86
+  },
+  {
+   "n": 41,
+   "speaker": "Sara",
+   "en": "Parce que les papiers demandent une décision, et une décision demande du temps.",
+   "ar": "لأن الورق محتاج قرار، والقرار محتاج وقت.",
+   "start": 222.76,
+   "end": 228.32
+  },
+  {
+   "n": 42,
+   "speaker": "Omar",
+   "en": "J'ai des papiers de l'université, et des lettres de ma mère.",
+   "ar": "عندي ورق الجامعة، وجوابات من أمي.",
+   "start": 229.22,
+   "end": 234.06
+  },
+  {
+   "n": 43,
+   "speaker": "Sara",
+   "en": "Les lettres de ta mère, tu les gardes, et tu les mets dans une boîte à part.",
+   "ar": "جوابات أمك، تحتفظ بيهم، وتحطهم في علبة لوحدهم.",
+   "start": 234.96,
+   "end": 240.68
+  },
+  {
+   "n": 44,
+   "speaker": "Omar",
+   "en": "Une boîte à part, parce qu'ils ne sont pas des papiers.",
+   "ar": "علبة لوحدهم، لأنهم مش ورق.",
+   "start": 241.58,
+   "end": 245.66
+  },
+  {
+   "n": 45,
+   "speaker": "Sara",
+   "en": "Parce qu'ils sont ce dont tu auras besoin dans vingt ans.",
+   "ar": "لأنهم اللي هتحتاجهم بعد عشرين سنة.",
+   "start": 246.56,
+   "end": 250.28
+  },
+  {
+   "n": 46,
+   "speaker": "Omar",
+   "en": "Dans vingt ans, je serai où ?",
+   "ar": "بعد عشرين سنة، هكون فين؟",
+   "start": 251.18,
+   "end": 253.94
+  },
+  {
+   "n": 47,
+   "speaker": "Sara",
+   "en": "Tu seras quelque part, avec une boîte, et la boîte vaudra le déménagement.",
+   "ar": "هتكون في حتة، ومعاك علبة، والعلبة هتستاهل النقل.",
+   "start": 254.84,
+   "end": 260.44
+  },
+  {
+   "n": 48,
+   "speaker": "Omar",
+   "en": "Alors la boîte reste avec moi, et le reste part.",
+   "ar": "يبقى العلبة تفضل معايا، والباقي يمشي.",
+   "start": 261.34,
+   "end": 266.38
+  },
+  {
+   "n": 49,
+   "speaker": "Sara",
+   "en": "Le reste part, et le reste ne te manquera pas, et c'est ça la bonne nouvelle.",
+   "ar": "الباقي يمشي، والباقي مش هيوحشك، وده الخبر الحلو.",
+   "start": 267.28,
+   "end": 273.56
+  },
+  {
+   "n": 50,
+   "speaker": "Omar",
+   "en": "Comment tu sais qu'il ne me manquera pas ?",
+   "ar": "عرفتي منين إنه مش هيوحشني؟",
+   "start": 274.46,
+   "end": 277.18
+  },
+  {
+   "n": 51,
+   "speaker": "Sara",
+   "en": "Parce que tu ne l'as pas ouvert depuis deux ans, et ce qu'on n'ouvre pas ne manque pas.",
+   "ar": "لأنك مفتحتهوش من سنتين، واللي مش بنفتحه مش بيوحش.",
+   "start": 278.08,
+   "end": 283.68
+  },
+  {
+   "n": 52,
+   "speaker": "Omar",
+   "en": "D'accord. Alors on ouvre tout, et on décide, objet par objet.",
+   "ar": "ماشي. يبقى نفتح كل حاجة، ونقرر، حاجة حاجة.",
+   "start": 284.58,
+   "end": 290.06
+  },
+  {
+   "n": 53,
+   "speaker": "Sara",
+   "en": "Objet par objet, et carton par carton, et on écrit sur chaque carton ce qu'il contient.",
+   "ar": "حاجة حاجة، وكرتونة كرتونة، ونكتب على كل كرتونة فيها إيه.",
+   "start": 290.96,
+   "end": 297.52
+  },
+  {
+   "n": 54,
+   "speaker": "Omar",
+   "en": "Sur chaque carton ? C'est long.",
+   "ar": "على كل كرتونة؟ ده طويل.",
+   "start": 298.42,
+   "end": 301.34
+  },
+  {
+   "n": 55,
+   "speaker": "Sara",
+   "en": "C'est long aujourd'hui, et c'est rapide dans deux semaines, quand tu chercheras la bouilloire.",
+   "ar": "طويل النهارده، وسريع بعد أسبوعين، لما تدور على الكاتيل.",
+   "start": 302.24,
+   "end": 307.6
+  },
+  {
+   "n": 56,
+   "speaker": "Said",
+   "en": "J'ai la camionnette samedi, et je peux venir à huit heures.",
+   "ar": "معايا العربية السبت، وممكن أجي الساعة تمانية.",
+   "start": 308.5,
+   "end": 313.34
+  },
+  {
+   "n": 57,
+   "speaker": "Omar",
+   "en": "Samedi à huit heures, et il y aura combien de cartons ?",
+   "ar": "السبت تمانية، وهيكون فيه كام كرتونة؟",
+   "start": 314.24,
+   "end": 318.8
+  },
+  {
+   "n": 58,
+   "speaker": "Said",
+   "en": "Vingt, trente, et le canapé, qui est le vrai problème.",
+   "ar": "عشرين، تلاتين، والكنبة، اللي هي المشكلة الحقيقية.",
+   "start": 319.7,
+   "end": 325.06
+  },
+  {
+   "n": 59,
+   "speaker": "Sara",
+   "en": "Le canapé a été acheté il y a six ans, et il a été porté par trois personnes.",
+   "ar": "الكنبة اتشرت من ست سنين، واتشالت بتلات أشخاص.",
+   "start": 325.96,
+   "end": 333.44
+  },
+  {
+   "n": 60,
+   "speaker": "Said",
+   "en": "Trois personnes, et un escalier étroit, et pas d'ascenseur.",
+   "ar": "تلات أشخاص، وسلم ضيق، ومفيش أسانسير.",
+   "start": 334.34,
+   "end": 339.54
+  },
+  {
+   "n": 61,
+   "speaker": "Omar",
+   "en": "Alors on le donne, et celui qui le prend le portera.",
+   "ar": "يبقى نديها، واللي هياخدها هو اللي هيشيلها.",
+   "start": 340.44,
+   "end": 344.92
+  },
+  {
+   "n": 62,
+   "speaker": "Sara",
+   "en": "C'est la meilleure décision de la journée, et elle a été prise en dix secondes.",
+   "ar": "ده أحسن قرار النهارده، واتاخد في عشر ثواني.",
+   "start": 345.82,
+   "end": 351.1
+  },
+  {
+   "n": 63,
+   "speaker": "Omar",
+   "en": "Il a été donné à qui ?",
+   "ar": "اتدّت لمين؟",
+   "start": 352.0,
+   "end": 354.4
+  },
+  {
+   "n": 64,
+   "speaker": "Sara",
+   "en": "À la voisine du deuxième, qui a un fils qui s'installe.",
+   "ar": "لجارة التاني، اللي عندها ابن بيستقر.",
+   "start": 355.3,
+   "end": 359.38
+  },
+  {
+   "n": 65,
+   "speaker": "Voisine",
+   "en": "Vous me donnez vraiment le canapé ? Il est encore bon.",
+   "ar": "انتم بتدوني الكنبة بجد؟ لسه كويسة.",
+   "start": 360.28,
+   "end": 364.16
+  },
+  {
+   "n": 66,
+   "speaker": "Omar",
+   "en": "Il est encore bon, et il ne rentre pas dans le nouveau salon.",
+   "ar": "لسه كويسة، ومش داخلة في الصالون الجديد.",
+   "start": 365.06,
+   "end": 369.66
+  },
+  {
+   "n": 67,
+   "speaker": "Voisine",
+   "en": "Alors il sera utilisé, et ce sera mieux que de le laisser.",
+   "ar": "يبقى هتتستخدم، وده أحسن من إنها تفضل مركونة.",
+   "start": 370.56,
+   "end": 375.2
+  },
+  {
+   "n": 68,
+   "speaker": "Sara",
+   "en": "C'est exactement la phrase du jour : utilisé vaut mieux que laissé.",
+   "ar": "دي بالظبط جملة النهارده: مستعملة أحسن من مركونة.",
+   "start": 376.1,
+   "end": 381.18
+  },
+  {
+   "n": 69,
+   "speaker": "Voisine",
+   "en": "J'ai quelque chose pour vous aussi, et il faut que je vous le dise.",
+   "ar": "عندي حاجة ليكم كمان، ولازم أقولها.",
+   "start": 382.08,
+   "end": 386.88
+  },
+  {
+   "n": 70,
+   "speaker": "Omar",
+   "en": "Quoi donc ?",
+   "ar": "إيه هي؟",
+   "start": 387.78,
+   "end": 388.86
+  },
+  {
+   "n": 71,
+   "speaker": "Voisine",
+   "en": "Une table de cuisine, dont ma mère ne veut plus, et qui est très solide.",
+   "ar": "ترابيزة مطبخ، مامتي مش عايزاها، وهي متينة جداً.",
+   "start": 389.76,
+   "end": 395.76
+  },
+  {
+   "n": 72,
+   "speaker": "Sara",
+   "en": "Une table dont personne ne veut, et qui arrive au bon moment.",
+   "ar": "ترابيزة محدش عايزها، وبتيجي في الوقت الصح.",
+   "start": 396.66,
+   "end": 402.14
+  },
+  {
+   "n": 73,
+   "speaker": "Omar",
+   "en": "J'en ai besoin, parce que la mienne a été cassée pendant le dernier déménagement.",
+   "ar": "محتاجها، لأن بتاعي اتكسرت في النقل اللي فات.",
+   "start": 403.04,
+   "end": 408.44
+  },
+  {
+   "n": 74,
+   "speaker": "Voisine",
+   "en": "Alors elle est à vous, et elle a été réparée l'année dernière.",
+   "ar": "يبقى هي ليكم، واتصلحت السنة اللي فاتت.",
+   "start": 409.34,
+   "end": 414.3
+  },
+  {
+   "n": 75,
+   "speaker": "Sara",
+   "en": "Une table réparée, et un canapé donné, et le déménagement commence à être léger.",
+   "ar": "ترابيزة متصلحة، وكنبة اتدّت، والنقل بيبقى خفيف.",
+   "start": 415.2,
+   "end": 422.4
+  },
+  {
+   "n": 76,
+   "speaker": "Said",
+   "en": "Il reste les cartons, et les cartons sont le vrai travail.",
+   "ar": "فاضل الكراتين، والكراتين هي الشغل الحقيقي.",
+   "start": 423.3,
+   "end": 427.7
+  },
+  {
+   "n": 77,
+   "speaker": "Omar",
+   "en": "Combien de cartons pour un appartement comme celui-ci ?",
+   "ar": "كام كرتونة لشقة زي دي؟",
+   "start": 428.6,
+   "end": 432.04
+  },
+  {
+   "n": 78,
+   "speaker": "Said",
+   "en": "Quarante, si tu ranges bien, et soixante, si tu ranges comme tout le monde.",
+   "ar": "أربعين لو رتبت كويس، وستين لو رتبت زي كل الناس.",
+   "start": 432.94,
+   "end": 438.7
+  },
+  {
+   "n": 79,
+   "speaker": "Sara",
+   "en": "Alors on range bien, et on écrit sur chaque carton.",
+   "ar": "يبقى نرتب كويس، ونكتب على كل كرتونة.",
+   "start": 439.6,
+   "end": 443.96
+  },
+  {
+   "n": 80,
+   "speaker": "Said",
+   "en": "Sur chaque carton, avec un gros marqueur, et le nom de la pièce.",
+   "ar": "على كل كرتونة، بقلم عريض، واسم الأوضة.",
+   "start": 444.86,
+   "end": 449.78
+  },
+  {
+   "n": 81,
+   "speaker": "Omar",
+   "en": "La cuisine, la chambre, le salon, et les livres.",
+   "ar": "المطبخ، الأوضة، الصالون، والكتب.",
+   "start": 450.68,
+   "end": 457.0
+  },
+  {
+   "n": 82,
+   "speaker": "Sara",
+   "en": "Et une catégorie pour ce dont on n'a pas besoin tout de suite.",
+   "ar": "وفئة للحاجات اللي مش محتاجينها على طول.",
+   "start": 457.9,
+   "end": 462.1
+  },
+  {
+   "n": 83,
+   "speaker": "Said",
+   "en": "Ça, c'est le carton qui reste fermé six mois, et qu'on ouvre un jour sans rien reconnaître.",
+   "ar": "دي الكرتونة اللي تفضل مقفولة ست شهور، وتتفتح يوم من غير ما نعرف فيها إيه.",
+   "start": 463.0,
+   "end": 468.8
+  },
+  {
+   "n": 84,
+   "speaker": "Omar",
+   "en": "J'en ai déjà un comme ça, et il a été ouvert deux fois en trois ans.",
+   "ar": "عندي واحدة زي دي، واتفتحت مرتين في تلات سنين.",
+   "start": 469.7,
+   "end": 474.98
+  },
+  {
+   "n": 85,
+   "speaker": "Sara",
+   "en": "Deux fois en trois ans, et tu n'as rien sorti ?",
+   "ar": "مرتين في تلات سنين، ومطلعتش منها حاجة؟",
+   "start": 475.88,
+   "end": 479.36
+  },
+  {
+   "n": 86,
+   "speaker": "Omar",
+   "en": "Rien, et je ne sais pas pourquoi je le garde.",
+   "ar": "ولا حاجة، ومش عارف بحتفظ بيها ليه.",
+   "start": 480.26,
+   "end": 483.46
+  },
+  {
+   "n": 87,
+   "speaker": "Sara",
+   "en": "Tu le gardes parce qu'il n'a pas encore été décidé, et un carton non décidé pèse plus qu'un meuble.",
+   "ar": "بتحتفظ بيها لأنها لسه ماتقررتش، والكرتونة اللي ماتقررتش أتقل من الأثاثة.",
+   "start": 484.36,
+   "end": 491.8
+  },
+  {
+   "n": 88,
+   "speaker": "Omar",
+   "en": "Alors on le décide aujourd'hui, et on l'ouvre devant toi.",
+   "ar": "يبقى نقررها النهارده، ونفتحها قدامك.",
+   "start": 492.7,
+   "end": 497.5
+  },
+  {
+   "n": 89,
+   "speaker": "Said",
+   "en": "Ouvrez-le, et si vous ne reconnaissez rien, il part tout de suite.",
+   "ar": "افتحوها، ولو معرفتوش حاجة، تروح على طول.",
+   "start": 498.4,
+   "end": 502.56
+  },
+  {
+   "n": 90,
+   "speaker": "Omar",
+   "en": "D'accord. On l'ouvre, et on décide, et on ne discute pas.",
+   "ar": "ماشي. نفتحها، ونقرر، ومنتناقشش.",
+   "start": 503.46,
+   "end": 507.86
+  },
+  {
+   "n": 91,
+   "speaker": "Sara",
+   "en": "Sans discuter, c'est la seule façon de finir un déménagement.",
+   "ar": "من غير مناقشة، دي الطريقة الوحيدة نخلص نقل.",
+   "start": 508.76,
+   "end": 512.92
+  },
+  {
+   "n": 92,
+   "speaker": "Voisine",
+   "en": "Je peux aider samedi, si vous voulez, et j'ai des bras.",
+   "ar": "ممكن أساعد السبت، لو عايزين، وعندي دراعات.",
+   "start": 513.82,
+   "end": 517.9
+  },
+  {
+   "n": 93,
+   "speaker": "Omar",
+   "en": "Vous avez déjà donné une table, et maintenant des bras.",
+   "ar": "انتي اديتي ترابيزة، ودلوقتي دراعات.",
+   "start": 518.8,
+   "end": 522.92
+  },
+  {
+   "n": 94,
+   "speaker": "Voisine",
+   "en": "C'est normal, entre voisins, et un jour je vous demanderai quelque chose.",
+   "ar": "ده طبيعي بين الجيران، ويوم هطلب منكم حاجة.",
+   "start": 523.82,
+   "end": 529.5
+  },
+  {
+   "n": 95,
+   "speaker": "Sara",
+   "en": "C'est comme ça que ça marche, et c'est ce dont un immeuble a besoin.",
+   "ar": "دي طريقة الشغل، وده اللي عمارة محتاجاه.",
+   "start": 530.4,
+   "end": 534.48
+  },
+  {
+   "n": 96,
+   "speaker": "Said",
+   "en": "Alors samedi, huit heures, avec des bras et une camionnette.",
+   "ar": "يبقى السبت، تمانية، بدراعات وعربية.",
+   "start": 535.38,
+   "end": 540.18
+  },
+  {
+   "n": 97,
+   "speaker": "Omar",
+   "en": "Samedi, huit heures. Et d'ici là, quarante cartons.",
+   "ar": "السبت، تمانية. ولحد ساعتها، أربعين كرتونة.",
+   "start": 541.08,
+   "end": 545.64
+  },
+  {
+   "n": 98,
+   "speaker": "Sara",
+   "en": "Quarante cartons, et une boîte à part pour les lettres de ta mère.",
+   "ar": "أربعين كرتونة، وعلبة لوحدها لجوابات أمك.",
+   "start": 546.54,
+   "end": 551.06
+  },
+  {
+   "n": 99,
+   "speaker": "Omar",
+   "en": "Les cartons sont faits, et il en reste un, celui dont on ne parle pas.",
+   "ar": "الكراتين خلصت، وفاضلة واحدة، اللي مش بنتكلم عنها.",
+   "start": 551.96,
+   "end": 556.8
+  },
+  {
+   "n": 100,
+   "speaker": "Sara",
+   "en": "Celui de ta mère ?",
+   "ar": "بتاعة أمك؟",
+   "start": 557.7,
+   "end": 559.7
+  },
+  {
+   "n": 101,
+   "speaker": "Omar",
+   "en": "Celui de ma mère, oui. Il a été fermé il y a deux ans, et il n'a pas été ouvert depuis.",
+   "ar": "بتاعة أمي، أيوه. اتقفلت من سنتين، وماتفتحتش من ساعتها.",
+   "start": 560.6,
+   "end": 567.32
+  },
+  {
+   "n": 102,
+   "speaker": "Sara",
+   "en": "Et aujourd'hui, il faut décider.",
+   "ar": "والنهارده، لازم تقرر.",
+   "start": 568.22,
+   "end": 571.02
+  },
+  {
+   "n": 103,
+   "speaker": "Omar",
+   "en": "Aujourd'hui, il faut décider, et je ne sais pas si je peux.",
+   "ar": "النهارده، لازم أقرر، ومش عارف أقدر.",
+   "start": 571.92,
+   "end": 576.64
+  },
+  {
+   "n": 104,
+   "speaker": "Sara",
+   "en": "Tu peux ouvrir, et tu peux refermer, et tu peux garder le carton fermé encore un an.",
+   "ar": "ممكن تفتح، وممكن تقفل، وممكن تحتفظ بيها مقفولة سنة كمان.",
+   "start": 577.54,
+   "end": 584.22
+  },
+  {
+   "n": 105,
+   "speaker": "Omar",
+   "en": "Ce n'est pas une décision, ça.",
+   "ar": "ده مش قرار، ده.",
+   "start": 585.12,
+   "end": 587.48
+  },
+  {
+   "n": 106,
+   "speaker": "Sara",
+   "en": "C'est une décision, et c'est la plus honnête : pas aujourd'hui.",
+   "ar": "ده قرار، وهو أصدق واحد: مش النهارده.",
+   "start": 588.38,
+   "end": 593.18
+  },
+  {
+   "n": 107,
+   "speaker": "Omar",
+   "en": "Elle est morte il y a deux ans, et ses affaires sont encore dans ce carton.",
+   "ar": "ماتت من سنتين، وحاجتها لسه في الكرتونة دي.",
+   "start": 594.08,
+   "end": 599.76
+  },
+  {
+   "n": 108,
+   "speaker": "Sara",
+   "en": "Ses affaires ont été rangées par toi, et elles n'ont pas été touchées depuis.",
+   "ar": "حاجتها انت اللي رتبتها، وماتلمستش من ساعتها.",
+   "start": 600.66,
+   "end": 605.82
+  },
+  {
+   "n": 109,
+   "speaker": "Omar",
+   "en": "J'ai tout mis dedans le même soir, et je n'ai rien regardé.",
+   "ar": "حطيت كل حاجة جواها نفس الليلة، ومبصيتش على حاجة.",
+   "start": 606.72,
+   "end": 611.72
+  },
+  {
+   "n": 110,
+   "speaker": "Sara",
+   "en": "Alors ce n'est pas un carton de déménagement, c'est un carton de deuil.",
+   "ar": "يبقى دي مش كرتونة نقل، دي كرتونة حداد.",
+   "start": 612.62,
+   "end": 618.06
+  },
+  {
+   "n": 111,
+   "speaker": "Omar",
+   "en": "Et un carton de deuil ne se range pas dans un camion.",
+   "ar": "وكتونة الحداد مش بتتحط في عربية نقل.",
+   "start": 618.96,
+   "end": 623.0
+  },
+  {
+   "n": 112,
+   "speaker": "Sara",
+   "en": "Non. Elle se range chez toi, et elle attend.",
+   "ar": "لأ. بتتحفظ عندك، وبتستنى.",
+   "start": 623.9,
+   "end": 627.26
+  },
+  {
+   "n": 113,
+   "speaker": "Omar",
+   "en": "Elle attendra combien de temps ?",
+   "ar": "هتستنى قد إيه؟",
+   "start": 628.16,
+   "end": 630.56
+  },
+  {
+   "n": 114,
+   "speaker": "Sara",
+   "en": "Autant qu'il faut, et personne ne compte.",
+   "ar": "قد ما يلزم، ومحدش بيعد.",
+   "start": 631.46,
+   "end": 634.7
+  },
+  {
+   "n": 115,
+   "speaker": "Omar",
+   "en": "J'ai l'impression de ne pas avancer.",
+   "ar": "حاسس إني مش بتقدم.",
+   "start": 635.6,
+   "end": 638.44
+  },
+  {
+   "n": 116,
+   "speaker": "Sara",
+   "en": "Tu as rempli quarante cartons aujourd'hui, et tu as gardé un carton pour plus tard.",
+   "ar": "انت مليت أربعين كرتونة النهارده، وحفظت كرتونة لبعدين.",
+   "start": 639.34,
+   "end": 646.1
+  },
+  {
+   "n": 117,
+   "speaker": "Omar",
+   "en": "Et le carton gardé compte comme un carton fait ?",
+   "ar": "والكرتونة المحفوظة بتتحسب كرتونة خلصت؟",
+   "start": 647.0,
+   "end": 650.52
+  },
+  {
+   "n": 118,
+   "speaker": "Sara",
+   "en": "Il compte comme une décision, et c'est plus difficile qu'un carton.",
+   "ar": "بتتحسب قرار، وده أصعب من كرتونة.",
+   "start": 651.42,
+   "end": 656.58
+  },
+  {
+   "n": 119,
+   "speaker": "Omar",
+   "en": "D'accord. Alors elle reste fermée, et elle vient avec moi.",
+   "ar": "ماشي. يبقى تفضل مقفولة، وتيجي معايا.",
+   "start": 657.48,
+   "end": 661.96
+  },
+  {
+   "n": 120,
+   "speaker": "Sara",
+   "en": "Elle vient avec toi, et elle ne va pas dans le camion avec les autres.",
+   "ar": "تيجي معاك، ومش في العربية مع الباقي.",
+   "start": 662.86,
+   "end": 667.74
+  },
+  {
+   "n": 121,
+   "speaker": "Omar",
+   "en": "Dans la voiture, à côté de moi.",
+   "ar": "في العربية، جنبي.",
+   "start": 668.64,
+   "end": 671.48
+  },
+  {
+   "n": 122,
+   "speaker": "Sara",
+   "en": "À côté de toi, oui, et c'est exactement ce dont elle a besoin.",
+   "ar": "جنبك، أيوه، وده بالظبط اللي محتاجاه.",
+   "start": 672.38,
+   "end": 677.1
+  },
+  {
+   "n": 123,
+   "speaker": "Omar",
+   "en": "Tu parles d'un carton comme d'une personne.",
+   "ar": "بتتكلمي عن كرتونة كأنها شخص.",
+   "start": 678.0,
+   "end": 681.04
+  },
+  {
+   "n": 124,
+   "speaker": "Sara",
+   "en": "Je parle d'une décision comme d'une personne, et je me trompe peut-être.",
+   "ar": "بتكلم عن قرار كأنه شخص، ويمكن بغلط.",
+   "start": 681.94,
+   "end": 686.78
+  },
+  {
+   "n": 125,
+   "speaker": "Omar",
+   "en": "Non, tu ne te trompes pas. Ce carton, c'est elle, un peu.",
+   "ar": "لأ، مش بتغلطي. الكرتونة دي، هي، شويّة.",
+   "start": 687.68,
+   "end": 692.84
+  },
+  {
+   "n": 126,
+   "speaker": "Sara",
+   "en": "Alors on l'emmène, et on la met dans un endroit où elle sera bien.",
+   "ar": "يبقى نوديها، ونحطها في حتة تكون كويسة فيها.",
+   "start": 693.74,
+   "end": 698.18
+  },
+  {
+   "n": 127,
+   "speaker": "Omar",
+   "en": "Dans le nouveau salon, il y a une étagère, et le carton ira dessus.",
+   "ar": "في الصالون الجديد، فيه رف، والكرتونة هتتحط عليه.",
+   "start": 699.08,
+   "end": 704.84
+  },
+  {
+   "n": 128,
+   "speaker": "Sara",
+   "en": "Sur l'étagère, et pas dans le placard, parce que le placard c'est pour oublier.",
+   "ar": "على الرف، ومش في الدولاب، لأن الدولاب للنسيان.",
+   "start": 705.74,
+   "end": 710.82
+  },
+  {
+   "n": 129,
+   "speaker": "Omar",
+   "en": "Alors sur l'étagère, et je la regarderai quand j'aurai envie.",
+   "ar": "يبقى على الرف، وهبص عليها لما أحب.",
+   "start": 711.72,
+   "end": 716.0
+  },
+  {
+   "n": 130,
+   "speaker": "Sara",
+   "en": "Et un jour tu l'ouvriras, et ce sera un bon jour.",
+   "ar": "ويوم هتفتحها، وهيكون يوم كويس.",
+   "start": 716.9,
+   "end": 721.06
+  },
+  {
+   "n": 131,
+   "speaker": "Omar",
+   "en": "Un jour, oui. Peut-être dans un an, peut-être dans cinq.",
+   "ar": "يوم، أيوه. يمكن بعد سنة، يمكن بعد خمسة.",
+   "start": 721.96,
+   "end": 727.32
+  },
+  {
+   "n": 132,
+   "speaker": "Sara",
+   "en": "Le jour où tu l'ouvriras, tu ne le choisiras pas, et c'est comme ça que ça arrive.",
+   "ar": "اليوم اللي هتفتحها فيه، مش هتختاره، ودي طريقة حصول الحاجات.",
+   "start": 728.22,
+   "end": 733.82
+  },
+  {
+   "n": 133,
+   "speaker": "Omar",
+   "en": "Tu as déjà ouvert un carton comme ça ?",
+   "ar": "انتي فتحتي كرتونة زي دي قبل كده؟",
+   "start": 734.72,
+   "end": 737.36
+  },
+  {
+   "n": 134,
+   "speaker": "Sara",
+   "en": "J'en ai ouvert un, et j'ai trouvé une lettre que j'avais écrite et jamais envoyée.",
+   "ar": "فتحت واحدة، ولقيت جواب كتبته وعمري ما بعتّه.",
+   "start": 738.26,
+   "end": 744.78
+  },
+  {
+   "n": 135,
+   "speaker": "Omar",
+   "en": "Et tu l'as envoyée ?",
+   "ar": "وبعتتيه؟",
+   "start": 745.68,
+   "end": 747.28
+  },
+  {
+   "n": 136,
+   "speaker": "Sara",
+   "en": "Je l'ai envoyée, et c'était trois ans trop tard, et ça allait quand même.",
+   "ar": "بعتّه، وكان متأخر تلات سنين، وكان كويس برضه.",
+   "start": 748.18,
+   "end": 752.82
+  },
+  {
+   "n": 137,
+   "speaker": "Omar",
+   "en": "Alors le carton n'est pas une fin, c'est un retard.",
+   "ar": "يبقى الكرتونة مش نهاية، دي تأخير.",
+   "start": 753.72,
+   "end": 758.4
+  },
+  {
+   "n": 138,
+   "speaker": "Sara",
+   "en": "C'est un retard, et un retard n'est pas une faute.",
+   "ar": "دي تأخير، والتأخير مش غلطة.",
+   "start": 759.3,
+   "end": 763.14
+  },
+  {
+   "n": 139,
+   "speaker": "Omar",
+   "en": "D'accord. Le carton est décidé, et il est fermé, et il voyage avec moi.",
+   "ar": "ماشي. الكرتونة اتقررت، وهي مقفولة، وهي مسافرة معايا.",
+   "start": 764.04,
+   "end": 770.28
+  },
+  {
+   "n": 140,
+   "speaker": "Sara",
+   "en": "Et les quarante autres sont prêts, et ils ont chacun un nom sur le côté.",
+   "ar": "والأربعين التانية جاهزة، وعلى كل واحدة اسم على الجنب.",
+   "start": 771.18,
+   "end": 776.14
+  },
+  {
+   "n": 141,
+   "speaker": "Omar",
+   "en": "Quarante et un cartons, dont un qui n'ira pas dans le camion.",
+   "ar": "واحد وأربعين كرتونة، واحدة منهم مش هتروح في العربية.",
+   "start": 777.04,
+   "end": 782.28
+  },
+  {
+   "n": 142,
+   "speaker": "Sara",
+   "en": "Quarante et un, et celui-là est le plus important.",
+   "ar": "واحد وأربعين، ودي أهم واحدة.",
+   "start": 783.18,
+   "end": 787.18
+  },
+  {
+   "n": 143,
+   "speaker": "Omar",
+   "en": "C'est bizarre, quand on compte : le plus important est celui qui ne sert à rien.",
+   "ar": "غريب لما نعد: الأهم هي اللي مش بتنفع في حاجة.",
+   "start": 788.08,
+   "end": 793.92
+  },
+  {
+   "n": 144,
+   "speaker": "Sara",
+   "en": "Il ne sert pas à ranger, il sert à se souvenir, et ce n'est pas la même chose.",
+   "ar": "مش بتنفع في الترتيب، بتنفع في الفتكران، وده مش نفس الحاجة.",
+   "start": 794.82,
+   "end": 801.14
+  },
+  {
+   "n": 145,
+   "speaker": "Sara",
+   "en": "Samedi, huit heures, et la camionnette était devant la porte.",
+   "ar": "السبت، تمانية، والعربية كانت قدام الباب.",
+   "start": 802.04,
+   "end": 807.04
+  },
+  {
+   "n": 146,
+   "speaker": "Said",
+   "en": "Le canapé a été porté par trois personnes, et il est arrivé sans une marque.",
+   "ar": "الكنبة اتشالت بتلات أشخاص، ووصلت من غير خدش.",
+   "start": 807.94,
+   "end": 813.14
+  },
+  {
+   "n": 147,
+   "speaker": "Omar",
+   "en": "La table de la voisine a été réparée l'année dernière, et elle est plus solide que la mienne.",
+   "ar": "ترابيزة الجارة اتصلحت السنة اللي فاتت، وهي أمتن من بتاعي.",
+   "start": 814.04,
+   "end": 821.52
+  },
+  {
+   "n": 148,
+   "speaker": "Voisine",
+   "en": "Elle a été réparée par mon frère, et il a mis trois semaines.",
+   "ar": "اتصلحت من أخويا، وخد تلات أسابيع.",
+   "start": 822.42,
+   "end": 827.5
+  },
+  {
+   "n": 149,
+   "speaker": "Sara",
+   "en": "Trois semaines pour une table, et quarante ans d'utilisation.",
+   "ar": "تلات أسابيع لترابيزة، وأربعين سنة استخدام.",
+   "start": 828.4,
+   "end": 832.92
+  },
+  {
+   "n": 150,
+   "speaker": "Said",
+   "en": "Les quarante cartons ont été chargés en une heure, et le camion est parti.",
+   "ar": "الأربعين كرتونة اتحملت في ساعة، والعربية مشيت.",
+   "start": 833.82,
+   "end": 839.86
+  },
+  {
+   "n": 151,
+   "speaker": "Omar",
+   "en": "Une heure, et l'appartement était vide, et il avait l'air plus grand.",
+   "ar": "ساعة، والشقة فضيت، وبقت بتبين أكبر.",
+   "start": 840.76,
+   "end": 845.36
+  },
+  {
+   "n": 152,
+   "speaker": "Sara",
+   "en": "Tout appartement vide paraît plus grand, et c'est la seule chose qu'il donne.",
+   "ar": "كل شقة فاضية بتبين أكبر، ودي الحاجة الوحيدة اللي بتديها.",
+   "start": 846.26,
+   "end": 851.86
+  },
+  {
+   "n": 153,
+   "speaker": "Omar",
+   "en": "Le carton de ma mère était à côté de moi, dans la voiture.",
+   "ar": "كرتونة أمي كانت جنبي، في العربية.",
+   "start": 852.76,
+   "end": 857.84
+  },
+  {
+   "n": 154,
+   "speaker": "Sara",
+   "en": "Et il est arrivé comment ?",
+   "ar": "ووصلت إزاي؟",
+   "start": 858.74,
+   "end": 860.58
+  },
+  {
+   "n": 155,
+   "speaker": "Omar",
+   "en": "Il est arrivé sur l'étagère du salon, et il est encore fermé.",
+   "ar": "وصلت على رف الصالون، ولسه مقفولة.",
+   "start": 861.48,
+   "end": 867.44
+  },
+  {
+   "n": 156,
+   "speaker": "Sara",
+   "en": "Alors tout a été fait, et rien n'a été perdu.",
+   "ar": "يبقى كل حاجة اتعملت، ومفيش حاجة ضاعت.",
+   "start": 868.34,
+   "end": 872.86
+  },
+  {
+   "n": 157,
+   "speaker": "Omar",
+   "en": "Rien n'a été perdu, et beaucoup a été donné.",
+   "ar": "مفيش حاجة ضاعت، وكثير اتّدى.",
+   "start": 873.76,
+   "end": 877.92
+  },
+  {
+   "n": 158,
+   "speaker": "Sara",
+   "en": "Les livres ont été donnés à la bibliothèque, et les machines à la voisine.",
+   "ar": "الكتب اتدّت للمكتبة، والماكينات للجارة.",
+   "start": 878.82,
+   "end": 884.98
+  },
+  {
+   "n": 159,
+   "speaker": "Omar",
+   "en": "La bibliothèque a dit qu'elle les prendrait, et elle les a pris le lundi.",
+   "ar": "المكتبة قالت إنها هتاخدهم، وخدتهم الاتنين.",
+   "start": 885.88,
+   "end": 890.52
+  },
+  {
+   "n": 160,
+   "speaker": "Sara",
+   "en": "Et les vêtements ?",
+   "ar": "والهدوم؟",
+   "start": 891.42,
+   "end": 892.9
+  },
+  {
+   "n": 161,
+   "speaker": "Omar",
+   "en": "Les vêtements ont été donnés il y a deux semaines, et ils ont déjà été portés par d'autres.",
+   "ar": "الهدوم اتدّت من أسبوعين، واتلبست خلاص من ناس تانية.",
+   "start": 893.8,
+   "end": 901.08
+  },
+  {
+   "n": 162,
+   "speaker": "Sara",
+   "en": "C'est la plus belle phrase du déménagement : ils ont déjà été portés.",
+   "ar": "دي أجمل جملة في النقل: اتلبست خلاص.",
+   "start": 901.98,
+   "end": 906.78
+  },
+  {
+   "n": 163,
+   "speaker": "Omar",
+   "en": "Ils ont été portés, et ils ne me manquent pas.",
+   "ar": "اتلبست، ومش وحشاني.",
+   "start": 907.68,
+   "end": 911.4
+  },
+  {
+   "n": 164,
+   "speaker": "Sara",
+   "en": "Et les quatre livres que tu avais lus ?",
+   "ar": "والأربع كتب اللي قريتهم؟",
+   "start": 912.3,
+   "end": 915.02
+  },
+  {
+   "n": 165,
+   "speaker": "Omar",
+   "en": "Ils sont sur la table, et je les relirai.",
+   "ar": "هما على الترابيزة، وهقراهم تاني.",
+   "start": 915.92,
+   "end": 919.6
+  },
+  {
+   "n": 166,
+   "speaker": "Sara",
+   "en": "Quatre livres, et une boîte de lettres, et c'est tout ce qui reste du passé.",
+   "ar": "أربع كتب، وعلبة جوابات، وده كل اللي فاضل من الماضي.",
+   "start": 920.5,
+   "end": 926.02
+  },
+  {
+   "n": 167,
+   "speaker": "Omar",
+   "en": "Et quarante et un cartons de choses dont j'ai besoin.",
+   "ar": "وواحد وأربعين كرتونة حاجات محتاجها.",
+   "start": 926.92,
+   "end": 930.76
+  },
+  {
+   "n": 168,
+   "speaker": "Sara",
+   "en": "Quarante et un cartons dont tu as besoin, et un seul dont tu as envie.",
+   "ar": "واحد وأربعين كرتونة محتاجها، وواحدة بس عايزها.",
+   "start": 931.66,
+   "end": 937.06
+  },
+  {
+   "n": 169,
+   "speaker": "Omar",
+   "en": "C'est la différence entre le besoin et l'envie, et elle est dans un carton.",
+   "ar": "ده الفرق بين الحاجة والرغبة، وهو في كرتونة.",
+   "start": 937.96,
+   "end": 943.12
+  },
+  {
+   "n": 170,
+   "speaker": "Sara",
+   "en": "Et maintenant, la grammaire, parce que tu as entendu ce dont toute la journée.",
+   "ar": "ودلوقتي القواعد، لأنك سمعت «اللي محتاجينه» اليوم كله.",
+   "start": 944.02,
+   "end": 949.38
+  },
+  {
+   "n": 171,
+   "speaker": "Omar",
+   "en": "Ce dont j'ai besoin, ce dont je parle, ce dont je me souviens.",
+   "ar": "اللي محتاجه، اللي بتكلم عنه، اللي بفتكره.",
+   "start": 950.28,
+   "end": 956.72
+  },
+  {
+   "n": 172,
+   "speaker": "Sara",
+   "en": "Dont remplace de plus une chose, et il ne remplace jamais une personne.",
+   "ar": "«اللي» بتعوّض «عن حاجة»، وعمرها ما تعوّض شخص.",
+   "start": 957.62,
+   "end": 963.66
+  },
+  {
+   "n": 173,
+   "speaker": "Omar",
+   "en": "Et le passif des objets ?",
+   "ar": "ومجهول الحاجات؟",
+   "start": 964.56,
+   "end": 966.44
+  },
+  {
+   "n": 174,
+   "speaker": "Sara",
+   "en": "Les livres ont été donnés, la table a été réparée, le canapé a été porté.",
+   "ar": "الكتب اتدّت، الترابيزة اتصلحت، الكنبة اتشالت.",
+   "start": 967.34,
+   "end": 976.1
+  },
+  {
+   "n": 175,
+   "speaker": "Omar",
+   "en": "La chose est le sujet, et la personne disparaît.",
+   "ar": "الحاجة هي الفاعل، والشخص بيختفي.",
+   "start": 977.0,
+   "end": 981.88
+  },
+  {
+   "n": 176,
+   "speaker": "Sara",
+   "en": "Et le plus-que-parfait ?",
+   "ar": "والماضي الأسبق؟",
+   "start": 982.78,
+   "end": 984.66
+  },
+  {
+   "n": 177,
+   "speaker": "Omar",
+   "en": "Le carton avait été fermé deux ans avant, et il n'avait pas été ouvert.",
+   "ar": "الكرتونة كانت اتقفلت قبلها بسنتين، وماتفتحتش.",
+   "start": 985.56,
+   "end": 991.92
+  },
+  {
+   "n": 178,
+   "speaker": "Sara",
+   "en": "Deux temps dans une phrase, et toute une histoire.",
+   "ar": "زمنين في جملة، وحكاية كاملة.",
+   "start": 992.82,
+   "end": 996.58
+  },
+  {
+   "n": 179,
+   "speaker": "Omar",
+   "en": "Une histoire qui continue, même quand le carton est fermé.",
+   "ar": "حكاية بتكمل، حتى والكرتونة مقفولة.",
+   "start": 997.48,
+   "end": 1001.88
+  },
+  {
+   "n": 180,
+   "speaker": "Sara",
+   "en": "Surtout quand le carton est fermé.",
+   "ar": "خصوصاً والكرتونة مقفولة.",
+   "start": 1002.78,
+   "end": 1005.74
+  },
+  {
+   "n": 181,
+   "speaker": "Sara",
+   "en": "Ce dont j'ai besoin est dans le dernier carton.",
+   "ar": "اللي محتاجه في آخر كرتونة.",
+   "start": 1006.64,
+   "end": 1010.08
+  },
+  {
+   "n": 182,
+   "speaker": "Sara",
+   "en": "Le livre dont je parle a été donné à la bibliothèque.",
+   "ar": "الكتاب اللي بتكلم عنه اتدّى للمكتبة.",
+   "start": 1010.98,
+   "end": 1015.78
+  },
+  {
+   "n": 183,
+   "speaker": "Sara",
+   "en": "Les livres ont été donnés, et la table a été réparée.",
+   "ar": "الكتب اتدّت، والترابيزة اتصلحت.",
+   "start": 1016.68,
+   "end": 1021.56
+  },
+  {
+   "n": 184,
+   "speaker": "Sara",
+   "en": "Le canapé a été porté par trois personnes.",
+   "ar": "الكنبة اتشالت بتلات أشخاص.",
+   "start": 1022.46,
+   "end": 1026.26
+  },
+  {
+   "n": 185,
+   "speaker": "Sara",
+   "en": "Le carton avait été fermé deux ans avant le déménagement.",
+   "ar": "الكرتونة كانت اتقفلت قبل النقل بسنتين.",
+   "start": 1027.16,
+   "end": 1032.16
+  },
+  {
+   "n": 186,
+   "speaker": "Sara",
+   "en": "Les vêtements ont déjà été portés par d'autres.",
+   "ar": "الهدوم اتلبست خلاص من ناس تانية.",
+   "start": 1033.06,
+   "end": 1037.26
+  },
+  {
+   "n": 187,
+   "speaker": "Sara",
+   "en": "Dont remplace de plus une chose, jamais une personne.",
+   "ar": "«اللي» بتعوّض «عن حاجة»، وعمرها ما تعوّض شخص.",
+   "start": 1038.16,
+   "end": 1042.32
+  },
+  {
+   "n": 188,
+   "speaker": "Sara",
+   "en": "Ce qu'on n'ouvre pas ne manque pas.",
+   "ar": "اللي مش بنفتحه مش بيوحش.",
+   "start": 1043.22,
+   "end": 1046.3
+  },
+  {
+   "n": 189,
+   "speaker": "Sara",
+   "en": "Utilisé vaut mieux que laissé.",
+   "ar": "مستعمل أحسن من مركون.",
+   "start": 1047.2,
+   "end": 1049.84
+  },
+  {
+   "n": 190,
+   "speaker": "Sara",
+   "en": "Un carton de deuil ne se range pas dans un camion.",
+   "ar": "كرتونة الحداد مش بتتحط في عربية نقل.",
+   "start": 1050.74,
+   "end": 1055.22
+  },
+  {
+   "n": 191,
+   "speaker": "Sara",
+   "en": "Nous avons vidé un appartement, et gardé un seul carton fermé.",
+   "ar": "فضينا شقة، وحفظنا كرتونة واحدة مقفولة.",
+   "start": 1056.12,
+   "end": 1061.84
+  },
+  {
+   "n": 192,
+   "speaker": "Sara",
+   "en": "Dans le prochain épisode, la famille décide si elle part à Lyon pour un an.",
+   "ar": "في الحلقة الجاية، العيلة بتقرر تسافر ليون سنة ولا لأ.",
+   "start": 1062.74,
+   "end": 1068.78
+  },
+  {
+   "n": 193,
+   "speaker": "Sara",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "البودكاست ده جزء من رحلتكم في الفرنساوي مع فيديوهاتكم اليومية.",
+   "start": 1069.68,
+   "end": 1074.76
+  },
+  {
+   "n": 194,
+   "speaker": "Sara",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "اتفرجوا على الفيديو كل يوم، احفظوا جملكم، واسمعوا البودكاست.",
+   "start": 1075.66,
+   "end": 1082.18
+  },
+  {
+   "n": 195,
+   "speaker": "Sara",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شويّة شويّة، يوم بعد يوم، هتتكلموا فرنساوي.",
+   "start": 1083.08,
+   "end": 1088.6
+  },
+  {
+   "n": 196,
+   "speaker": "Sara",
+   "en": "Merci d'avoir écouté Français Facile, niveau B1.",
+   "ar": "شكراً إنكم سمعتوا «فرنسي فاسيل»، المستوى B1.",
+   "start": 1089.5,
+   "end": 1094.06
+  },
+  {
+   "n": 197,
+   "speaker": "Sara",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "كمّلوا تمرين، وكمّلوا ابتسامة، وأشوفكم قريب.",
+   "start": 1094.96,
+   "end": 1099.92
+  },
+  {
+   "n": 198,
+   "speaker": "Sara",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "آخر مرة، شعارنا: اسمع، كرّر، احفظ.",
+   "start": 1100.82,
+   "end": 1106.86
+  },
+  {
+   "n": 199,
+   "speaker": "Sara",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "اسمع. كرّر. احفظ.",
+   "start": 1107.76,
+   "end": 1112.72
+  },
+  {
+   "n": 200,
+   "speaker": "Sara",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "لحد الحلقة الجاية على «فرنسي فاسيل».",
+   "start": 1113.62,
+   "end": 1116.38
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep09/lines/",
+  "ext": "mp3",
+  "count": 200,
+  "ver": "34d1dd39",
+  "prefix": "fr-b1-ep09",
+  "bytes": 7635240
+ }
+}
