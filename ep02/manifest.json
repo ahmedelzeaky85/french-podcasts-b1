@@ -1,0 +1,42 @@
+{
+ "id": "fr-b1-ep02",
+ "order": 2,
+ "level": "B1",
+ "language": "fr",
+ "titleFr": "Le dossier refusé",
+ "titleAr": "الملف المرفوض",
+ "durationSeconds": 1149.44,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 26437295,
+   "sha256": "39a4af8583471c380308871e47e0a432533dd55a44ca822378500f9c514e9340"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 21042921,
+   "sha256": "8c80748bf620df3cbc076d00dba6ff95c8d3e7e0fc66e9854a6597724ec9952b"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 12420827,
+   "sha256": "cbeaec3db414d674ef653300f34c91235fa11a6cb8cf2a8d751be05fd29330b6"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 197,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep02/lines/",
+  "ext": "mp3",
+  "count": 197,
+  "ver": "f9867eb9",
+  "prefix": "fr-b1-ep02",
+  "bytes": 7919265
+ },
+ "arVtt": "ep02.ar.vtt",
+ "arVttBytes": 22144,
+ "arVttSha256": "0d551dccaa0650c6fd1ba40ceeb4a6c9a0b4c0bb76862705986eb4b47d23eaa4",
+ "arabicLatinLines": []
+}

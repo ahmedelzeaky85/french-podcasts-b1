@@ -1,0 +1,1633 @@
+{
+ "id": "fr-b1-ep02",
+ "kind": "podcast",
+ "level": "B1",
+ "order": 2,
+ "titleEn": "Le dossier refusé",
+ "titleAr": "الملف المرفوض",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1149.44,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep02/720.mp4",
+   "bytes": 26437295,
+   "producerVerified": false,
+   "sha256": "39a4af8583471c380308871e47e0a432533dd55a44ca822378500f9c514e9340"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep02/480.mp4",
+   "bytes": 21042921,
+   "producerVerified": false,
+   "sha256": "8c80748bf620df3cbc076d00dba6ff95c8d3e7e0fc66e9854a6597724ec9952b"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep02/240.mp4",
+   "bytes": 12420827,
+   "producerVerified": false,
+   "sha256": "cbeaec3db414d674ef653300f34c91235fa11a6cb8cf2a8d751be05fd29330b6"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "ep02.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Sara",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بيكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.96
+  },
+  {
+   "n": 2,
+   "speaker": "Sara",
+   "en": "C'est le niveau B1, épisode deux.",
+   "ar": "ده المستوى B1، الحلقة التانية.",
+   "start": 7.86,
+   "end": 11.62
+  },
+  {
+   "n": 3,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, Omar reçoit une lettre qu'il attendait depuis trois mois.",
+   "ar": "النهارده، عمر بياخد خطاب كان مستنيه من تلات شهور.",
+   "start": 12.52,
+   "end": 17.6
+  },
+  {
+   "n": 4,
+   "speaker": "Sara",
+   "en": "La lettre est courte : le dossier a été refusé.",
+   "ar": "الخطاب قصير، وبيقول حاجة واحدة: الملف اترفض.",
+   "start": 18.5,
+   "end": 22.66
+  },
+  {
+   "n": 5,
+   "speaker": "Sara",
+   "en": "Nous allons écouter ce qui arrive après un refus.",
+   "ar": "هنسمع اللي بيحصل بعد الرفض، وإزاي بنرد عليه.",
+   "start": 23.56,
+   "end": 28.04
+  },
+  {
+   "n": 6,
+   "speaker": "Sara",
+   "en": "Le passif revient, cette fois au passé : a été refusé.",
+   "ar": "المبني للمجهول بيرجع في الحكاية دي، بس المرة دي في الماضي: «a été refusé».",
+   "start": 28.94,
+   "end": 33.98
+  },
+  {
+   "n": 7,
+   "speaker": "Sara",
+   "en": "Et nous allons ajouter un temps nouveau : le plus-que-parfait.",
+   "ar": "وهنضيف زمن جديد: الماضي الأسبق.",
+   "start": 34.88,
+   "end": 39.4
+  },
+  {
+   "n": 8,
+   "speaker": "Sara",
+   "en": "Le plus-que-parfait, c'est le passé du passé : ce qui s'était passé avant.",
+   "ar": "الماضي الأسبق هو ماضي الماضي: اللي كان حصل قبل كده.",
+   "start": 40.3,
+   "end": 46.1
+  },
+  {
+   "n": 9,
+   "speaker": "Sara",
+   "en": "Par exemple : j'avais envoyé le dossier, et il avait été reçu.",
+   "ar": "مثلاً: «كنت بعت الملف، وكان وصل».",
+   "start": 47.0,
+   "end": 52.4
+  },
+  {
+   "n": 10,
+   "speaker": "Sara",
+   "en": "Écoutez la conversation, puis écoutez encore, et répétez les phrases utiles.",
+   "ar": "اسمعوا المحادثة، وبعدين اسمعوا تاني، وكرّروا الجمل المفيدة.",
+   "start": 53.3,
+   "end": 59.42
+  },
+  {
+   "n": 11,
+   "speaker": "Sara",
+   "en": "Les mots de cette histoire sont ceux de l'administration : dossier, justificatif, recours.",
+   "ar": "كلمات الحكاية دي هي كلمات الورق الرسمي: الملف، المستند، التظلم.",
+   "start": 60.32,
+   "end": 68.48
+  },
+  {
+   "n": 12,
+   "speaker": "Sara",
+   "en": "Vous êtes prêts ? Commençons.",
+   "ar": "جاهزين؟ نبدأ.",
+   "start": 69.38,
+   "end": 72.06
+  },
+  {
+   "n": 13,
+   "speaker": "Omar",
+   "en": "La lettre est arrivée hier, et je l'ai posée sans l'ouvrir.",
+   "ar": "الخطاب وصل إمبارح، وحطيته على الترابيزة من غير ما أفتحه.",
+   "start": 72.96,
+   "end": 77.8
+  },
+  {
+   "n": 14,
+   "speaker": "Sara",
+   "en": "Tu l'as laissée une journée sur la table, sans rien dire.",
+   "ar": "سبته يوم كامل على الترابيزة، ومقلتش حاجة.",
+   "start": 78.7,
+   "end": 83.1
+  },
+  {
+   "n": 15,
+   "speaker": "Omar",
+   "en": "J'avais peur. Quand un dossier met trois mois, la lettre est rarement bonne.",
+   "ar": "كنت خايف. لما الملف ياخد تلات شهور، الخطاب نادراً بيكون كويس.",
+   "start": 84.0,
+   "end": 89.8
+  },
+  {
+   "n": 16,
+   "speaker": "Sara",
+   "en": "Et finalement, tu l'as ouverte ce matin, avant le travail.",
+   "ar": "وفي الآخر فتحته الصبح، قبل الشغل.",
+   "start": 90.7,
+   "end": 95.18
+  },
+  {
+   "n": 17,
+   "speaker": "Omar",
+   "en": "Oui. Trois lignes, et une phrase que je connais maintenant par cœur.",
+   "ar": "آه. تلات سطور، وجملة بقيت حافظها دلوقتي.",
+   "start": 96.08,
+   "end": 101.36
+  },
+  {
+   "n": 18,
+   "speaker": "Omar",
+   "en": "« Votre demande de formation a été refusée. »",
+   "ar": "«طلبك للتدريب اترفض».",
+   "start": 102.26,
+   "end": 105.86
+  },
+  {
+   "n": 19,
+   "speaker": "Sara",
+   "en": "Refusée. C'est le passif, et il ne dit pas qui a refusé.",
+   "ar": "«اترفض». ده مبني للمجهول، ومش بيقول مين رفض.",
+   "start": 106.76,
+   "end": 112.52
+  },
+  {
+   "n": 20,
+   "speaker": "Omar",
+   "en": "La lettre ne dit pas qui, mais elle dit pourquoi, et c'est pire.",
+   "ar": "الخطاب مش بيقول مين، بس بيقول ليه، وده أصعب.",
+   "start": 113.42,
+   "end": 118.78
+  },
+  {
+   "n": 21,
+   "speaker": "Sara",
+   "en": "Lis-moi la raison, exactement comme elle est écrite.",
+   "ar": "اقرا لي السبب، بالظبط زي ما هو مكتوب.",
+   "start": 119.68,
+   "end": 123.4
+  },
+  {
+   "n": 22,
+   "speaker": "Omar",
+   "en": "« Les justificatifs n'ont pas été joints au dossier. »",
+   "ar": "«المستندات ما كانتش مرفقة بالملف».",
+   "start": 124.3,
+   "end": 128.02
+  },
+  {
+   "n": 23,
+   "speaker": "Sara",
+   "en": "Les justificatifs n'ont pas été joints. Donc le dossier était incomplet.",
+   "ar": "المستندات ما كانتش مرفقة. يبقى الملف كان ناقص.",
+   "start": 128.92,
+   "end": 135.32
+  },
+  {
+   "n": 24,
+   "speaker": "Omar",
+   "en": "C'est impossible. Je les avais préparés, et je les avais mis dans l'enveloppe.",
+   "ar": "ده مستحيل. أنا كنت جهزتهم، وحطيتهم في الظرف.",
+   "start": 136.22,
+   "end": 141.82
+  },
+  {
+   "n": 25,
+   "speaker": "Sara",
+   "en": "Tu les avais mis toi-même ? Tu es sûr, ou tu crois ?",
+   "ar": "إنت حطيتهم بنفسك؟ متأكد، ولا بتفتكر؟",
+   "start": 142.72,
+   "end": 147.36
+  },
+  {
+   "n": 26,
+   "speaker": "Omar",
+   "en": "Je suis sûr. C'était un mardi, et j'avais tout vérifié deux fois.",
+   "ar": "متأكد. كان يوم تلات، وكنت راجعتها مرتين.",
+   "start": 148.26,
+   "end": 153.14
+  },
+  {
+   "n": 27,
+   "speaker": "Sara",
+   "en": "Alors il y a deux possibilités, et elles ne sont pas les mêmes.",
+   "ar": "يبقى فيه احتمالين، وهما مش زي بعض.",
+   "start": 154.04,
+   "end": 158.56
+  },
+  {
+   "n": 28,
+   "speaker": "Omar",
+   "en": "La première : les papiers ont été perdus après l'envoi.",
+   "ar": "الأول: الورق ضاع بعد الإرسال.",
+   "start": 159.46,
+   "end": 164.42
+  },
+  {
+   "n": 29,
+   "speaker": "Sara",
+   "en": "Et la deuxième : ils n'ont jamais été joints, et tu te trompes.",
+   "ar": "والتاني: ما كانوش مرفقين أصلاً، وإنت غلطان.",
+   "start": 165.32,
+   "end": 169.84
+  },
+  {
+   "n": 30,
+   "speaker": "Omar",
+   "en": "La deuxième est possible, mais je ne crois pas. J'avais une liste.",
+   "ar": "التاني ممكن، بس أنا مش مصدق. كان معايا لستة.",
+   "start": 170.74,
+   "end": 175.58
+  },
+  {
+   "n": 31,
+   "speaker": "Sara",
+   "en": "Une liste ? Où est cette liste maintenant ?",
+   "ar": "لستة؟ فين اللستة دي دلوقتي؟",
+   "start": 176.48,
+   "end": 179.84
+  },
+  {
+   "n": 32,
+   "speaker": "Omar",
+   "en": "Sur le frigo, avec la date et les sept documents. Je l'ai encore.",
+   "ar": "على التلاجة، بالتاريخ والسبع ورقات. لسه معايا.",
+   "start": 180.74,
+   "end": 186.06
+  },
+  {
+   "n": 33,
+   "speaker": "Sara",
+   "en": "Alors nous avons quelque chose : pas une preuve, une trace.",
+   "ar": "يبقى عندنا حاجة. دي مش دليل، بس دي أثر.",
+   "start": 186.96,
+   "end": 192.08
+  },
+  {
+   "n": 34,
+   "speaker": "Omar",
+   "en": "Une trace, c'est déjà quelque chose.",
+   "ar": "الأثر ده حاجة برضه.",
+   "start": 192.98,
+   "end": 196.14
+  },
+  {
+   "n": 35,
+   "speaker": "Omar",
+   "en": "Une trace datée, de ma main. Ça vaut quelque chose ?",
+   "ar": "أثر بتاريخ، وبخطي. ده يساوي حاجة؟",
+   "start": 197.04,
+   "end": 201.68
+  },
+  {
+   "n": 36,
+   "speaker": "Sara",
+   "en": "Ça vaut un recours. Et un recours, ça se prépare aujourd'hui, pas demain.",
+   "ar": "ده يساوي تظلم. والتظلم بيتحضّر النهارده، مش بكره.",
+   "start": 202.58,
+   "end": 208.26
+  },
+  {
+   "n": 37,
+   "speaker": "Omar",
+   "en": "Je ne sais même pas combien de temps j'ai pour répondre.",
+   "ar": "أنا مش عارف حتى معايا وقت قد إيه أرد.",
+   "start": 209.16,
+   "end": 212.84
+  },
+  {
+   "n": 38,
+   "speaker": "Sara",
+   "en": "Regarde la lettre. Le délai est toujours écrit, en bas, en petits caractères.",
+   "ar": "بص على الخطاب. المدة دايماً مكتوبة، تحت، بحروف صغيرة.",
+   "start": 213.74,
+   "end": 219.74
+  },
+  {
+   "n": 39,
+   "speaker": "Omar",
+   "en": "« Vous avez deux mois à partir de la date de notification. »",
+   "ar": "«معاك شهرين من تاريخ الإبلاغ».",
+   "start": 220.64,
+   "end": 225.88
+  },
+  {
+   "n": 40,
+   "speaker": "Sara",
+   "en": "Deux mois. C'est long, et c'est court, parce que les gens attendent.",
+   "ar": "شهرين. ده كتير، وده قليل، لأن الناس بتستنى.",
+   "start": 226.78,
+   "end": 231.82
+  },
+  {
+   "n": 41,
+   "speaker": "Omar",
+   "en": "Je n'ai pas attendu. J'ai ouvert la lettre ce matin.",
+   "ar": "أنا ما استنيتش. فتحت الخطاب الصبح، وبكلمك عنه بالليل.",
+   "start": 232.72,
+   "end": 236.84
+  },
+  {
+   "n": 42,
+   "speaker": "Sara",
+   "en": "Et tu n'as rien dit pendant toute la journée.",
+   "ar": "ومقلتش حاجة طول اليوم.",
+   "start": 237.74,
+   "end": 241.42
+  },
+  {
+   "n": 43,
+   "speaker": "Sara",
+   "en": "Bien. Alors nous avons deux mois, et nous allons les utiliser.",
+   "ar": "كويس. يبقى عندنا شهرين، وهنستغلهم.",
+   "start": 242.32,
+   "end": 247.0
+  },
+  {
+   "n": 44,
+   "speaker": "Omar",
+   "en": "Par où on commence ? Par la lettre, ou par les papiers ?",
+   "ar": "نبدأ منين؟ بالخطاب، ولا بالورق؟",
+   "start": 247.9,
+   "end": 252.18
+  },
+  {
+   "n": 45,
+   "speaker": "Sara",
+   "en": "Par les papiers, toujours. D'abord ce qui s'est passé, ensuite la demande.",
+   "ar": "بالورق، دايماً. بنكتب اللي حصل قبل ما نكتب اللي بنطلبه.",
+   "start": 253.08,
+   "end": 258.4
+  },
+  {
+   "n": 46,
+   "speaker": "Omar",
+   "en": "Alors raconte-moi tout, depuis le premier jour, et je note.",
+   "ar": "يبقى احكيلي كل حاجة، من أول يوم، وأنا بكتب.",
+   "start": 259.3,
+   "end": 264.14
+  },
+  {
+   "n": 47,
+   "speaker": "Omar",
+   "en": "Le premier jour, c'était en septembre. J'avais rempli le formulaire en ligne.",
+   "ar": "أول يوم كان في سبتمبر. كنت مكمّل الاستمارة على النت.",
+   "start": 265.04,
+   "end": 270.92
+  },
+  {
+   "n": 48,
+   "speaker": "Omar",
+   "en": "Ensuite, j'avais imprimé la confirmation, et je l'avais mise avec les autres papiers.",
+   "ar": "بعد كده طبعت التأكيد، وحطيته مع باقي الورق.",
+   "start": 271.82,
+   "end": 277.46
+  },
+  {
+   "n": 49,
+   "speaker": "Sara",
+   "en": "Tu avais imprimé la confirmation. Tu l'as encore ?",
+   "ar": "كنت طبعت التأكيد. لسه معاك؟",
+   "start": 278.36,
+   "end": 282.08
+  },
+  {
+   "n": 50,
+   "speaker": "Omar",
+   "en": "Oui, dans le tiroir, avec l'accusé de réception.",
+   "ar": "آه، في الدرج، مع إيصال الاستلام.",
+   "start": 282.98,
+   "end": 287.06
+  },
+  {
+   "n": 51,
+   "speaker": "Sara",
+   "en": "Un accusé de réception, c'est le document le plus important du dossier.",
+   "ar": "إيصال الاستلام ده أهم ورقة في الملف كله.",
+   "start": 287.96,
+   "end": 293.12
+  },
+  {
+   "n": 52,
+   "speaker": "Omar",
+   "en": "Plus important que la lettre elle-même ?",
+   "ar": "أهم من الخطاب نفسه؟",
+   "start": 294.02,
+   "end": 296.94
+  },
+  {
+   "n": 53,
+   "speaker": "Omar",
+   "en": "Pourquoi ? Ce n'est qu'un papier avec une date.",
+   "ar": "ليه؟ دي مجرد ورقة فيها تاريخ.",
+   "start": 297.84,
+   "end": 301.36
+  },
+  {
+   "n": 54,
+   "speaker": "Sara",
+   "en": "Il prouve que le dossier a été reçu. Sans lui, on ne peut rien dire.",
+   "ar": "لأنه بيثبت إن الملف وصل. من غيره، مش نقدر نقول حاجة.",
+   "start": 302.26,
+   "end": 307.54
+  },
+  {
+   "n": 55,
+   "speaker": "Omar",
+   "en": "Avec lui, on peut dire que les papiers avaient été envoyés.",
+   "ar": "ومعاه؟ معاه نقدر نقول إن الورق كان اتبعت.",
+   "start": 308.44,
+   "end": 312.44
+  },
+  {
+   "n": 56,
+   "speaker": "Sara",
+   "en": "Exactement. Le refus devient une erreur, pas une règle.",
+   "ar": "بالظبط. وده بيغيّر كل حاجة، لأن الرفض يبقى غلطة، مش قاعدة.",
+   "start": 313.34,
+   "end": 317.78
+  },
+  {
+   "n": 57,
+   "speaker": "Omar",
+   "en": "Alors le recours n'est pas une plainte. C'est une correction.",
+   "ar": "يبقى التظلم مش شكوى. ده تصحيح.",
+   "start": 318.68,
+   "end": 324.16
+  },
+  {
+   "n": 58,
+   "speaker": "Sara",
+   "en": "C'est une correction : calme, précise, et courte.",
+   "ar": "ده تصحيح، وعشان كده لازم يكون هادي، ودقيق، وقصير.",
+   "start": 325.06,
+   "end": 329.5
+  },
+  {
+   "n": 59,
+   "speaker": "Sara",
+   "en": "Nous allons écrire le recours ensemble, et vous verrez comment.",
+   "ar": "هنكتب التظلم مع بعض، وإنتوا هتشوفوا بيتعمل إزاي.",
+   "start": 330.4,
+   "end": 334.72
+  },
+  {
+   "n": 60,
+   "speaker": "Omar",
+   "en": "On commence par le début, alors.",
+   "ar": "يبقى نبدأ من الأول.",
+   "start": 335.62,
+   "end": 338.22
+  },
+  {
+   "n": 61,
+   "speaker": "Omar",
+   "en": "Première partie : ce qui a été envoyé, et quand.",
+   "ar": "الجزء الأول: اللي اتبعت، وإمتى.",
+   "start": 339.12,
+   "end": 343.24
+  },
+  {
+   "n": 62,
+   "speaker": "Sara",
+   "en": "« Le 12 septembre, un dossier complet a été déposé, et un accusé délivré. »",
+   "ar": "«في 12 سبتمبر، ملف كامل اتسلّم، وإيصال استلام اتسلّم».",
+   "start": 344.14,
+   "end": 351.42
+  },
+  {
+   "n": 63,
+   "speaker": "Omar",
+   "en": "Deux passifs dans la même phrase, et personne n'est nommé.",
+   "ar": "اتنين مبني للمجهول في نفس الجملة، ومحدش متسمّى.",
+   "start": 352.32,
+   "end": 356.72
+  },
+  {
+   "n": 64,
+   "speaker": "Sara",
+   "en": "C'est voulu. Dans cette partie, on parle du dossier, pas des personnes.",
+   "ar": "ده مقصود. في الجزء ده، بنتكلم عن الملف، مش عن الناس.",
+   "start": 357.62,
+   "end": 362.5
+  },
+  {
+   "n": 65,
+   "speaker": "Omar",
+   "en": "Deuxième partie : ce qui n'a pas été joint, selon eux.",
+   "ar": "الجزء التاني: اللي ما كانش مرفق، على كلامهم.",
+   "start": 363.4,
+   "end": 368.2
+  },
+  {
+   "n": 66,
+   "speaker": "Sara",
+   "en": "« Selon la lettre, les justificatifs n'ont pas été joints. Or ils avaient été envoyés. »",
+   "ar": "«حسب الخطاب، المستندات ما كانتش مرفقة. لكنها كانت اتجهزت واتبعثت».",
+   "start": 369.1,
+   "end": 375.38
+  },
+  {
+   "n": 67,
+   "speaker": "Omar",
+   "en": "« Or » est nouveau pour moi. Ça veut dire quoi exactement ?",
+   "ar": "«Or» دي كلمة جديدة عليّا. معناها إيه بالظبط؟",
+   "start": 376.28,
+   "end": 380.28
+  },
+  {
+   "n": 68,
+   "speaker": "Sara",
+   "en": "« Or » introduit un fait qui contredit ce qui vient d'être dit.",
+   "ar": "«Or» بتقدّم حقيقة تناقض اللي اتقال. هي «بس» بس أقوى.",
+   "start": 381.18,
+   "end": 385.82
+  },
+  {
+   "n": 69,
+   "speaker": "Omar",
+   "en": "Alors « or » est le mot du recours : une contradiction.",
+   "ar": "يبقى «or» هي كلمة التظلم، لأن التظلم دايماً تناقض.",
+   "start": 386.72,
+   "end": 391.32
+  },
+  {
+   "n": 70,
+   "speaker": "Sara",
+   "en": "Troisième partie : ce que nous demandons, et c'est la plus courte.",
+   "ar": "الجزء التالت: اللي بنطلبه، وده أقصر جزء.",
+   "start": 392.22,
+   "end": 396.82
+  },
+  {
+   "n": 71,
+   "speaker": "Omar",
+   "en": "« Nous demandons que le dossier soit réexaminé, et que la décision soit corrigée. »",
+   "ar": "«بنطلب إن الملف يتراجع تاني، وإن القرار يتصحّح».",
+   "start": 397.72,
+   "end": 404.16
+  },
+  {
+   "n": 72,
+   "speaker": "Sara",
+   "en": "Deux subjonctifs, parce que la demande est une volonté, pas un fait.",
+   "ar": "اتنين صيغة شرطية، لأن الطلب إرادة، مش حقيقة.",
+   "start": 405.06,
+   "end": 410.5
+  },
+  {
+   "n": 73,
+   "speaker": "Omar",
+   "en": "Et la quatrième partie ? Il y a toujours une quatrième partie.",
+   "ar": "والجزء الرابع؟ دايماً فيه جزء رابع.",
+   "start": 411.4,
+   "end": 415.64
+  },
+  {
+   "n": 74,
+   "speaker": "Sara",
+   "en": "La quatrième, ce sont les pièces jointes : lettre, accusé, liste, copies.",
+   "ar": "الرابع هو المرفقات: الخطاب، والإيصال، واللستة، والصور.",
+   "start": 416.54,
+   "end": 424.58
+  },
+  {
+   "n": 75,
+   "speaker": "Omar",
+   "en": "Quatre parties, deux pages, et une signature. Ce n'est pas si difficile.",
+   "ar": "أربع أجزاء، صفحتين، وتوقيع. ده مش صعب أوي.",
+   "start": 425.48,
+   "end": 431.72
+  },
+  {
+   "n": 76,
+   "speaker": "Sara",
+   "en": "Ce n'est pas difficile à écrire. C'est difficile à faire sans émotion.",
+   "ar": "ده مش صعب في الكتابة. الصعب إنك تعمله من غير انفعال.",
+   "start": 432.62,
+   "end": 437.7
+  },
+  {
+   "n": 77,
+   "speaker": "Omar",
+   "en": "Et je suis en colère, alors je vais écrire deux fois.",
+   "ar": "وأنا متعصب، فعشان كده هكتب مرتين.",
+   "start": 438.6,
+   "end": 442.56
+  },
+  {
+   "n": 78,
+   "speaker": "Sara",
+   "en": "Trois fois si tu peux. La première est toujours une lettre de colère.",
+   "ar": "تلات مرات، لو تقدر. النسخة الأولى دايماً خطاب غضب.",
+   "start": 443.46,
+   "end": 448.78
+  },
+  {
+   "n": 79,
+   "speaker": "Omar",
+   "en": "La deuxième est d'un avocat, la troisième d'un citoyen.",
+   "ar": "التانية خطاب محامي، والتالتة خطاب مواطن.",
+   "start": 449.68,
+   "end": 454.84
+  },
+  {
+   "n": 80,
+   "speaker": "Sara",
+   "en": "Et la troisième, c'est celle qui part.",
+   "ar": "والتالتة هي اللي هتمشي.",
+   "start": 455.74,
+   "end": 458.66
+  },
+  {
+   "n": 81,
+   "speaker": "Sara",
+   "en": "Et c'est la troisième qui est lue jusqu'au bout.",
+   "ar": "والتالتة هي اللي بتتقري للآخر، لأنها مش بتتعب حد.",
+   "start": 459.56,
+   "end": 463.24
+  },
+  {
+   "n": 82,
+   "speaker": "Omar",
+   "en": "Alors j'écris la première ce soir, pour la colère, et je la jette.",
+   "ar": "يبقى هكتب الأولى الليلة، للغضب، وأرميها.",
+   "start": 464.14,
+   "end": 469.98
+  },
+  {
+   "n": 83,
+   "speaker": "Sara",
+   "en": "Et demain, nous écrivons la troisième, et celle-là part.",
+   "ar": "وبكره، هنكتب التالتة، ودي اللي هتمشي.",
+   "start": 470.88,
+   "end": 476.04
+  },
+  {
+   "n": 84,
+   "speaker": "Omar",
+   "en": "Une chose m'échappe : pourquoi le dossier a été refusé si vite ?",
+   "ar": "فيه حاجة مش فاهمها. ليه الملف اترفض بسرعة كده؟",
+   "start": 476.94,
+   "end": 482.1
+  },
+  {
+   "n": 85,
+   "speaker": "Sara",
+   "en": "Trois mois, ce n'est pas vite. C'est le temps normal, et c'est inquiétant.",
+   "ar": "تلات شهور مش سرعة. ده الوقت العادي، وده اللي بيقلق.",
+   "start": 483.0,
+   "end": 488.0
+  },
+  {
+   "n": 86,
+   "speaker": "Omar",
+   "en": "Trois mois, et aucune explication.",
+   "ar": "تلات شهور، ومن غير أي تفسير.",
+   "start": 488.9,
+   "end": 492.34
+  },
+  {
+   "n": 87,
+   "speaker": "Omar",
+   "en": "Ils ont lu le dossier, et ils l'ont refusé en connaissance de cause ?",
+   "ar": "يعني عرفوا الملف، ورفضوه وهما عارفين؟",
+   "start": 493.24,
+   "end": 497.68
+  },
+  {
+   "n": 88,
+   "speaker": "Sara",
+   "en": "Ou ils ne l'ont pas lu, et le refus a été décidé par une machine.",
+   "ar": "أو إنهم ما قروهوش، والرفض اتقرر بماكينة.",
+   "start": 498.58,
+   "end": 502.82
+  },
+  {
+   "n": 89,
+   "speaker": "Omar",
+   "en": "Une machine ? C'est possible, ça ?",
+   "ar": "ماكينة؟ ده ممكن؟",
+   "start": 503.72,
+   "end": 506.56
+  },
+  {
+   "n": 90,
+   "speaker": "Sara",
+   "en": "C'est possible là où il y a des milliers de dossiers et peu de gens.",
+   "ar": "ده ممكن في أي مكان فيه آلاف الملفات وناس قليلة.",
+   "start": 507.46,
+   "end": 512.9
+  },
+  {
+   "n": 91,
+   "speaker": "Omar",
+   "en": "Des milliers, et une machine qui décide.",
+   "ar": "آلاف، وماكينة بتقرر.",
+   "start": 513.8,
+   "end": 517.8
+  },
+  {
+   "n": 92,
+   "speaker": "Omar",
+   "en": "Le recours sera lu par une personne, ou par la machine ?",
+   "ar": "يبقى التظلم هيتقري من واحد، ولا من نفس الماكينة؟",
+   "start": 518.7,
+   "end": 522.74
+  },
+  {
+   "n": 93,
+   "speaker": "Sara",
+   "en": "Par une personne, j'espère.",
+   "ar": "من واحد، إن شاء الله.",
+   "start": 523.64,
+   "end": 525.84
+  },
+  {
+   "n": 94,
+   "speaker": "Sara",
+   "en": "Par une personne, normalement. Un recours est plus rare qu'une demande.",
+   "ar": "من واحد، عادةً. التظلم أندر من الطلب.",
+   "start": 526.74,
+   "end": 532.58
+  },
+  {
+   "n": 95,
+   "speaker": "Omar",
+   "en": "C'est triste, mais c'est une bonne nouvelle pour nous.",
+   "ar": "ده حزين، بس ده خبر كويس لينا.",
+   "start": 533.48,
+   "end": 537.0
+  },
+  {
+   "n": 96,
+   "speaker": "Sara",
+   "en": "C'est une bonne nouvelle, et le recours doit être précis.",
+   "ar": "ده خبر كويس، وعشان كده التظلم لازم يكون دقيق.",
+   "start": 537.9,
+   "end": 542.54
+  },
+  {
+   "n": 97,
+   "speaker": "Omar",
+   "en": "Précis, et sans adjectifs.",
+   "ar": "دقيق، ومن غير صفات.",
+   "start": 543.44,
+   "end": 546.08
+  },
+  {
+   "n": 98,
+   "speaker": "Omar",
+   "en": "Précis comment ? Donne-moi un exemple d'une phrase trop vague.",
+   "ar": "دقيق إزاي؟ اديني مثال لجملة عامة أوي.",
+   "start": 546.98,
+   "end": 551.3
+  },
+  {
+   "n": 99,
+   "speaker": "Sara",
+   "en": "« Je n'ai pas reçu de réponse correcte » est vague.",
+   "ar": "«مجاتليش إجابة صح» جملة عامة. دي مش بتساعد حد.",
+   "start": 552.2,
+   "end": 556.32
+  },
+  {
+   "n": 100,
+   "speaker": "Omar",
+   "en": "Et « le dossier a été déposé le 12 septembre, accusé numéro 4471 » ?",
+   "ar": "و«في 12 سبتمبر، الملف اتسلّم، والإيصال رقمه 4471»؟",
+   "start": 557.22,
+   "end": 565.14
+  },
+  {
+   "n": 101,
+   "speaker": "Sara",
+   "en": "Celle-là est précise. Avec une date et un numéro, on peut vérifier.",
+   "ar": "دي دقيقة. بتاريخ ورقم، نقدر نتأكد.",
+   "start": 566.04,
+   "end": 571.2
+  },
+  {
+   "n": 102,
+   "speaker": "Omar",
+   "en": "Alors je mets tous les numéros, toutes les dates, et aucun adjectif.",
+   "ar": "يبقى هحط كل الأرقام، وكل التواريخ، ومفيش ولا صفة.",
+   "start": 572.1,
+   "end": 578.98
+  },
+  {
+   "n": 103,
+   "speaker": "Sara",
+   "en": "Aucun adjectif. Les adjectifs sont pour les lettres d'amour, pas pour les recours.",
+   "ar": "ولا صفة. الصفات لخطابات الحب، مش للتظلمات.",
+   "start": 579.88,
+   "end": 585.36
+  },
+  {
+   "n": 104,
+   "speaker": "Omar",
+   "en": "Et le ton ? Je vouvoie, ou je tutoie ?",
+   "ar": "والأسلوب؟ أكلمهم بحضرتك، ولا عادي؟",
+   "start": 586.26,
+   "end": 589.66
+  },
+  {
+   "n": 105,
+   "speaker": "Sara",
+   "en": "Tu vouvoies toujours, même si leur lettre était mal écrite.",
+   "ar": "بحضرتك، دايماً، حتى لو الخطاب اللي جالك مكتوب وحش.",
+   "start": 590.56,
+   "end": 594.76
+  },
+  {
+   "n": 106,
+   "speaker": "Omar",
+   "en": "Le vouvoiement est une politesse, pas une opinion sur la personne.",
+   "ar": "«حضرتك» دي أدب، مش رأي في الشخص.",
+   "start": 595.66,
+   "end": 600.82
+  },
+  {
+   "n": 107,
+   "speaker": "Sara",
+   "en": "Et c'est exactement pour ça qu'il est utile dans une lettre officielle.",
+   "ar": "وعشان كده هو مفيد في الخطاب الرسمي.",
+   "start": 601.72,
+   "end": 606.28
+  },
+  {
+   "n": 108,
+   "speaker": "Omar",
+   "en": "J'ai écrit la première version hier soir, et je l'ai jetée ce matin.",
+   "ar": "كتبت النسخة الأولى إمبارح بالليل، ورميتها الصبح.",
+   "start": 607.18,
+   "end": 612.38
+  },
+  {
+   "n": 109,
+   "speaker": "Sara",
+   "en": "Tu l'as jetée ? Tu ne l'as même pas montrée ?",
+   "ar": "رميتها؟ ما وريتهاش حتى؟",
+   "start": 613.28,
+   "end": 616.64
+  },
+  {
+   "n": 110,
+   "speaker": "Omar",
+   "en": "Elle avait trois pages, pleines de « toujours » et de « jamais ».",
+   "ar": "كانت تلات صفحات، ومليانة «دايماً» و«عمرك».",
+   "start": 617.54,
+   "end": 623.14
+  },
+  {
+   "n": 111,
+   "speaker": "Sara",
+   "en": "« Toujours » et « jamais » font refuser un recours.",
+   "ar": "«دايماً» و«عمرك» هما الكلمتين اللي بيخلّوا التظلم يترفض.",
+   "start": 624.04,
+   "end": 628.28
+  },
+  {
+   "n": 112,
+   "speaker": "Omar",
+   "en": "Pourquoi ? Ils sont vrais, pourtant. Ils ne m'ont jamais répondu correctement.",
+   "ar": "ليه؟ هما صح برضه. هم عمرهم ما ردوا عليّا صح.",
+   "start": 629.18,
+   "end": 634.62
+  },
+  {
+   "n": 113,
+   "speaker": "Sara",
+   "en": "Parce qu'ils sont impossibles à prouver. Une fois suffit pour les contredire.",
+   "ar": "لأنه مستحيل تثبتهم. مرة واحدة كفاية لتناقضهم.",
+   "start": 635.52,
+   "end": 641.52
+  },
+  {
+   "n": 114,
+   "speaker": "Omar",
+   "en": "Alors j'écris « pas de réponse avant le 3 décembre », et c'est vérifiable.",
+   "ar": "يبقى أكتب «هم ما ردوش قبل 3 ديسمبر»، وده ينفع نتأكد منه.",
+   "start": 642.42,
+   "end": 650.66
+  },
+  {
+   "n": 115,
+   "speaker": "Sara",
+   "en": "Voilà. Une date est plus forte qu'un adverbe, et c'est toute la technique.",
+   "ar": "كده. التاريخ أقوى من الظرف، ودي التقنية كلها.",
+   "start": 651.56,
+   "end": 656.84
+  },
+  {
+   "n": 116,
+   "speaker": "Omar",
+   "en": "La version d'aujourd'hui fait une page et demie, et elle est presque ennuyeuse.",
+   "ar": "نسخة النهارده صفحة ونص، وهي مملة تقريباً.",
+   "start": 657.74,
+   "end": 663.74
+  },
+  {
+   "n": 117,
+   "speaker": "Sara",
+   "en": "Une lettre ennuyeuse et vraie vaut mieux qu'une lettre belle et fausse.",
+   "ar": "خطاب ممل وصح أحسن من خطاب جميل وغلط.",
+   "start": 664.64,
+   "end": 670.76
+  },
+  {
+   "n": 118,
+   "speaker": "Omar",
+   "en": "J'ai numéroté les pièces jointes, et je les ai citées dans le texte.",
+   "ar": "رقّمت المرفقات، من 1 لـ7، وذكرتهم في النص.",
+   "start": 671.66,
+   "end": 676.82
+  },
+  {
+   "n": 119,
+   "speaker": "Sara",
+   "en": "C'est le détail qui compte : une pièce non citée n'est pas lue.",
+   "ar": "ده التفصيل اللي بيفرق. المرفق اللي مش مذكور في النص مش بيتقري.",
+   "start": 677.72,
+   "end": 682.48
+  },
+  {
+   "n": 120,
+   "speaker": "Omar",
+   "en": "Alors je l'envoie aujourd'hui, en recommandé, avec accusé de réception.",
+   "ar": "يبقى هبعته النهارده، مسجّل، بإيصال استلام.",
+   "start": 683.38,
+   "end": 689.62
+  },
+  {
+   "n": 121,
+   "speaker": "Sara",
+   "en": "En recommandé toujours. Tu gardes la copie et le reçu de la poste.",
+   "ar": "مسجّل، دايماً. وتحتفظ بالنسخة، وتحتفظ بإيصال البوسطه.",
+   "start": 690.52,
+   "end": 696.04
+  },
+  {
+   "n": 122,
+   "speaker": "Omar",
+   "en": "La copie est déjà dans la chemise.",
+   "ar": "النسخة خلاص في الفايل.",
+   "start": 696.94,
+   "end": 699.7
+  },
+  {
+   "n": 123,
+   "speaker": "Omar",
+   "en": "J'ai préparé une chemise : l'original, la copie, et le reçu.",
+   "ar": "أنا جهزت فايل فيه كل حاجة: الأصل، والنسخة، والإيصال.",
+   "start": 700.6,
+   "end": 706.32
+  },
+  {
+   "n": 124,
+   "speaker": "Sara",
+   "en": "Et maintenant, la partie que personne n'aime : attendre.",
+   "ar": "ودلوقتي، الجزء اللي محدش بيحبه: الانتظار.",
+   "start": 707.22,
+   "end": 711.66
+  },
+  {
+   "n": 125,
+   "speaker": "Omar",
+   "en": "Combien de temps ? Encore trois mois ?",
+   "ar": "قد إيه؟ تلات شهور كمان؟",
+   "start": 712.56,
+   "end": 715.68
+  },
+  {
+   "n": 126,
+   "speaker": "Sara",
+   "en": "Deux mois pour la réponse, et souvent un de plus : les recours sont lents.",
+   "ar": "شهرين للإجابة، وغالباً شهر زيادة، لأن التظلمات بطيئة.",
+   "start": 716.58,
+   "end": 721.9
+  },
+  {
+   "n": 127,
+   "speaker": "Omar",
+   "en": "Trois mois à attendre, en sachant que le dossier était complet.",
+   "ar": "تلات شهور من غير ما أعمل حاجة، وأنا عارف إن الملف كان كامل.",
+   "start": 722.8,
+   "end": 727.4
+  },
+  {
+   "n": 128,
+   "speaker": "Sara",
+   "en": "Trois mois, mais pas à attendre. Tu vas préparer la suite.",
+   "ar": "تلات شهور، بس مش من غير حاجة. هتحضّر اللي بعده في الوقت ده.",
+   "start": 728.3,
+   "end": 732.98
+  },
+  {
+   "n": 129,
+   "speaker": "Omar",
+   "en": "Quelle suite ? S'ils refusent encore, il n'y a plus de suite.",
+   "ar": "إيه اللي بعده؟ لو رفضوا تاني، مفيش حاجة بعد كده.",
+   "start": 733.88,
+   "end": 738.52
+  },
+  {
+   "n": 130,
+   "speaker": "Sara",
+   "en": "Il y a toujours une suite : une autre formation, une autre année.",
+   "ar": "فيه دايماً اللي بعده. تدريب تاني، مدينة تانية، سنة تانية.",
+   "start": 739.42,
+   "end": 744.66
+  },
+  {
+   "n": 131,
+   "speaker": "Omar",
+   "en": "Tu dis ça pour me consoler, et je n'ai pas besoin d'être consolé.",
+   "ar": "بتقولي كده عشان تواسيني، وأنا مش محتاج مواساة.",
+   "start": 745.56,
+   "end": 749.52
+  },
+  {
+   "n": 132,
+   "speaker": "Sara",
+   "en": "Je le dis parce que c'est vrai : le refus ne dit rien de ta valeur.",
+   "ar": "بقول كده لأنه صح، ولأن الرفض مش بيقول حاجة عن قيمتك.",
+   "start": 750.42,
+   "end": 755.66
+  },
+  {
+   "n": 133,
+   "speaker": "Omar",
+   "en": "Le refus dit seulement que sept papiers n'ont pas été trouvés.",
+   "ar": "الرفض بيقول بس إن سبع ورقات ما اتلاقوش.",
+   "start": 756.56,
+   "end": 761.48
+  },
+  {
+   "n": 134,
+   "speaker": "Sara",
+   "en": "Sept papiers qui avaient été préparés, et qui ont peut-être été perdus.",
+   "ar": "سبع ورقات كانت اتجهزت، ويمكن ضاعت.",
+   "start": 762.38,
+   "end": 768.1
+  },
+  {
+   "n": 135,
+   "speaker": "Omar",
+   "en": "Si je gagne le recours, je ne saurai jamais ce qui s'est passé.",
+   "ar": "لو كسبت التظلم، عمرى ما هعرف اللي حصل.",
+   "start": 769.0,
+   "end": 773.96
+  },
+  {
+   "n": 136,
+   "speaker": "Sara",
+   "en": "Non, et ce n'est pas grave. On gagne pour avancer, pas pour savoir.",
+   "ar": "لأ، وده مش مشكلة. إحنا مش بنكسب عشان نعرف، بنكسب عشان نتقدم.",
+   "start": 774.86,
+   "end": 780.78
+  },
+  {
+   "n": 137,
+   "speaker": "Omar",
+   "en": "Cette phrase, je vais l'écrire sur la chemise du dossier.",
+   "ar": "الجملة دي، هكتبها على فايل الملف.",
+   "start": 781.68,
+   "end": 786.0
+  },
+  {
+   "n": 138,
+   "speaker": "Sara",
+   "en": "Écris-la plutôt dans ton cahier de français, parce qu'elle est utile à retenir.",
+   "ar": "اكتبها أحسن في كراسة الفرنساوي، لأنها مفيدة تتحفظ.",
+   "start": 786.9,
+   "end": 792.14
+  },
+  {
+   "n": 139,
+   "speaker": "Omar",
+   "en": "Le recours est parti ce matin, et le monsieur de la poste m'a souhaité bonne chance.",
+   "ar": "التظلم مشي الصبح. الراجل بتاع البوسطه دعالي بالتوفيق.",
+   "start": 793.04,
+   "end": 798.8
+  },
+  {
+   "n": 140,
+   "speaker": "Sara",
+   "en": "Il savait ce que tu envoyais, juste à la tête de l'enveloppe ?",
+   "ar": "هو عرف إنت بتبعت إيه، من شكل الظرف بس؟",
+   "start": 799.7,
+   "end": 803.74
+  },
+  {
+   "n": 141,
+   "speaker": "Omar",
+   "en": "Non, il a vu l'adresse du ministère, et il a compris.",
+   "ar": "لأ، شاف عنوان الوزارة، وفهم.",
+   "start": 804.64,
+   "end": 808.88
+  },
+  {
+   "n": 142,
+   "speaker": "Sara",
+   "en": "Tout le monde connaît cette adresse, et tout le monde connaît ce silence.",
+   "ar": "كل الناس عارفين العنوان ده، وكل الناس عارفين السكوت ده.",
+   "start": 809.78,
+   "end": 814.62
+  },
+  {
+   "n": 143,
+   "speaker": "Omar",
+   "en": "Il m'a dit : « mon frère a attendu sept mois, et il a gagné ».",
+   "ar": "قاللي: «أخويا استنى سبع شهور، وكسب».",
+   "start": 815.52,
+   "end": 820.32
+  },
+  {
+   "n": 144,
+   "speaker": "Sara",
+   "en": "Sept mois. Nous avons de la marge, et un dossier complet.",
+   "ar": "سبع شهور. يبقى عندنا مساحة، وعندنا بالأساس ملف كامل.",
+   "start": 821.22,
+   "end": 825.58
+  },
+  {
+   "n": 145,
+   "speaker": "Omar",
+   "en": "Le dossier est complet, mais la réponse ne dépend pas de moi.",
+   "ar": "الملف كامل، بس الإجابة مش بإيدي.",
+   "start": 826.48,
+   "end": 830.76
+  },
+  {
+   "n": 146,
+   "speaker": "Sara",
+   "en": "C'est le plus difficile : faire tout bien, et attendre.",
+   "ar": "ده أصعب جزء في الورق الرسمي: تعمل كل حاجة صح، وتستنى.",
+   "start": 831.66,
+   "end": 836.18
+  },
+  {
+   "n": 147,
+   "speaker": "Omar",
+   "en": "Alors pendant que j'attends, je vais étudier le français deux fois plus.",
+   "ar": "يبقى وأنا مستني، هدرس الفرنساوي مرتين قد كده.",
+   "start": 837.08,
+   "end": 842.6
+  },
+  {
+   "n": 148,
+   "speaker": "Sara",
+   "en": "Pourquoi deux fois plus ? Ce n'est pas un examen de français.",
+   "ar": "ليه مرتين قد كده؟ ده مش امتحان فرنساوي.",
+   "start": 843.5,
+   "end": 847.66
+  },
+  {
+   "n": 149,
+   "speaker": "Omar",
+   "en": "Parce que si la formation est acceptée, elle sera en français.",
+   "ar": "لأنه لو التدريب اتقبل، هيكون بالفرنساوي.",
+   "start": 848.56,
+   "end": 853.2
+  },
+  {
+   "n": 150,
+   "speaker": "Sara",
+   "en": "C'est un bon investissement, et il ne dépend de personne.",
+   "ar": "يبقى ده استثمار كويس، وهو الوحيد اللي مش متوقف على حد.",
+   "start": 854.1,
+   "end": 858.06
+  },
+  {
+   "n": 151,
+   "speaker": "Omar",
+   "en": "Voilà ce que j'ai appris : un refus est une information, pas une fin.",
+   "ar": "ده اللي اتعلمته الأسبوع ده: الرفض معلومة، مش نهاية.",
+   "start": 858.96,
+   "end": 865.08
+  },
+  {
+   "n": 152,
+   "speaker": "Sara",
+   "en": "Et voilà ce que nous apprenons aujourd'hui : comment le dire.",
+   "ar": "وده اللي هنتعلمه النهارده: إزاي نقولها بالفرنساوي.",
+   "start": 865.98,
+   "end": 870.1
+  },
+  {
+   "n": 153,
+   "speaker": "Sara",
+   "en": "Le passif au passé, maintenant : c'est la forme de cette histoire.",
+   "ar": "المبني للمجهول في الماضي، دلوقتي، لأنه شكل الحكاية دي كلها.",
+   "start": 871.0,
+   "end": 875.96
+  },
+  {
+   "n": 154,
+   "speaker": "Omar",
+   "en": "« Le dossier a été refusé. » Être au passé composé, plus le participe.",
+   "ar": "«الملف اترفض». فعل «يكون» في الماضي المركّب، وبعده اسم المفعول.",
+   "start": 876.86,
+   "end": 883.3
+  },
+  {
+   "n": 155,
+   "speaker": "Sara",
+   "en": "Le participe s'accorde : la lettre a été envoyée, les papiers perdus.",
+   "ar": "واسم المفعول بيتطابق: «الخطاب اتبعت»، «الورق ضاع».",
+   "start": 884.2,
+   "end": 890.56
+  },
+  {
+   "n": 156,
+   "speaker": "Omar",
+   "en": "Avec « être », le participe s'accorde toujours avec le sujet. Toujours.",
+   "ar": "مع «être»، اسم المفعول بيتطابق دايماً مع الفاعل. دايماً.",
+   "start": 891.46,
+   "end": 897.38
+  },
+  {
+   "n": 157,
+   "speaker": "Sara",
+   "en": "Le plus-que-parfait, maintenant, et il est plus simple qu'il n'y paraît.",
+   "ar": "الماضي الأسبق، دلوقتي، وهو أبسط مما يبان.",
+   "start": 898.28,
+   "end": 902.8
+  },
+  {
+   "n": 158,
+   "speaker": "Omar",
+   "en": "Avoir ou être à l'imparfait, plus le participe : j'avais envoyé, elle était partie.",
+   "ar": "«avoir» أو «être» في الماضي الناقص، وبعده اسم المفعول: «كنت بعت»، «كانت مشيت».",
+   "start": 903.7,
+   "end": 911.46
+  },
+  {
+   "n": 159,
+   "speaker": "Sara",
+   "en": "Il sert à dire ce qui s'était passé avant une autre action passée.",
+   "ar": "بيتستخدم عشان نقول اللي كان حصل قبل فعل تاني في الماضي.",
+   "start": 912.36,
+   "end": 918.32
+  },
+  {
+   "n": 160,
+   "speaker": "Omar",
+   "en": "« J'avais préparé les papiers, et le dossier a été refusé. »",
+   "ar": "«كنت جهزت الورق، والملف اترفض».",
+   "start": 919.22,
+   "end": 924.22
+  },
+  {
+   "n": 161,
+   "speaker": "Sara",
+   "en": "Le premier verbe est plus ancien que le deuxième, voilà tout.",
+   "ar": "الفعل الأول أقدم من التاني، وده كل اللي بيتقوله.",
+   "start": 925.12,
+   "end": 930.04
+  },
+  {
+   "n": 162,
+   "speaker": "Omar",
+   "en": "Alors dans un recours, le plus-que-parfait est partout, parce qu'on raconte un avant.",
+   "ar": "يبقى في التظلم، الماضي الأسبق في كل حتة، لأننا بنحكي عن «قبل».",
+   "start": 930.94,
+   "end": 936.74
+  },
+  {
+   "n": 163,
+   "speaker": "Sara",
+   "en": "Trois exercices, maintenant, à voix haute, comme toujours.",
+   "ar": "تلات تمارين، دلوقتي، بصوت عالي، زي دايماً.",
+   "start": 937.64,
+   "end": 941.64
+  },
+  {
+   "n": 164,
+   "speaker": "Omar",
+   "en": "Premier exercice : mettez « on a refusé le dossier » au passif.",
+   "ar": "التمرين الأول: حوّلوا «حد رفض الملف» للمبني للمجهول.",
+   "start": 942.54,
+   "end": 948.62
+  },
+  {
+   "n": 165,
+   "speaker": "Sara",
+   "en": "La réponse est : le dossier a été refusé.",
+   "ar": "الإجابة هي: «الملف اترفض».",
+   "start": 949.52,
+   "end": 954.08
+  },
+  {
+   "n": 166,
+   "speaker": "Omar",
+   "en": "Deuxième exercice : « j'envoie le dossier » au plus-que-parfait.",
+   "ar": "التمرين التاني: «ببعت الملف» في الماضي الأسبق.",
+   "start": 954.98,
+   "end": 960.18
+  },
+  {
+   "n": 167,
+   "speaker": "Sara",
+   "en": "La réponse est : j'avais envoyé le dossier.",
+   "ar": "الإجابة هي: «كنت بعت الملف».",
+   "start": 961.08,
+   "end": 965.96
+  },
+  {
+   "n": 168,
+   "speaker": "Omar",
+   "en": "Troisième exercice : une phrase avec les deux temps, sur vos papiers.",
+   "ar": "التمرين التالت: جملة بالزمنين، عن شغلكم أو ورقكم.",
+   "start": 966.86,
+   "end": 972.34
+  },
+  {
+   "n": 169,
+   "speaker": "Sara",
+   "en": "Par exemple : j'avais préparé le dossier, et il a été accepté.",
+   "ar": "مثلاً: «كنت جهزت الملف، واتقبل».",
+   "start": 973.24,
+   "end": 978.72
+  },
+  {
+   "n": 170,
+   "speaker": "Omar",
+   "en": "Faites les trois lentement, et répétez-les demain matin.",
+   "ar": "اعملوا التلاتة بهدوء، وكرّروهم بكره الصبح.",
+   "start": 979.62,
+   "end": 983.54
+  },
+  {
+   "n": 171,
+   "speaker": "Sara",
+   "en": "Une phrase répétée le matin reste plus longtemps qu'une phrase lue le soir.",
+   "ar": "الجملة اللي بتتكرر الصبح بتفضل أطول من اللي بتتقري بالليل.",
+   "start": 984.44,
+   "end": 990.48
+  },
+  {
+   "n": 172,
+   "speaker": "Omar",
+   "en": "Et une phrase écrite à la main reste encore plus longtemps.",
+   "ar": "والجملة اللي بتتكتب بإيدك بتفضل أطول وأطول.",
+   "start": 991.38,
+   "end": 995.34
+  },
+  {
+   "n": 173,
+   "speaker": "Sara",
+   "en": "Un homme a reçu un refus, et il a répondu avec un dossier, pas avec colère.",
+   "ar": "الليلة، راجل أخد رفض، ورد بملف، مش بغضب.",
+   "start": 996.24,
+   "end": 1002.8
+  },
+  {
+   "n": 174,
+   "speaker": "Omar",
+   "en": "Et le dossier a été envoyé, et la réponse arrivera quand elle arrivera.",
+   "ar": "والملف اتبعت، والإجابة هتيجي وقت ما تيجي.",
+   "start": 1003.7,
+   "end": 1009.3
+  },
+  {
+   "n": 175,
+   "speaker": "Sara",
+   "en": "Voilà l'histoire : un refus, une liste sur le frigo, et un recours.",
+   "ar": "دي حكاية الأسبوع ده: رفض، ولستة على التلاجة، وتظلم.",
+   "start": 1010.2,
+   "end": 1016.28
+  },
+  {
+   "n": 176,
+   "speaker": "Omar",
+   "en": "Maintenant, la révision. Dix phrases clés, et vous répétez après nous.",
+   "ar": "دلوقتي، المراجعة. عشر جمل أساسية، وتكرّروا ورانا.",
+   "start": 1017.18,
+   "end": 1023.1
+  },
+  {
+   "n": 177,
+   "speaker": "Sara",
+   "en": "Écoutez-les une fois, puis répétez-les à voix haute.",
+   "ar": "اسمعوهم مرة، وبعدين كرّروهم بصوت عالي.",
+   "start": 1024.0,
+   "end": 1028.6
+  },
+  {
+   "n": 178,
+   "speaker": "Sara",
+   "en": "Votre demande de formation a été refusée, et la lettre ne dit pas qui.",
+   "ar": "«طلبك للتدريب اترفض، والخطاب مش بيقول مين رفض».",
+   "start": 1029.5,
+   "end": 1035.1
+  },
+  {
+   "n": 179,
+   "speaker": "Omar",
+   "en": "Les justificatifs n'ont pas été joints au dossier, selon la lettre.",
+   "ar": "«المستندات ما كانتش مرفقة بالملف، حسب الخطاب».",
+   "start": 1036.0,
+   "end": 1040.92
+  },
+  {
+   "n": 180,
+   "speaker": "Sara",
+   "en": "J'avais préparé les papiers, et je les avais mis dans l'enveloppe.",
+   "ar": "«كنت جهزت الورق، وحطيته في الظرف».",
+   "start": 1041.82,
+   "end": 1045.94
+  },
+  {
+   "n": 181,
+   "speaker": "Omar",
+   "en": "Un accusé de réception prouve que le dossier a été reçu.",
+   "ar": "«إيصال الاستلام بيثبت إن الملف وصل».",
+   "start": 1046.84,
+   "end": 1051.96
+  },
+  {
+   "n": 182,
+   "speaker": "Sara",
+   "en": "Le 12 septembre, un dossier complet a été déposé.",
+   "ar": "«في 12 سبتمبر، ملف كامل اتسلّم».",
+   "start": 1052.86,
+   "end": 1057.66
+  },
+  {
+   "n": 183,
+   "speaker": "Omar",
+   "en": "Or les papiers avaient été envoyés, et la liste est encore sur le frigo.",
+   "ar": "«لكن الورق كان اتبعت، واللستة لسه على التلاجة».",
+   "start": 1058.56,
+   "end": 1064.08
+  },
+  {
+   "n": 184,
+   "speaker": "Sara",
+   "en": "Nous demandons que le dossier soit réexaminé.",
+   "ar": "«بنطلب إن الملف يتراجع تاني».",
+   "start": 1064.98,
+   "end": 1068.74
+  },
+  {
+   "n": 185,
+   "speaker": "Omar",
+   "en": "Une date est plus forte qu'un adverbe, et c'est toute la technique.",
+   "ar": "«التاريخ أقوى من الظرف، ودي التقنية كلها».",
+   "start": 1069.64,
+   "end": 1074.52
+  },
+  {
+   "n": 186,
+   "speaker": "Sara",
+   "en": "Le recours a été envoyé en recommandé, avec accusé de réception.",
+   "ar": "«التظلم اتبعت مسجّل، بإيصال استلام».",
+   "start": 1075.42,
+   "end": 1081.22
+  },
+  {
+   "n": 187,
+   "speaker": "Omar",
+   "en": "Un refus est une information, pas une fin.",
+   "ar": "«الرفض معلومة، مش نهاية».",
+   "start": 1082.12,
+   "end": 1085.96
+  },
+  {
+   "n": 188,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, un dossier a été refusé, et un recours a été écrit.",
+   "ar": "النهارده، ملف اترفض، وتظلم اتكتب.",
+   "start": 1086.86,
+   "end": 1093.18
+  },
+  {
+   "n": 189,
+   "speaker": "Sara",
+   "en": "Dans le prochain épisode, Omar répète ce que sa mère disait du travail.",
+   "ar": "في الحلقة الجاية، عمر بيحكي تاني اللي أمه قالته له عن الشغل.",
+   "start": 1094.08,
+   "end": 1099.44
+  },
+  {
+   "n": 190,
+   "speaker": "Sara",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "البودكاست ده جزء من رحلتكم في الفرنساوي مع فيديوهاتكم اليومية.",
+   "start": 1100.34,
+   "end": 1106.54
+  },
+  {
+   "n": 191,
+   "speaker": "Sara",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "اتفرجوا على الفيديو كل يوم، احفظوا جملكم، واسمعوا البودكاست.",
+   "start": 1107.44,
+   "end": 1114.92
+  },
+  {
+   "n": 192,
+   "speaker": "Sara",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شويّة شويّة، يوم بعد يوم، هتتكلموا فرنساوي.",
+   "start": 1115.82,
+   "end": 1121.06
+  },
+  {
+   "n": 193,
+   "speaker": "Sara",
+   "en": "Merci d'avoir écouté Français Facile, niveau B1.",
+   "ar": "شكراً إنكم سمعتوا «فرنسي فاسيل»، المستوى B1.",
+   "start": 1121.96,
+   "end": 1126.32
+  },
+  {
+   "n": 194,
+   "speaker": "Sara",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "كمّلوا تمرين، وكمّلوا ابتسامة، وأشوفكم قريب.",
+   "start": 1127.22,
+   "end": 1133.3
+  },
+  {
+   "n": 195,
+   "speaker": "Sara",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "آخر مرة، شعارنا: اسمع، كرّر، احفظ.",
+   "start": 1134.2,
+   "end": 1140.24
+  },
+  {
+   "n": 196,
+   "speaker": "Sara",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "اسمع. كرّر. احفظ.",
+   "start": 1141.14,
+   "end": 1145.86
+  },
+  {
+   "n": 197,
+   "speaker": "Sara",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "لحد الحلقة الجاية على «فرنسي فاسيل».",
+   "start": 1146.76,
+   "end": 1149.44
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep02/lines/",
+  "ext": "mp3",
+  "count": 197,
+  "ver": "f9867eb9",
+  "prefix": "fr-b1-ep02",
+  "bytes": 7919265
+ }
+}
