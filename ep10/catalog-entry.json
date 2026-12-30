@@ -1,0 +1,1657 @@
+{
+ "id": "fr-b1-ep10",
+ "kind": "podcast",
+ "level": "B1",
+ "order": 10,
+ "titleEn": "La décision",
+ "titleAr": "القرار",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-charon-sulafat-gacrux-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 1094.78,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep10/720.mp4",
+   "bytes": 23828586,
+   "producerVerified": false,
+   "sha256": "62c40ca2d0fec89d995d9ea7519ba369d7fdb1b608ea0670cb53f6292c62eb26"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep10/480.mp4",
+   "bytes": 20785932,
+   "producerVerified": false,
+   "sha256": "64bfedc007db75565806920ebeb216ca8c407bfb4111ba9dd270ea286229bfd7"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep10/240.mp4",
+   "bytes": 15623603,
+   "producerVerified": false,
+   "sha256": "7489be45d77b24daa8b455898648965b7ad669f0d18df47ad779555068cd36f5"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "ep10.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "dialogue",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Sara",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بيكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.48
+  },
+  {
+   "n": 2,
+   "speaker": "Sara",
+   "en": "C'est le niveau B1, épisode dix.",
+   "ar": "ده المستوى B1، الحلقة العاشرة.",
+   "start": 7.38,
+   "end": 10.9
+  },
+  {
+   "n": 3,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, la famille doit décider si elle part à Lyon pour un an, et personne n'est d'accord.",
+   "ar": "النهارده، العيلة لازم تقرر تسافر ليون سنة ولا لأ، ومحدش متفق.",
+   "start": 11.8,
+   "end": 18.16
+  },
+  {
+   "n": 4,
+   "speaker": "Sara",
+   "en": "Une offre de travail, une école, un appartement, et une seule décision pour tout le monde.",
+   "ar": "عرض شغل، ومدرسة، وشقة، وقرار واحد للكل.",
+   "start": 19.06,
+   "end": 25.82
+  },
+  {
+   "n": 5,
+   "speaker": "Sara",
+   "en": "Nous allons voir j'aurais dû et j'aurais préféré, les regrets et les reproches.",
+   "ar": "هنشوف «كان لازم» و«كنت أفضّل»، الندم والعتاب.",
+   "start": 26.72,
+   "end": 33.16
+  },
+  {
+   "n": 6,
+   "speaker": "Sara",
+   "en": "Et nous allons voir si avec le plus-que-parfait, pour imaginer ce qui aurait pu arriver.",
+   "ar": "وهنشوف «لو» مع الماضي الأسبق، عشان نتخيل كان ممكن يحصل إيه.",
+   "start": 34.06,
+   "end": 40.86
+  },
+  {
+   "n": 7,
+   "speaker": "Sara",
+   "en": "Écoutez la conversation, puis écoutez encore, et répétez les phrases utiles.",
+   "ar": "اسمعوا الحوار، وبعدين اسمعوه تاني، وكرّروا الجمل المفيدة.",
+   "start": 41.76,
+   "end": 48.56
+  },
+  {
+   "n": 8,
+   "speaker": "Sara",
+   "en": "Les mots de cet épisode : décision, année, école, travail, départ.",
+   "ar": "كلمات الحلقة: القرار، السنة، المدرسة، الشغل، السفر.",
+   "start": 49.46,
+   "end": 57.74
+  },
+  {
+   "n": 9,
+   "speaker": "Sara",
+   "en": "L'offre est arrivée lundi, et elle est bonne, et c'est ça le problème.",
+   "ar": "العرض وصل الاتنين، وهو كويس، ودي المشكلة.",
+   "start": 58.64,
+   "end": 63.6
+  },
+  {
+   "n": 10,
+   "speaker": "Sara",
+   "en": "Vous êtes prêts ? Commençons.",
+   "ar": "جاهزين؟ يلا نبدأ.",
+   "start": 64.5,
+   "end": 66.46
+  },
+  {
+   "n": 11,
+   "speaker": "Omar",
+   "en": "L'offre est arrivée lundi matin, et elle est meilleure que ce que j'attendais.",
+   "ar": "العرض وصل الاتنين الصبح، وهو أحسن من اللي كنت متوقع.",
+   "start": 67.36,
+   "end": 72.08
+  },
+  {
+   "n": 12,
+   "speaker": "Omar",
+   "en": "Un poste à Lyon, deux ans de contrat, et un salaire qui règle nos problèmes pour trois ans.",
+   "ar": "وظيفة في ليون، عقد سنتين، ومرتب يحل مشاكلنا لتلات سنين.",
+   "start": 72.98,
+   "end": 79.54
+  },
+  {
+   "n": 13,
+   "speaker": "Nadia",
+   "en": "Deux ans, et pas un an ?",
+   "ar": "سنتين، مش سنة؟",
+   "start": 80.44,
+   "end": 82.96
+  },
+  {
+   "n": 14,
+   "speaker": "Omar",
+   "en": "Deux ans, et c'est négociable, et le départ serait en septembre, après les vacances.",
+   "ar": "سنتين، وقابل للتفاوض، والسفر هيكون في سبتمبر.",
+   "start": 83.86,
+   "end": 90.02
+  },
+  {
+   "n": 15,
+   "speaker": "Sara",
+   "en": "Septembre, c'est dans quatre mois, et quatre mois passent vite.",
+   "ar": "سبتمبر بعد أربع شهور، وأربع شهور بتعدي بسرعة.",
+   "start": 90.92,
+   "end": 95.44
+  },
+  {
+   "n": 16,
+   "speaker": "Nadia",
+   "en": "Et l'école des enfants ?",
+   "ar": "ومدرسة الولاد؟",
+   "start": 96.34,
+   "end": 98.02
+  },
+  {
+   "n": 17,
+   "speaker": "Omar",
+   "en": "Il y a une école à dix minutes de l'appartement, elle est bilingue, et les enfants y seraient accueillis en septembre.",
+   "ar": "فيه مدرسة على عشر دقايق من الشقة، وهي لغات.",
+   "start": 98.92,
+   "end": 105.4
+  },
+  {
+   "n": 18,
+   "speaker": "Nadia",
+   "en": "Bilingue, et en français, donc les enfants seraient en retard d'un an.",
+   "ar": "لغات، وبالفرنساوي، يبقى الولاد هيتأخروا سنة.",
+   "start": 106.3,
+   "end": 112.02
+  },
+  {
+   "n": 19,
+   "speaker": "Sara",
+   "en": "Ils seraient en retard, et ils apprendraient une langue, et ce n'est pas la même chose.",
+   "ar": "هيتأخروا، وهيتعلموا لغة، وده مش نفس الحاجة.",
+   "start": 112.92,
+   "end": 118.28
+  },
+  {
+   "n": 20,
+   "speaker": "Nadia",
+   "en": "Ce n'est pas la même chose pour toi, parce que ce n'est pas toi qui les aideras le soir.",
+   "ar": "ده مش نفس الحاجة بالنسبالك، لأن انتي مش اللي هتساعديهم بالليل.",
+   "start": 119.18,
+   "end": 124.86
+  },
+  {
+   "n": 21,
+   "speaker": "Sara",
+   "en": "C'est vrai, et c'est une vraie objection, et je la note.",
+   "ar": "ده صح، وده اعتراض حقيقي، وأنا بسجله.",
+   "start": 125.76,
+   "end": 130.24
+  },
+  {
+   "n": 22,
+   "speaker": "Omar",
+   "en": "On n'a pas besoin de trancher ce soir.",
+   "ar": "مش لازم نحسم النهارده.",
+   "start": 131.14,
+   "end": 133.7
+  },
+  {
+   "n": 23,
+   "speaker": "Nadia",
+   "en": "On a besoin de trancher ce soir, parce que la réponse doit partir vendredi.",
+   "ar": "لازم نحسم النهارده، لأن الرد لازم يمشي الجمعة.",
+   "start": 134.6,
+   "end": 139.76
+  },
+  {
+   "n": 24,
+   "speaker": "Sara",
+   "en": "Alors on décide ce soir, et on décide avec une méthode, pas avec de l'humeur.",
+   "ar": "يبقى نقرر النهارده، ونقرر بطريقة، مش بمزاج.",
+   "start": 140.66,
+   "end": 146.3
+  },
+  {
+   "n": 25,
+   "speaker": "Sara",
+   "en": "On écrit les trois choix sur une feuille, et on écrit ce que chacun perd et ce que chacun gagne.",
+   "ar": "هنكتب التلات اختيارات على ورقة، ونكتب كل واحد بيخسر إيه.",
+   "start": 147.2,
+   "end": 153.2
+  },
+  {
+   "n": 26,
+   "speaker": "Sara",
+   "en": "Partir deux ans, partir un an, ou rester et refuser l'offre.",
+   "ar": "نسافر سنتين، نسافر سنة، أو نفضل ونرفض العرض.",
+   "start": 154.1,
+   "end": 159.9
+  },
+  {
+   "n": 27,
+   "speaker": "Omar",
+   "en": "Rester, ce n'est pas un choix, c'est un refus.",
+   "ar": "نفضل، ده مش اختيار، ده رفض.",
+   "start": 160.8,
+   "end": 165.2
+  },
+  {
+   "n": 28,
+   "speaker": "Sara",
+   "en": "C'est un choix, et il faut l'écrire, sinon on ne le compare pas.",
+   "ar": "ده اختيار، ولازم يتكتب، وإلا مش هنقارنه.",
+   "start": 166.1,
+   "end": 170.94
+  },
+  {
+   "n": 29,
+   "speaker": "Nadia",
+   "en": "Alors écrivons, et commençons par ce que je perds.",
+   "ar": "يبقى نكتب، ونبدأ باللي أنا بخسره.",
+   "start": 171.84,
+   "end": 176.0
+  },
+  {
+   "n": 30,
+   "speaker": "Sara",
+   "en": "Commence, et sois précise, parce que le vague fait peur.",
+   "ar": "ابدئي، وكوني محددة، لأن المبهم بيخوّف.",
+   "start": 176.9,
+   "end": 181.38
+  },
+  {
+   "n": 31,
+   "speaker": "Nadia",
+   "en": "Je perds mon travail, et je perds mes deux sœurs, qui sont ici.",
+   "ar": "بخسر شغلي، وبخسر أختي الاتنين، اللي هنا.",
+   "start": 182.28,
+   "end": 188.52
+  },
+  {
+   "n": 32,
+   "speaker": "Omar",
+   "en": "Tu ne perds pas tes sœurs, tu les vois moins.",
+   "ar": "مش بتخسري أخواتك، بتشوفيهم أقل.",
+   "start": 189.42,
+   "end": 192.78
+  },
+  {
+   "n": 33,
+   "speaker": "Nadia",
+   "en": "Moins, c'est beaucoup quand on est trois et qu'on se voit tous les jours.",
+   "ar": "أقل، ده كتير لما نبقى تلاتة وبنشوف بعض كل يوم.",
+   "start": 193.68,
+   "end": 198.6
+  },
+  {
+   "n": 34,
+   "speaker": "Sara",
+   "en": "Alors on écrit : voir les sœurs moins souvent, et c'est une perte réelle.",
+   "ar": "يبقى نكتب: شوفان الأخوات أقل، وده خسارة حقيقية.",
+   "start": 199.5,
+   "end": 205.5
+  },
+  {
+   "n": 35,
+   "speaker": "Omar",
+   "en": "Et moi, je perds ma place ici, et je ne la retrouverai pas en rentrant.",
+   "ar": "وأنا بخسر مكاني هنا، ومش هرجعه لما أرجع.",
+   "start": 206.4,
+   "end": 211.8
+  },
+  {
+   "n": 36,
+   "speaker": "Nadia",
+   "en": "Tu ne la retrouverais pas, et c'est pour ça que l'offre est difficile.",
+   "ar": "مش هترجعه، وعشان كده العرض صعب.",
+   "start": 212.7,
+   "end": 217.38
+  },
+  {
+   "n": 37,
+   "speaker": "Sara",
+   "en": "Et les enfants, qu'est-ce qu'ils perdent ?",
+   "ar": "والولاد، بيخسروا إيه؟",
+   "start": 218.28,
+   "end": 220.72
+  },
+  {
+   "n": 38,
+   "speaker": "Nadia",
+   "en": "Leurs amis, leur rue, et l'habitude de parler arabe à l'école.",
+   "ar": "صحابهم، وشارعهم، وعادة إنهم يتكلموا عربي في المدرسة.",
+   "start": 221.62,
+   "end": 227.58
+  },
+  {
+   "n": 39,
+   "speaker": "Sara",
+   "en": "Ils perdent ça, et ils gagnent une langue qu'ils garderont toute leur vie, et une année qu'ils raconteront.",
+   "ar": "بيخسروا ده، وبيكسبوا لغة هتفضل معاهم طول عمرهم.",
+   "start": 228.48,
+   "end": 236.16
+  },
+  {
+   "n": 40,
+   "speaker": "Omar",
+   "en": "Une langue, ce n'est pas une rue.",
+   "ar": "اللغة مش شارع.",
+   "start": 237.06,
+   "end": 239.94
+  },
+  {
+   "n": 41,
+   "speaker": "Sara",
+   "en": "Ce n'est pas une rue, et c'est plus difficile à perdre.",
+   "ar": "مش شارع، وأصعب في الضياع.",
+   "start": 240.84,
+   "end": 244.4
+  },
+  {
+   "n": 42,
+   "speaker": "Nadia",
+   "en": "Alors on a trois pertes pour nous, et un gain pour eux, et c'est le calcul de tous les parents.",
+   "ar": "يبقى عندنا تلات خساير، ومكسب واحد.",
+   "start": 245.3,
+   "end": 251.98
+  },
+  {
+   "n": 43,
+   "speaker": "Sara",
+   "en": "Et le gain est pour les enfants, et les pertes sont pour nous.",
+   "ar": "والمكسب للولاد، والخساير علينا.",
+   "start": 252.88,
+   "end": 257.84
+  },
+  {
+   "n": 44,
+   "speaker": "Omar",
+   "en": "C'est toujours comme ça, dans une famille.",
+   "ar": "دي دايماً طريقة العيلة.",
+   "start": 258.74,
+   "end": 261.58
+  },
+  {
+   "n": 45,
+   "speaker": "Sara",
+   "en": "C'est toujours comme ça, et c'est pour ça qu'on décide à deux et pas tout seul.",
+   "ar": "دي دايماً الطريقة، وعشان كده بنقرر بالاتنين مش لوحدنا.",
+   "start": 262.48,
+   "end": 267.32
+  },
+  {
+   "n": 46,
+   "speaker": "Nadia",
+   "en": "Et si on part un an seulement ?",
+   "ar": "ولو سافرنا سنة بس؟",
+   "start": 268.22,
+   "end": 270.78
+  },
+  {
+   "n": 47,
+   "speaker": "Omar",
+   "en": "Un an, c'est possible, et le contrat serait renouvelé après, si l'essai est concluant.",
+   "ar": "سنة ممكنة، والعقد هيتجدد بعدها.",
+   "start": 271.68,
+   "end": 276.76
+  },
+  {
+   "n": 48,
+   "speaker": "Sara",
+   "en": "Alors la vraie question, c'est : est-ce qu'on revient ?",
+   "ar": "يبقى السؤال الحقيقي: هنرجع ولا لأ؟",
+   "start": 277.66,
+   "end": 281.62
+  },
+  {
+   "n": 49,
+   "speaker": "Nadia",
+   "en": "On revient, parce que la maison est ici.",
+   "ar": "هنرجع، لأن البيت هنا.",
+   "start": 282.52,
+   "end": 285.84
+  },
+  {
+   "n": 50,
+   "speaker": "Omar",
+   "en": "On revient, et on revient différents, et c'est ça qui fait peur.",
+   "ar": "هنرجع، وهنرجع مختلفين، وده اللي بيخوّف.",
+   "start": 286.74,
+   "end": 291.82
+  },
+  {
+   "n": 51,
+   "speaker": "Omar",
+   "en": "Les enfants parleront français entre eux, et nous, on ne comprendra pas tout, et on sourira quand même.",
+   "ar": "الولاد هيتكلموا فرنساوي مع بعض، وإحنا مش هنفهم كل حاجة.",
+   "start": 292.72,
+   "end": 299.92
+  },
+  {
+   "n": 52,
+   "speaker": "Nadia",
+   "en": "Ça, c'est la phrase la plus honnête de la soirée.",
+   "ar": "دي أصدق جملة في الليلة.",
+   "start": 300.82,
+   "end": 304.5
+  },
+  {
+   "n": 53,
+   "speaker": "Sara",
+   "en": "Alors on l'écrit aussi, et on décide quand même.",
+   "ar": "يبقى نكتبها كمان، ونقرر برضه.",
+   "start": 305.4,
+   "end": 308.72
+  },
+  {
+   "n": 54,
+   "speaker": "Omar",
+   "en": "Décider quand même, c'est ce qu'on fait depuis une heure.",
+   "ar": "نقرر برضه، ده اللي بنعمله من ساعة.",
+   "start": 309.62,
+   "end": 312.9
+  },
+  {
+   "n": 55,
+   "speaker": "Camille",
+   "en": "Nadia m'a raconté pour Lyon, et je n'ai pas dormi.",
+   "ar": "نادية قالتلي عن ليون، ومنمتش.",
+   "start": 313.8,
+   "end": 318.0
+  },
+  {
+   "n": 56,
+   "speaker": "Sara",
+   "en": "Tu n'as pas dormi parce que tu es contente, ou parce que tu as peur ?",
+   "ar": "منمتش عشان مبسوطة، ولا عشان خايفة؟",
+   "start": 318.9,
+   "end": 323.26
+  },
+  {
+   "n": 57,
+   "speaker": "Camille",
+   "en": "Les deux, et je préfère vous le dire maintenant que dans deux mois.",
+   "ar": "الاتنين، وبفضّل أقولكم دلوقتي مش بعد شهرين.",
+   "start": 324.16,
+   "end": 327.92
+  },
+  {
+   "n": 58,
+   "speaker": "Sara",
+   "en": "Dis-le maintenant, et dis-le en entier.",
+   "ar": "قوليها دلوقتي، وقوليها كلها.",
+   "start": 328.82,
+   "end": 332.74
+  },
+  {
+   "n": 59,
+   "speaker": "Camille",
+   "en": "Si vous partez, je reste, parce que mon travail est ici et que je ne peux pas le suivre.",
+   "ar": "لو سافرتم، أنا هفضل، لأن شغلي هنا ومش قادرة أمشي وراه.",
+   "start": 333.64,
+   "end": 340.0
+  },
+  {
+   "n": 60,
+   "speaker": "Sara",
+   "en": "Tu restes, et ce n'est pas un abandon, et personne ne dira ça.",
+   "ar": "هتفضلي، وده مش تخلي، ومحدش هيقول كده.",
+   "start": 340.9,
+   "end": 345.66
+  },
+  {
+   "n": 61,
+   "speaker": "Camille",
+   "en": "Quelqu'un le dira, et ce sera peut-être moi, dans un mauvais jour.",
+   "ar": "حد هيقول، ويمكن أكون أنا، في يوم وحش.",
+   "start": 346.56,
+   "end": 351.24
+  },
+  {
+   "n": 62,
+   "speaker": "Sara",
+   "en": "Alors on le dit maintenant, et on ne le dira plus après.",
+   "ar": "يبقى نقولها دلوقتي، ومش هنقولها بعدين.",
+   "start": 352.14,
+   "end": 355.74
+  },
+  {
+   "n": 63,
+   "speaker": "Camille",
+   "en": "J'aurais préféré que l'offre arrive l'année prochaine.",
+   "ar": "كنت أفضّل العرض يوصل السنة الجاية.",
+   "start": 356.64,
+   "end": 360.36
+  },
+  {
+   "n": 64,
+   "speaker": "Sara",
+   "en": "J'aurais préféré aussi, et l'offre est arrivée cette année.",
+   "ar": "كنت أفضّل كمان، والعرض وصل السنة دي.",
+   "start": 361.26,
+   "end": 364.7
+  },
+  {
+   "n": 65,
+   "speaker": "Camille",
+   "en": "J'aurais dû vous dire plus tôt que je ne partirais pas.",
+   "ar": "كان لازم أقولكم بدري إني مش هسافر.",
+   "start": 365.6,
+   "end": 369.32
+  },
+  {
+   "n": 66,
+   "speaker": "Sara",
+   "en": "Tu nous le dis maintenant, et maintenant, c'est tôt.",
+   "ar": "بتقوليه دلوقتي، ودلوقتي بدري.",
+   "start": 370.22,
+   "end": 373.74
+  },
+  {
+   "n": 67,
+   "speaker": "Camille",
+   "en": "Si j'avais su en janvier, j'aurais cherché un autre travail ici, et je l'aurais peut-être trouvé.",
+   "ar": "لو كنت عرفت في يناير، كنت دورت على شغل تاني هنا.",
+   "start": 374.64,
+   "end": 381.28
+  },
+  {
+   "n": 68,
+   "speaker": "Sara",
+   "en": "Si tu avais su, tu aurais cherché, et personne ne savait en janvier.",
+   "ar": "لو كنت عرفت، كنت دورت، ومحدش كان عارف في يناير.",
+   "start": 382.18,
+   "end": 387.34
+  },
+  {
+   "n": 69,
+   "speaker": "Camille",
+   "en": "Alors je chercherai maintenant, et je trouverai peut-être.",
+   "ar": "يبقى هدور دلوقتي، ويمكن ألاقي.",
+   "start": 388.24,
+   "end": 393.24
+  },
+  {
+   "n": 70,
+   "speaker": "Sara",
+   "en": "Tu chercheras, et tu trouveras, et ce sera une bonne raison de rester.",
+   "ar": "هتدوري، وهتلاقي، وده سبب كويس تفضلي.",
+   "start": 394.14,
+   "end": 399.3
+  },
+  {
+   "n": 71,
+   "speaker": "Camille",
+   "en": "Et les enfants ? Ils m'appelleront ?",
+   "ar": "والولاد؟ هيكلموني؟",
+   "start": 400.2,
+   "end": 402.48
+  },
+  {
+   "n": 72,
+   "speaker": "Sara",
+   "en": "Ils t'appelleront, et ils t'appelleront moins, et ce sera normal.",
+   "ar": "هيكلموك، وهيكلموك أقل، وده طبيعي.",
+   "start": 403.38,
+   "end": 408.34
+  },
+  {
+   "n": 73,
+   "speaker": "Camille",
+   "en": "Normal, et triste, et les deux ensemble.",
+   "ar": "طبيعي، وحزين، والاتنين مع بعض.",
+   "start": 409.24,
+   "end": 413.64
+  },
+  {
+   "n": 74,
+   "speaker": "Sara",
+   "en": "Les deux ensemble, comme presque tout dans une famille.",
+   "ar": "الاتنين مع بعض، زي تقريباً كل حاجة في العيلة.",
+   "start": 414.54,
+   "end": 418.46
+  },
+  {
+   "n": 75,
+   "speaker": "Camille",
+   "en": "Si vous partez, j'aurai une chambre vide, et je ne sais pas quoi en faire.",
+   "ar": "لو سافرتم، هيبقى عندي أوضة فاضية، ومش عارفة أعمل فيها إيه.",
+   "start": 419.36,
+   "end": 424.76
+  },
+  {
+   "n": 76,
+   "speaker": "Sara",
+   "en": "Tu en feras une chambre d'amis, et elle sera pleine deux fois par an.",
+   "ar": "هتعمليها أوضة ضيوف، وهتمتلي مرتين في السنة.",
+   "start": 425.66,
+   "end": 430.42
+  },
+  {
+   "n": 77,
+   "speaker": "Camille",
+   "en": "Deux fois par an, c'est peu.",
+   "ar": "مرتين في السنة قليل.",
+   "start": 431.32,
+   "end": 434.08
+  },
+  {
+   "n": 78,
+   "speaker": "Sara",
+   "en": "C'est peu, et c'est plus que zéro, et c'est ce qu'on peut promettre.",
+   "ar": "قليل، وأكتر من صفر، وده اللي نقدر نوعد بيه.",
+   "start": 434.98,
+   "end": 440.02
+  },
+  {
+   "n": 79,
+   "speaker": "Camille",
+   "en": "Alors je ne dirai plus rien contre le départ.",
+   "ar": "يبقى مش هقول حاجة تانية ضد السفر.",
+   "start": 440.92,
+   "end": 444.76
+  },
+  {
+   "n": 80,
+   "speaker": "Sara",
+   "en": "Tu peux dire quelque chose contre, et on écoutera.",
+   "ar": "ممكن تقولي حاجة ضد، وهنسمع.",
+   "start": 445.66,
+   "end": 449.42
+  },
+  {
+   "n": 81,
+   "speaker": "Camille",
+   "en": "J'ai dit ce que j'avais à dire, et ça m'a fait du bien.",
+   "ar": "قلت اللي عندي، وده ريّحني.",
+   "start": 450.32,
+   "end": 454.52
+  },
+  {
+   "n": 82,
+   "speaker": "Sara",
+   "en": "Alors on le dira à Omar ce soir, et on le dira ensemble.",
+   "ar": "يبقى نقولها لعمر النهارده، ونقولها مع بعض.",
+   "start": 455.42,
+   "end": 459.9
+  },
+  {
+   "n": 83,
+   "speaker": "Sara",
+   "en": "Sans reproche, parce qu'un reproche d'aujourd'hui devient une dispute dans deux ans.",
+   "ar": "من غير عتاب، لأن عتاب النهارده بيبقى خناقة بعد سنتين.",
+   "start": 460.8,
+   "end": 466.36
+  },
+  {
+   "n": 84,
+   "speaker": "Camille",
+   "en": "Si j'avais su, j'aurais dit tout ça la semaine dernière.",
+   "ar": "لو كنت عرفت، كنت قلت ده كله الأسبوع اللي فات.",
+   "start": 467.26,
+   "end": 471.38
+  },
+  {
+   "n": 85,
+   "speaker": "Sara",
+   "en": "Si tu l'avais dit la semaine dernière, on aurait eu une semaine de plus.",
+   "ar": "لو كنت قلتيه الأسبوع اللي فات، كان عندنا أسبوع زيادة.",
+   "start": 472.28,
+   "end": 476.76
+  },
+  {
+   "n": 86,
+   "speaker": "Camille",
+   "en": "Une semaine de plus, et la décision serait la même.",
+   "ar": "أسبوع زيادة، والقرار هو هو.",
+   "start": 477.66,
+   "end": 481.7
+  },
+  {
+   "n": 87,
+   "speaker": "Sara",
+   "en": "La même décision, et un meilleur départ.",
+   "ar": "نفس القرار، وسفر أحسن.",
+   "start": 482.6,
+   "end": 486.28
+  },
+  {
+   "n": 88,
+   "speaker": "Camille",
+   "en": "Alors appelons-le maintenant, et je reste avec vous.",
+   "ar": "يبقى نكلمه دلوقتي، وأنا هفضل معاكم.",
+   "start": 487.18,
+   "end": 491.1
+  },
+  {
+   "n": 89,
+   "speaker": "Sara",
+   "en": "Reste avec nous, et dis-lui ce que tu viens de me dire.",
+   "ar": "فضلي معانا، وقوليله اللي قلتيلي.",
+   "start": 492.0,
+   "end": 495.6
+  },
+  {
+   "n": 90,
+   "speaker": "Camille",
+   "en": "Je vais le dire, et je vais pleurer un peu, et ce n'est pas grave.",
+   "ar": "هقوله، وهعيّط شويّة، ومفيش مشكلة.",
+   "start": 496.5,
+   "end": 501.06
+  },
+  {
+   "n": 91,
+   "speaker": "Sara",
+   "en": "Ce n'est pas grave, et les larmes d'aujourd'hui évitent les reproches de demain.",
+   "ar": "مفيش مشكلة، ودموع النهارده بتمنع عتاب بكرة.",
+   "start": 501.96,
+   "end": 507.6
+  },
+  {
+   "n": 92,
+   "speaker": "Camille",
+   "en": "Tu parles comme une grand-mère, et tu as trente ans.",
+   "ar": "بتتكلمي زي ست كبيرة، وعندك تلاتين سنة.",
+   "start": 508.5,
+   "end": 512.38
+  },
+  {
+   "n": 93,
+   "speaker": "Sara",
+   "en": "Je parle comme quelqu'un qui a déjà déménagé deux fois, et qui sait ce qui reste.",
+   "ar": "بتكلم زي حد نقل مرتين، وعارف اللي بيفضل.",
+   "start": 513.28,
+   "end": 518.52
+  },
+  {
+   "n": 94,
+   "speaker": "Camille",
+   "en": "Et qu'est-ce qui reste ?",
+   "ar": "وبيفضل إيه؟",
+   "start": 519.42,
+   "end": 521.26
+  },
+  {
+   "n": 95,
+   "speaker": "Sara",
+   "en": "Les gens qui appellent, et pas les gens qui promettent d'appeler.",
+   "ar": "الناس اللي بتتصل، مش الناس اللي بتوعد تتصل.",
+   "start": 522.16,
+   "end": 526.44
+  },
+  {
+   "n": 96,
+   "speaker": "Camille",
+   "en": "Alors j'appellerai, et je ne promettrai rien.",
+   "ar": "يبقى هتصل، ومش هوعد بحاجة.",
+   "start": 527.34,
+   "end": 531.26
+  },
+  {
+   "n": 97,
+   "speaker": "Sara",
+   "en": "C'est la meilleure phrase de la soirée, et tu l'as dite sans réfléchir.",
+   "ar": "دي أحسن جملة في الليلة، وقلتيها من غير تفكير.",
+   "start": 532.16,
+   "end": 536.96
+  },
+  {
+   "n": 98,
+   "speaker": "Camille",
+   "en": "Sans réfléchir, comme tout ce qui est vrai.",
+   "ar": "من غير تفكير، زي كل حاجة صح.",
+   "start": 537.86,
+   "end": 541.66
+  },
+  {
+   "n": 99,
+   "speaker": "Sara",
+   "en": "Appelons Omar, et finissons cette soirée avec une décision.",
+   "ar": "نكلم عمر، ونخلص الليلة دي بقرار.",
+   "start": 542.56,
+   "end": 547.24
+  },
+  {
+   "n": 100,
+   "speaker": "Omar",
+   "en": "Camille a parlé pendant vingt minutes, et elle a tout dit.",
+   "ar": "كاميل اتكلمت عشرين دقيقة، وقالت كل حاجة.",
+   "start": 548.14,
+   "end": 552.62
+  },
+  {
+   "n": 101,
+   "speaker": "Sara",
+   "en": "Elle a tout dit, et elle n'a rien reproché.",
+   "ar": "قالت كل حاجة، وماعتبتش على حاجة.",
+   "start": 553.52,
+   "end": 556.64
+  },
+  {
+   "n": 102,
+   "speaker": "Omar",
+   "en": "Elle a dit qu'elle resterait, et qu'elle appellerait.",
+   "ar": "قالت إنها هتفضل، وإنها هتصل.",
+   "start": 557.54,
+   "end": 560.86
+  },
+  {
+   "n": 103,
+   "speaker": "Nadia",
+   "en": "C'est mieux que ce que j'attendais.",
+   "ar": "ده أحسن من اللي كنت متوقعة.",
+   "start": 561.76,
+   "end": 563.88
+  },
+  {
+   "n": 104,
+   "speaker": "Sara",
+   "en": "Alors on peut décider, et on décide maintenant.",
+   "ar": "يبقى نقدر نقرر، ونقرر دلوقتي.",
+   "start": 564.78,
+   "end": 569.34
+  },
+  {
+   "n": 105,
+   "speaker": "Omar",
+   "en": "Si nous partons, nous partons en septembre, et nous revenons dans un an.",
+   "ar": "لو سافرنا، نسافر سبتمبر، ونرجع بعد سنة.",
+   "start": 570.24,
+   "end": 575.6
+  },
+  {
+   "n": 106,
+   "speaker": "Nadia",
+   "en": "Un an, et on prolonge seulement si tout va bien.",
+   "ar": "سنة، وبنمدد بس لو كله تمام.",
+   "start": 576.5,
+   "end": 580.22
+  },
+  {
+   "n": 107,
+   "speaker": "Sara",
+   "en": "Un an, avec une clause écrite de retour, et pas une promesse orale.",
+   "ar": "سنة، مع بند مكتوب للرجوع، مش وعد شفهي.",
+   "start": 581.12,
+   "end": 586.32
+  },
+  {
+   "n": 108,
+   "speaker": "Omar",
+   "en": "La clause sera écrite dans le contrat, et je demanderai une copie.",
+   "ar": "البند هيتكتب في العقد، وهطلب نسخة.",
+   "start": 587.22,
+   "end": 591.86
+  },
+  {
+   "n": 109,
+   "speaker": "Nadia",
+   "en": "Et l'appartement d'ici ?",
+   "ar": "والشقة اللي هنا؟",
+   "start": 592.76,
+   "end": 594.68
+  },
+  {
+   "n": 110,
+   "speaker": "Omar",
+   "en": "Il sera loué, et on gardera un petit appartement pour les retours.",
+   "ar": "هتتأجر، وهنحتفظ بشقة صغيرة للرجوع.",
+   "start": 595.58,
+   "end": 600.94
+  },
+  {
+   "n": 111,
+   "speaker": "Sara",
+   "en": "Un petit appartement coûte de l'argent, et il coûte moins qu'un regret, et nous pouvons le payer.",
+   "ar": "الشقة الصغيرة بتكلف فلوس، وبتكلف أقل من الندم.",
+   "start": 601.84,
+   "end": 608.84
+  },
+  {
+   "n": 112,
+   "speaker": "Nadia",
+   "en": "Alors on le garde, et on le meublera avec ce dont on a besoin.",
+   "ar": "يبقى نحتفظ بيها، وهنفرشها باللي محتاجينه.",
+   "start": 609.74,
+   "end": 614.3
+  },
+  {
+   "n": 113,
+   "speaker": "Omar",
+   "en": "Et si je perds le poste à la fin de l'année ?",
+   "ar": "ولو خسرت الوظيفة في آخر السنة؟",
+   "start": 615.2,
+   "end": 618.12
+  },
+  {
+   "n": 114,
+   "speaker": "Sara",
+   "en": "Alors tu auras deux ans d'expérience dans une autre langue, et ce n'est pas rien.",
+   "ar": "يبقى هيبقى عندك سنتين خبرة بلغة تانية، وده مش قليل.",
+   "start": 619.02,
+   "end": 624.02
+  },
+  {
+   "n": 115,
+   "speaker": "Omar",
+   "en": "Ce n'est pas rien, et ce n'est pas un poste.",
+   "ar": "ده مش قليل، وده مش وظيفة.",
+   "start": 624.92,
+   "end": 628.04
+  },
+  {
+   "n": 116,
+   "speaker": "Nadia",
+   "en": "Rien n'est un poste, sauf le poste.",
+   "ar": "مفيش حاجة وظيفة، إلا الوظيفة.",
+   "start": 628.94,
+   "end": 632.54
+  },
+  {
+   "n": 117,
+   "speaker": "Sara",
+   "en": "Alors on écrit aussi le risque, et on l'accepte en le connaissant.",
+   "ar": "يبقى نكتب المخاطرة كمان، ونقبلها وإحنا عارفينها.",
+   "start": 633.44,
+   "end": 638.0
+  },
+  {
+   "n": 118,
+   "speaker": "Omar",
+   "en": "J'aurais dû négocier un contrat de trois ans, et je ne l'ai pas fait.",
+   "ar": "كان لازم أفاوض على عقد تلات سنين، ومعملتهاش.",
+   "start": 638.9,
+   "end": 643.54
+  },
+  {
+   "n": 119,
+   "speaker": "Sara",
+   "en": "J'aurais dû te le dire lundi, et je ne l'ai pas fait non plus.",
+   "ar": "كان لازم أقولك الاتنين، وأنا كمان معملتهاش.",
+   "start": 644.44,
+   "end": 648.4
+  },
+  {
+   "n": 120,
+   "speaker": "Nadia",
+   "en": "Alors on est deux à avoir des regrets, et ça s'équilibre.",
+   "ar": "يبقى إحنا الاتنين عندنا ندم، وده بيتعادل.",
+   "start": 649.3,
+   "end": 653.94
+  },
+  {
+   "n": 121,
+   "speaker": "Sara",
+   "en": "Ça s'équilibre, et ça n'excuse rien, mais ça aide à décider.",
+   "ar": "بيتعادل، ومش بيعذر حاجة، بس بيساعد في القرار.",
+   "start": 654.84,
+   "end": 660.16
+  },
+  {
+   "n": 122,
+   "speaker": "Omar",
+   "en": "Si nous étions restés ici, nous aurions eu la même vie pendant deux ans, et la même peur aussi.",
+   "ar": "لو كنا فضلنا هنا، كان عندنا نفس الحياة سنتين.",
+   "start": 661.06,
+   "end": 667.98
+  },
+  {
+   "n": 123,
+   "speaker": "Nadia",
+   "en": "La même vie, et pas la même. Les enfants auraient grandi quand même.",
+   "ar": "نفس الحياة، ومش نفسها. الولاد كانوا هيكبروا برضه.",
+   "start": 668.88,
+   "end": 674.16
+  },
+  {
+   "n": 124,
+   "speaker": "Sara",
+   "en": "Ils auraient grandi, et ils auraient grandi ici, et c'est tout ce qu'on sait.",
+   "ar": "كانوا هيكبروا، وكانوا هيكبروا هنا، وده كل اللي نعرفه.",
+   "start": 675.06,
+   "end": 680.78
+  },
+  {
+   "n": 125,
+   "speaker": "Omar",
+   "en": "Alors la décision est prise ?",
+   "ar": "يبقى القرار اتاخد؟",
+   "start": 681.68,
+   "end": 683.96
+  },
+  {
+   "n": 126,
+   "speaker": "Nadia",
+   "en": "Elle est prise, et il faut la dire aux enfants ce soir.",
+   "ar": "اتاخد، ولازم نقوله للولاد النهارده.",
+   "start": 684.86,
+   "end": 689.02
+  },
+  {
+   "n": 127,
+   "speaker": "Sara",
+   "en": "Dites-la-leur simplement, et dites-leur qu'ils peuvent avoir peur.",
+   "ar": "قولوهلهم ببساطة، وقولولهم إنهم ممكن يخافوا.",
+   "start": 689.92,
+   "end": 694.4
+  },
+  {
+   "n": 128,
+   "speaker": "Omar",
+   "en": "Ils vont demander si on revient.",
+   "ar": "هيسألوا إذا كنا هنرجع.",
+   "start": 695.3,
+   "end": 697.5
+  },
+  {
+   "n": 129,
+   "speaker": "Nadia",
+   "en": "Alors répondez oui, et ajoutez la date.",
+   "ar": "يبقى ردوا أيوه، وضيفوا التاريخ.",
+   "start": 698.4,
+   "end": 701.88
+  },
+  {
+   "n": 130,
+   "speaker": "Sara",
+   "en": "Une date, c'est ce qui transforme une peur en projet, et un projet en calendrier.",
+   "ar": "التاريخ هو اللي بيحول الخوف لمشروع.",
+   "start": 702.78,
+   "end": 709.06
+  },
+  {
+   "n": 131,
+   "speaker": "Omar",
+   "en": "Septembre prochain, nous reviendrons ici, et nous le leur dirons.",
+   "ar": "سبتمبر الجاي، هنرجع هنا، وهنقولهم.",
+   "start": 709.96,
+   "end": 714.84
+  },
+  {
+   "n": 132,
+   "speaker": "Nadia",
+   "en": "Et si tout va bien, on prolonge, et on le leur dira aussi.",
+   "ar": "ولو كله تمام، بنمدد، وهنقولهم كمان.",
+   "start": 715.74,
+   "end": 720.18
+  },
+  {
+   "n": 133,
+   "speaker": "Sara",
+   "en": "Dites-leur les deux versions, parce qu'un enfant préfère une vérité compliquée à un mensonge simple.",
+   "ar": "قولولهم النسختين، لأن الطفل بيفضّل حقيقة معقدة على كذبة بسيطة.",
+   "start": 721.08,
+   "end": 728.24
+  },
+  {
+   "n": 134,
+   "speaker": "Omar",
+   "en": "Tu as toujours une phrase pour tout.",
+   "ar": "عندك دايماً جملة لكل حاجة.",
+   "start": 729.14,
+   "end": 731.86
+  },
+  {
+   "n": 135,
+   "speaker": "Sara",
+   "en": "J'ai une phrase pour tout, et je me trompe souvent, et je le dis.",
+   "ar": "عندي جملة لكل حاجة، وبغلط كتير، وبقول كده.",
+   "start": 732.76,
+   "end": 737.68
+  },
+  {
+   "n": 136,
+   "speaker": "Nadia",
+   "en": "Alors dis-nous la phrase du départ.",
+   "ar": "يبقى قوليلنا جملة السفر.",
+   "start": 738.58,
+   "end": 741.46
+  },
+  {
+   "n": 137,
+   "speaker": "Sara",
+   "en": "On ne part pas pour être heureux, on part pour revenir différents.",
+   "ar": "مش بنسافر عشان نبقى مبسوطين، بنسافر عشان نرجع مختلفين.",
+   "start": 742.36,
+   "end": 747.52
+  },
+  {
+   "n": 138,
+   "speaker": "Omar",
+   "en": "Différents, et ensemble.",
+   "ar": "مختلفين، ومع بعض.",
+   "start": 748.42,
+   "end": 751.62
+  },
+  {
+   "n": 139,
+   "speaker": "Sara",
+   "en": "Différents et ensemble, et c'est tout ce qu'on peut promettre à une famille.",
+   "ar": "مختلفين ومع بعض، وده كل اللي نقدر نوعد بيه عيلة.",
+   "start": 752.52,
+   "end": 757.48
+  },
+  {
+   "n": 140,
+   "speaker": "Omar",
+   "en": "On part en septembre, et on commence à préparer demain.",
+   "ar": "نسافر سبتمبر، ونبدأ نجهز بكرة.",
+   "start": 758.38,
+   "end": 763.3
+  },
+  {
+   "n": 141,
+   "speaker": "Sara",
+   "en": "Demain, on écrit la liste, et on la fait à trois.",
+   "ar": "بكرة، نكتب القايمة، ونعملها بتلاتة.",
+   "start": 764.2,
+   "end": 768.04
+  },
+  {
+   "n": 142,
+   "speaker": "Sara",
+   "en": "Deux jours plus tard, la réponse est partie, et la maison a changé de rythme.",
+   "ar": "بعد يومين، الرد مشي، والبيت غير إيقاعه.",
+   "start": 768.94,
+   "end": 774.7
+  },
+  {
+   "n": 143,
+   "speaker": "Nadia",
+   "en": "Les enfants ont demandé si on revient, et ils ont demandé la date deux fois.",
+   "ar": "الولاد سألوا إذا كنا هنرجع، وسألوا عن التاريخ مرتين.",
+   "start": 775.6,
+   "end": 782.0
+  },
+  {
+   "n": 144,
+   "speaker": "Sara",
+   "en": "Ils l'ont demandée deux fois parce que la première réponse ne les a pas rassurés.",
+   "ar": "سألوا مرتين لأن الرد الأول مطمنهمش.",
+   "start": 782.9,
+   "end": 788.78
+  },
+  {
+   "n": 145,
+   "speaker": "Nadia",
+   "en": "Alors je l'ai répétée trois fois, et j'ai écrit la date sur le frigo.",
+   "ar": "يبقى كررتها تلات مرات، وكتبت التاريخ على التلاجة.",
+   "start": 789.68,
+   "end": 794.88
+  },
+  {
+   "n": 146,
+   "speaker": "Sara",
+   "en": "Sur le frigo, c'est la meilleure place, parce qu'on le voit cent fois par jour.",
+   "ar": "على التلاجة أحسن مكان، لأننا بنشوفها مية مرة في اليوم.",
+   "start": 795.78,
+   "end": 800.86
+  },
+  {
+   "n": 147,
+   "speaker": "Nadia",
+   "en": "Ils ont arrêté de demander après ça.",
+   "ar": "بطلوا يسألوا بعد كده.",
+   "start": 801.76,
+   "end": 804.92
+  },
+  {
+   "n": 148,
+   "speaker": "Omar",
+   "en": "Le contrat est arrivé hier, et la clause de retour est écrite, et elle est claire.",
+   "ar": "العقد وصل امبارح، وبند الرجوع مكتوب، وهو واضح.",
+   "start": 805.82,
+   "end": 811.5
+  },
+  {
+   "n": 149,
+   "speaker": "Sara",
+   "en": "Alors la décision est solide, et elle ne dépend plus de la mémoire de personne.",
+   "ar": "يبقى القرار متين، ومبقاش معتمد على ذاكرة حد.",
+   "start": 812.4,
+   "end": 817.84
+  },
+  {
+   "n": 150,
+   "speaker": "Omar",
+   "en": "J'aurais préféré un contrat de trois ans, et j'ai accepté deux.",
+   "ar": "كنت أفضّل عقد تلات سنين، وقبلت سنتين.",
+   "start": 818.74,
+   "end": 823.5
+  },
+  {
+   "n": 151,
+   "speaker": "Nadia",
+   "en": "Deux ans avec une clause, c'est mieux que trois sans.",
+   "ar": "سنتين مع بند أحسن من تلاتة من غيره.",
+   "start": 824.4,
+   "end": 828.76
+  },
+  {
+   "n": 152,
+   "speaker": "Sara",
+   "en": "C'est exactement ça, et c'est une phrase à retenir pour les négociations.",
+   "ar": "بالظبط، ودي جملة تتحفظ للمفاوضات.",
+   "start": 829.66,
+   "end": 834.78
+  },
+  {
+   "n": 153,
+   "speaker": "Omar",
+   "en": "Camille a appelé hier soir, et elle a parlé vingt minutes encore.",
+   "ar": "كاميل اتصلت امبارح بالليل، واتكلمت عشرين دقيقة كمان.",
+   "start": 835.68,
+   "end": 841.2
+  },
+  {
+   "n": 154,
+   "speaker": "Sara",
+   "en": "Et elle va bien ?",
+   "ar": "وهي كويسة؟",
+   "start": 842.1,
+   "end": 843.98
+  },
+  {
+   "n": 155,
+   "speaker": "Omar",
+   "en": "Elle va bien, et elle a déjà cherché un travail ici, et elle a un entretien.",
+   "ar": "هي كويسة، ودورت على شغل هنا خلاص، وعندها انترفيو.",
+   "start": 844.88,
+   "end": 850.12
+  },
+  {
+   "n": 156,
+   "speaker": "Sara",
+   "en": "Alors elle ne restera pas à nous attendre, et c'est mieux pour tout le monde.",
+   "ar": "يبقى مش هتفضل تستنانا، وده أحسن للكل.",
+   "start": 851.02,
+   "end": 855.42
+  },
+  {
+   "n": 157,
+   "speaker": "Nadia",
+   "en": "Elle a dit qu'elle viendrait deux fois par an, et qu'elle ne promettrait rien d'autre.",
+   "ar": "قالت إنها هتيجي مرتين في السنة، ومش هتوعد بحاجة تانية.",
+   "start": 856.32,
+   "end": 861.72
+  },
+  {
+   "n": 158,
+   "speaker": "Sara",
+   "en": "Deux fois par an, et des appels, et c'est une relation qui tient.",
+   "ar": "مرتين في السنة، ومكالمات، ودي علاقة بتصمد.",
+   "start": 862.62,
+   "end": 867.5
+  },
+  {
+   "n": 159,
+   "speaker": "Omar",
+   "en": "Les enfants ont commencé le français le soir, une heure par jour.",
+   "ar": "الولاد بدأوا فرنساوي بالليل، ساعة في اليوم.",
+   "start": 868.4,
+   "end": 873.72
+  },
+  {
+   "n": 160,
+   "speaker": "Sara",
+   "en": "Une heure par jour, et ils arriveront en septembre avec trois mois d'avance sur les autres.",
+   "ar": "ساعة في اليوم، وهييجوا سبتمبر بتلات شهور سبق.",
+   "start": 874.62,
+   "end": 880.74
+  },
+  {
+   "n": 161,
+   "speaker": "Nadia",
+   "en": "Ils se moquent de moi quand je prononce mal.",
+   "ar": "بيتريقوا عليّا لما أنطق غلط.",
+   "start": 881.64,
+   "end": 884.84
+  },
+  {
+   "n": 162,
+   "speaker": "Sara",
+   "en": "Laisse-les se moquer, et moque-toi d'eux, et la langue deviendra un jeu.",
+   "ar": "سيبهُم يتريقوا، واتريقي منهم، واللغة هتبقى لعبة.",
+   "start": 885.74,
+   "end": 891.46
+  },
+  {
+   "n": 163,
+   "speaker": "Omar",
+   "en": "Et toi, tu viendras nous voir ?",
+   "ar": "وانتي، هتيجي تشوفينا؟",
+   "start": 892.36,
+   "end": 894.8
+  },
+  {
+   "n": 164,
+   "speaker": "Sara",
+   "en": "Je viendrai en janvier, je resterai une semaine, et je repartirai avec des photos.",
+   "ar": "هجي في يناير، وهقعد أسبوع، وأمشي.",
+   "start": 895.7,
+   "end": 902.3
+  },
+  {
+   "n": 165,
+   "speaker": "Sara",
+   "en": "Une semaine, c'est long quand on la prépare, et court quand on la vit.",
+   "ar": "أسبوع كتير لما نجهزه، وقليل لما نعيشه.",
+   "start": 903.2,
+   "end": 908.16
+  },
+  {
+   "n": 166,
+   "speaker": "Sara",
+   "en": "Et maintenant, la grammaire, parce que vous avez entendu beaucoup de j'aurais.",
+   "ar": "ودلوقتي القواعد، لأنكم سمعتوا «كنت» كتير.",
+   "start": 909.06,
+   "end": 913.9
+  },
+  {
+   "n": 167,
+   "speaker": "Nadia",
+   "en": "J'aurais dû, j'aurais préféré, j'aurais dit.",
+   "ar": "كان لازم، كنت أفضّل، كنت قلت.",
+   "start": 914.8,
+   "end": 919.56
+  },
+  {
+   "n": 168,
+   "speaker": "Sara",
+   "en": "J'aurais dû, c'est un regret, et il ne change rien, et il soulage quand même.",
+   "ar": "«كان لازم» ندم، ومش بيغير حاجة، وبيريّح برضه.",
+   "start": 920.46,
+   "end": 926.1
+  },
+  {
+   "n": 169,
+   "speaker": "Omar",
+   "en": "J'aurais préféré, c'est un regret plus doux, et il dit ce qu'on voulait.",
+   "ar": "«كنت أفضّل» ندم أهدى، وبيقول كنا عايزين إيه.",
+   "start": 927.0,
+   "end": 932.32
+  },
+  {
+   "n": 170,
+   "speaker": "Sara",
+   "en": "Et si avec le plus-que-parfait ?",
+   "ar": "و«لو» مع الماضي الأسبق؟",
+   "start": 933.22,
+   "end": 935.78
+  },
+  {
+   "n": 171,
+   "speaker": "Nadia",
+   "en": "Si j'avais su, j'aurais cherché un autre travail.",
+   "ar": "لو كنت عرفت، كنت دورت على شغل تاني.",
+   "start": 936.68,
+   "end": 940.68
+  },
+  {
+   "n": 172,
+   "speaker": "Sara",
+   "en": "Si tu l'avais dit, on aurait eu une semaine de plus.",
+   "ar": "لو كنت قلتيه، كان عندنا أسبوع زيادة.",
+   "start": 941.58,
+   "end": 945.42
+  },
+  {
+   "n": 173,
+   "speaker": "Omar",
+   "en": "Si nous étions restés, nous aurions eu la même vie.",
+   "ar": "لو كنا فضلنا، كان عندنا نفس الحياة.",
+   "start": 946.32,
+   "end": 949.92
+  },
+  {
+   "n": 174,
+   "speaker": "Sara",
+   "en": "Trois phrases, et deux temps dans chacune, et c'est tout le mécanisme.",
+   "ar": "تلات جمل، وزمنين في كل واحدة، وده كل الميكانيزم.",
+   "start": 950.82,
+   "end": 955.9
+  },
+  {
+   "n": 175,
+   "speaker": "Nadia",
+   "en": "Donc et par conséquent, c'est pour conclure ?",
+   "ar": "«يبقى» و«وبالتالي» للخاتمة؟",
+   "start": 956.8,
+   "end": 960.88
+  },
+  {
+   "n": 176,
+   "speaker": "Sara",
+   "en": "Pour conclure, et pour montrer qu'on a décidé après avoir réfléchi.",
+   "ar": "للخاتمة، وللتوضيح إننا قررنا بعد تفكير.",
+   "start": 961.78,
+   "end": 966.38
+  },
+  {
+   "n": 177,
+   "speaker": "Omar",
+   "en": "Nous avons donc décidé de partir, et par conséquent nous préparons tout.",
+   "ar": "يبقى قررنا نسافر، وبالتالي بنجهز كل حاجة.",
+   "start": 967.28,
+   "end": 973.44
+  },
+  {
+   "n": 178,
+   "speaker": "Sara",
+   "en": "Deux mots, et une décision devient une logique.",
+   "ar": "كلمتين، والقرار بيبقى منطق.",
+   "start": 974.34,
+   "end": 978.26
+  },
+  {
+   "n": 179,
+   "speaker": "Nadia",
+   "en": "Alors la décision est finie, et le travail commence.",
+   "ar": "يبقى القرار خلص، والشغل بدأ.",
+   "start": 979.16,
+   "end": 983.48
+  },
+  {
+   "n": 180,
+   "speaker": "Sara",
+   "en": "La décision est finie, et le travail commence, et c'est la meilleure partie.",
+   "ar": "القرار خلص، والشغل بدأ، ودي أحسن حتة.",
+   "start": 984.38,
+   "end": 990.34
+  },
+  {
+   "n": 181,
+   "speaker": "Sara",
+   "en": "J'aurais dû en parler plus tôt.",
+   "ar": "كان لازم أتكلم بدري.",
+   "start": 991.24,
+   "end": 993.16
+  },
+  {
+   "n": 182,
+   "speaker": "Sara",
+   "en": "J'aurais préféré rester ici.",
+   "ar": "كنت أفضّل أبقى هنا.",
+   "start": 994.06,
+   "end": 996.74
+  },
+  {
+   "n": 183,
+   "speaker": "Sara",
+   "en": "Si j'avais su, j'aurais cherché un autre travail.",
+   "ar": "لو كنت عرفت، كنت دورت على شغل تاني.",
+   "start": 997.64,
+   "end": 1001.44
+  },
+  {
+   "n": 184,
+   "speaker": "Sara",
+   "en": "Si tu l'avais dit, on aurait eu une semaine de plus.",
+   "ar": "لو كنت قلتيه، كان عندنا أسبوع زيادة.",
+   "start": 1002.34,
+   "end": 1006.1
+  },
+  {
+   "n": 185,
+   "speaker": "Sara",
+   "en": "Nous avons donc décidé de partir.",
+   "ar": "يبقى قررنا نسافر.",
+   "start": 1007.0,
+   "end": 1009.92
+  },
+  {
+   "n": 186,
+   "speaker": "Sara",
+   "en": "Par conséquent, nous préparons tout maintenant.",
+   "ar": "وبالتالي، بنجهز كل حاجة دلوقتي.",
+   "start": 1010.82,
+   "end": 1013.98
+  },
+  {
+   "n": 187,
+   "speaker": "Sara",
+   "en": "La clause de retour a été écrite dans le contrat.",
+   "ar": "بند الرجوع اتكتب في العقد.",
+   "start": 1014.88,
+   "end": 1019.52
+  },
+  {
+   "n": 188,
+   "speaker": "Sara",
+   "en": "Une date transforme une peur en projet.",
+   "ar": "التاريخ بيحول الخوف لمشروع.",
+   "start": 1020.42,
+   "end": 1024.14
+  },
+  {
+   "n": 189,
+   "speaker": "Sara",
+   "en": "On ne part pas pour être heureux, on part pour revenir différents.",
+   "ar": "مش بنسافر عشان نبقى مبسوطين، بنسافر عشان نرجع مختلفين.",
+   "start": 1025.04,
+   "end": 1030.4
+  },
+  {
+   "n": 190,
+   "speaker": "Sara",
+   "en": "Deux ans avec une clause valent mieux que trois sans.",
+   "ar": "سنتين مع بند أحسن من تلاتة من غيره.",
+   "start": 1031.3,
+   "end": 1035.62
+  },
+  {
+   "n": 191,
+   "speaker": "Sara",
+   "en": "La famille a décidé, et elle part en septembre.",
+   "ar": "العيلة قررت، وهتسافر سبتمبر.",
+   "start": 1036.52,
+   "end": 1040.24
+  },
+  {
+   "n": 192,
+   "speaker": "Sara",
+   "en": "La semaine prochaine, le podcast change de forme, et Sara commence seule.",
+   "ar": "الأسبوع الجاي، البودكاست بيغير شكله، وسارة بتبدأ لوحدها.",
+   "start": 1041.14,
+   "end": 1046.38
+  },
+  {
+   "n": 193,
+   "speaker": "Sara",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "البودكاست ده جزء من رحلتكم في الفرنساوي مع فيديوهاتكم اليومية.",
+   "start": 1047.28,
+   "end": 1053.2
+  },
+  {
+   "n": 194,
+   "speaker": "Sara",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "اتفرجوا على الفيديو كل يوم، احفظوا جملكم، واسمعوا البودكاست.",
+   "start": 1054.1,
+   "end": 1060.86
+  },
+  {
+   "n": 195,
+   "speaker": "Sara",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شويّة شويّة، يوم بعد يوم، هتتكلموا فرنساوي.",
+   "start": 1061.76,
+   "end": 1067.44
+  },
+  {
+   "n": 196,
+   "speaker": "Sara",
+   "en": "Merci d'avoir écouté Français Facile, niveau B1.",
+   "ar": "شكراً إنكم سمعتوا «فرنسي فاسيل»، المستوى B1.",
+   "start": 1068.34,
+   "end": 1072.66
+  },
+  {
+   "n": 197,
+   "speaker": "Sara",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "كمّلوا تمرين، وكمّلوا ابتسامة، وأشوفكم قريب.",
+   "start": 1073.56,
+   "end": 1078.36
+  },
+  {
+   "n": 198,
+   "speaker": "Sara",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "آخر مرة، شعارنا: اسمع، كرّر، احفظ.",
+   "start": 1079.26,
+   "end": 1085.94
+  },
+  {
+   "n": 199,
+   "speaker": "Sara",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "اسمع. كرّر. احفظ.",
+   "start": 1086.84,
+   "end": 1090.84
+  },
+  {
+   "n": 200,
+   "speaker": "Sara",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "لحد الحلقة الجاية على «فرنسي فاسيل».",
+   "start": 1091.74,
+   "end": 1094.78
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep10/lines/",
+  "ext": "mp3",
+  "count": 200,
+  "ver": "f481a7a9",
+  "prefix": "fr-b1-ep10",
+  "bytes": 7461672
+ }
+}

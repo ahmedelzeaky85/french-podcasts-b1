@@ -1,0 +1,42 @@
+{
+ "id": "fr-b1-ep10",
+ "order": 10,
+ "level": "B1",
+ "language": "fr",
+ "titleFr": "La décision",
+ "titleAr": "القرار",
+ "durationSeconds": 1094.78,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 23828586,
+   "sha256": "62c40ca2d0fec89d995d9ea7519ba369d7fdb1b608ea0670cb53f6292c62eb26"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 20785932,
+   "sha256": "64bfedc007db75565806920ebeb216ca8c407bfb4111ba9dd270ea286229bfd7"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 15623603,
+   "sha256": "7489be45d77b24daa8b455898648965b7ad669f0d18df47ad779555068cd36f5"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 200,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep10/lines/",
+  "ext": "mp3",
+  "count": 200,
+  "ver": "f481a7a9",
+  "prefix": "fr-b1-ep10",
+  "bytes": 7461672
+ },
+ "arVtt": "ep10.ar.vtt",
+ "arVttBytes": 20658,
+ "arVttSha256": "f333dc99bf93810271b36292a8a3f58818c85e15854cea8e9134e9b8678b54a9",
+ "arabicLatinLines": []
+}
