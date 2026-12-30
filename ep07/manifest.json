@@ -1,0 +1,42 @@
+{
+ "id": "fr-b1-ep07",
+ "order": 7,
+ "level": "B1",
+ "language": "fr",
+ "titleFr": "Une lettre de refus, une lettre de oui",
+ "titleAr": "خطاب رفض وخطاب قبول",
+ "durationSeconds": 1124.94,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 24094399,
+   "sha256": "eace77bd0921d9dfef49e1eda0814c4c6dd11c398b1a10b5f796711392ae462f"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 19700647,
+   "sha256": "647dcf7592feb588081a6a9bd68af4647e18dd7fa23d5be3081539ef1f08f9bf"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 11748239,
+   "sha256": "ca441e9458ef1be2a32610c48495e074f39fb44f572ed71db98fcf656c2d92de"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 200,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep07/lines/",
+  "ext": "mp3",
+  "count": 200,
+  "ver": "3d7542dc",
+  "prefix": "fr-b1-ep07",
+  "bytes": 7703976
+ },
+ "arVtt": "ep07.ar.vtt",
+ "arVttBytes": 21997,
+ "arVttSha256": "f3770bdf291155343937be0c1bfbfddba15e0ba666f801f63b4cff6e9c69e31c",
+ "arabicLatinLines": []
+}
