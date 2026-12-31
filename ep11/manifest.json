@@ -1,0 +1,42 @@
+{
+ "id": "fr-b1-ep11",
+ "order": 11,
+ "level": "B1",
+ "language": "fr",
+ "titleFr": "La ville où j'ai grandi",
+ "titleAr": "البلد اللي كبرت فيها",
+ "durationSeconds": 976.98,
+ "renditions": {
+  "720p": {
+   "file": "720.mp4",
+   "bytes": 21839716,
+   "sha256": "1b7afef8a88409c88faef958bc5fa75e89c60f929d038e1c84d4818f3f212a05"
+  },
+  "480p": {
+   "file": "480.mp4",
+   "bytes": 18417556,
+   "sha256": "e4a4f133b6e0107f7d78331abccc603fdd56cf7f23b00102fe66043500d7eb0b"
+  },
+  "240p": {
+   "file": "240.mp4",
+   "bytes": 13812658,
+   "sha256": "94b8f283ccc078115507341d7f4a0482e8279176682a9bc0cb78d56e7ba8ee86"
+  }
+ },
+ "width": 720,
+ "height": 1280,
+ "fps": 15,
+ "lines": 182,
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep11/lines/",
+  "ext": "mp3",
+  "count": 182,
+  "ver": "8afe837a",
+  "prefix": "fr-b1-ep11",
+  "bytes": 6637374
+ },
+ "arVtt": "ep11.ar.vtt",
+ "arVttBytes": 19491,
+ "arVttSha256": "4abd19e11b53f9ca35a5ba7af1933067a51540cd876e0b1011ff2f456d221823",
+ "arabicLatinLines": []
+}

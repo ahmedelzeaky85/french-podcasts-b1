@@ -1,0 +1,1513 @@
+{
+ "id": "fr-b1-ep11",
+ "kind": "podcast",
+ "level": "B1",
+ "order": 11,
+ "titleEn": "La ville où j'ai grandi",
+ "titleAr": "البلد اللي كبرت فيها",
+ "productionStatus": "ready",
+ "voiceRevision": "fr-aoede-1",
+ "producerReleaseHold": false,
+ "releaseStatus": "preview_ready",
+ "holdReasons": [],
+ "durationSeconds": 976.98,
+ "renditions": [
+  {
+   "quality": "720p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep11/720.mp4",
+   "bytes": 21839716,
+   "producerVerified": false,
+   "sha256": "1b7afef8a88409c88faef958bc5fa75e89c60f929d038e1c84d4818f3f212a05"
+  },
+  {
+   "quality": "480p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep11/480.mp4",
+   "bytes": 18417556,
+   "producerVerified": false,
+   "sha256": "e4a4f133b6e0107f7d78331abccc603fdd56cf7f23b00102fe66043500d7eb0b"
+  },
+  {
+   "quality": "240p",
+   "url": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep11/240.mp4",
+   "bytes": 13812658,
+   "producerVerified": false,
+   "sha256": "94b8f283ccc078115507341d7f4a0482e8279176682a9bc0cb78d56e7ba8ee86"
+  }
+ ],
+ "missing": [
+  "quizzes"
+ ],
+ "sentences": [],
+ "quiz": [],
+ "quizAvailable": false,
+ "arVtt": "ep11.ar.vtt",
+ "mediaNeedsReverify": false,
+ "contentMissing": false,
+ "format": "solo",
+ "transcript": [
+  {
+   "n": 1,
+   "speaker": "Sara",
+   "en": "Bonjour et bienvenue dans Français Facile, le podcast pour apprendre le français pas à pas.",
+   "ar": "أهلاً بيكم في «فرنسي فاسيل»، البودكاست لتعلّم الفرنسية خطوة بخطوة.",
+   "start": 0.0,
+   "end": 6.6
+  },
+  {
+   "n": 2,
+   "speaker": "Sara",
+   "en": "C'est le niveau B1, épisode onze, et pour la première fois, je suis seule.",
+   "ar": "ده المستوى B1، الحلقة الحداشر، وأول مرة، أنا لوحدي.",
+   "start": 7.5,
+   "end": 13.06
+  },
+  {
+   "n": 3,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, je vous parle de la ville où j'ai grandi.",
+   "ar": "النهارده هتكلم عن البلدة اللي كبرت فيها.",
+   "start": 13.96,
+   "end": 17.48
+  },
+  {
+   "n": 4,
+   "speaker": "Sara",
+   "en": "Une maison qui a été vendue, une école qui a été fermée, et un marché qui existe encore.",
+   "ar": "بيت اتباع، ومدرسة اتقفلت، وسوق لسه موجود.",
+   "start": 18.38,
+   "end": 25.58
+  },
+  {
+   "n": 5,
+   "speaker": "Sara",
+   "en": "Nous allons utiliser le passif, le plus-que-parfait, et le mot dont.",
+   "ar": "هنستخدم المجهول، والماضي الأسبق، وكلمة «اللي».",
+   "start": 26.48,
+   "end": 32.72
+  },
+  {
+   "n": 6,
+   "speaker": "Sara",
+   "en": "Écoutez d'abord sans rien écrire, puis reprenez avec un papier.",
+   "ar": "اسمعوا الأول من غير ما تكتبوا، وبعدين رجعوا بورقة.",
+   "start": 33.62,
+   "end": 38.34
+  },
+  {
+   "n": 7,
+   "speaker": "Sara",
+   "en": "Les mots de cet épisode : ville, maison, voisin, école, marché.",
+   "ar": "كلمات الحلقة: البلدة، البيت، الجار، المدرسة، السوق.",
+   "start": 39.24,
+   "end": 48.28
+  },
+  {
+   "n": 8,
+   "speaker": "Sara",
+   "en": "On commence, et sans se presser.",
+   "ar": "بنبدأ، ومن غير عجلة.",
+   "start": 49.18,
+   "end": 52.02
+  },
+  {
+   "n": 9,
+   "speaker": "Sara",
+   "en": "La ville où j'ai grandi est petite, et elle tient en trois rues.",
+   "ar": "البلدة اللي كبرت فيها صغيرة، وبتتلم في تلات شوارع.",
+   "start": 52.92,
+   "end": 58.08
+  },
+  {
+   "n": 10,
+   "speaker": "Sara",
+   "en": "Elle est à deux heures du Caire, vers le nord.",
+   "ar": "وهي على ساعتين من القاهرة، ناحية الشمال.",
+   "start": 58.98,
+   "end": 62.5
+  },
+  {
+   "n": 11,
+   "speaker": "Sara",
+   "en": "Elle n'a pas de nom sur les cartes touristiques, et elle n'en a jamais eu.",
+   "ar": "ملهاش اسم على الخرايط السياحية، وعمره ماكان ليها.",
+   "start": 63.4,
+   "end": 68.2
+  },
+  {
+   "n": 12,
+   "speaker": "Sara",
+   "en": "Et pourtant, tout le monde la connaît dans la région.",
+   "ar": "وبرضه كل الناس في المنطقة عارفينها.",
+   "start": 69.1,
+   "end": 72.62
+  },
+  {
+   "n": 13,
+   "speaker": "Sara",
+   "en": "Quand j'étais enfant, la rue principale avait deux rangées de maisons basses, et pas un étage de plus.",
+   "ar": "وأنا صغيرة، الشارع الرئيسي كان فيه صفين بيوت واطية، ومن غير دور زيادة.",
+   "start": 73.52,
+   "end": 81.36
+  },
+  {
+   "n": 14,
+   "speaker": "Sara",
+   "en": "Chaque maison avait une porte verte, un banc devant la porte, et un nom écrit à la craie.",
+   "ar": "كل بيت كان له باب أخضر، ودكة قدام الباب، واسم مكتوب بالطباشير.",
+   "start": 82.26,
+   "end": 89.58
+  },
+  {
+   "n": 15,
+   "speaker": "Sara",
+   "en": "Il y avait aussi un arbre devant le banc.",
+   "ar": "وكان فيه كمان شجرة قدام الدكة.",
+   "start": 90.48,
+   "end": 93.52
+  },
+  {
+   "n": 16,
+   "speaker": "Sara",
+   "en": "La maison de ma grand-mère était la troisième à gauche, et sa porte était la plus verte.",
+   "ar": "بيت جدتي كان التالت شمال، وبابه كان الأخضر فيهم.",
+   "start": 94.42,
+   "end": 101.02
+  },
+  {
+   "n": 17,
+   "speaker": "Sara",
+   "en": "Elle était juste après la boulangerie, et on la trouvait à l'odeur.",
+   "ar": "كان بعد الفرن على طول، وكنا نلاقيه من الريحة.",
+   "start": 101.92,
+   "end": 106.12
+  },
+  {
+   "n": 18,
+   "speaker": "Sara",
+   "en": "Cette maison a été vendue il y a six ans, à une famille que nous ne connaissions pas.",
+   "ar": "البيت ده اتباع من ست سنين، لعيلة إحنا منعرفهاش.",
+   "start": 107.02,
+   "end": 112.62
+  },
+  {
+   "n": 19,
+   "speaker": "Sara",
+   "en": "Elle a été refaite par une famille nouvelle.",
+   "ar": "واتجدد من عيلة جديدة.",
+   "start": 113.52,
+   "end": 116.88
+  },
+  {
+   "n": 20,
+   "speaker": "Sara",
+   "en": "La porte a été changée, et l'arbre a été coupé.",
+   "ar": "الباب اتغير، والشجرة اتقطعت.",
+   "start": 117.78,
+   "end": 122.1
+  },
+  {
+   "n": 21,
+   "speaker": "Sara",
+   "en": "Le banc a été jeté, et personne n'a demandé pourquoi.",
+   "ar": "الدكة اترمت، ومحدش سأل ليه.",
+   "start": 123.0,
+   "end": 127.4
+  },
+  {
+   "n": 22,
+   "speaker": "Sara",
+   "en": "Je passe devant, je ne reconnais rien, et pourtant je m'arrête toujours.",
+   "ar": "بعدي قدامه، ومش بعرف حاجة، وبرضه بقف كل مرة.",
+   "start": 128.3,
+   "end": 134.18
+  },
+  {
+   "n": 23,
+   "speaker": "Sara",
+   "en": "Et en même temps, je reconnais tout.",
+   "ar": "وفي نفس الوقت، بعرف كل حاجة.",
+   "start": 135.08,
+   "end": 137.8
+  },
+  {
+   "n": 24,
+   "speaker": "Sara",
+   "en": "La boulangerie existe encore, avec le même four et la même porte.",
+   "ar": "الفرن لسه موجود، بنفس الفرن ونفس الباب.",
+   "start": 138.7,
+   "end": 144.74
+  },
+  {
+   "n": 25,
+   "speaker": "Sara",
+   "en": "Le pain est encore chaud à six heures du matin, et ça, ça n'a pas de prix.",
+   "ar": "والعيش لسه سخن الساعة ستة الصبح، وده مالوش تمن.",
+   "start": 145.64,
+   "end": 151.08
+  },
+  {
+   "n": 26,
+   "speaker": "Sara",
+   "en": "Le boulanger a changé, et le four a changé.",
+   "ar": "الخباز اتغير، والفرن اتغير.",
+   "start": 151.98,
+   "end": 156.26
+  },
+  {
+   "n": 27,
+   "speaker": "Sara",
+   "en": "Mais l'odeur n'a pas changé du tout.",
+   "ar": "بس الريحة مااتغيرتش خالص.",
+   "start": 157.16,
+   "end": 160.16
+  },
+  {
+   "n": 28,
+   "speaker": "Sara",
+   "en": "J'ai remarqué une chose en vieillissant, et je n'aime pas beaucoup cette remarque.",
+   "ar": "لاحظت حاجة وأنا بكبر، ومش بحب الحاجة دي أوي.",
+   "start": 161.06,
+   "end": 165.86
+  },
+  {
+   "n": 29,
+   "speaker": "Sara",
+   "en": "Les odeurs restent plus longtemps que les gens, et elles reviennent sans prévenir.",
+   "ar": "الريحة بتفضل أكتر من الناس، وبترجع من غير ما تقول.",
+   "start": 166.76,
+   "end": 172.84
+  },
+  {
+   "n": 30,
+   "speaker": "Sara",
+   "en": "Devant la boulangerie, il y avait trois chaises en plastique.",
+   "ar": "قدام الفرن، كان فيه تلات كراسي بلاستيك.",
+   "start": 173.74,
+   "end": 177.98
+  },
+  {
+   "n": 31,
+   "speaker": "Sara",
+   "en": "Personne ne s'asseyait dessus, et elles étaient là pour attendre.",
+   "ar": "محدش كان بيقعد عليها، وكانت موجودة للاستنة.",
+   "start": 178.88,
+   "end": 183.0
+  },
+  {
+   "n": 32,
+   "speaker": "Sara",
+   "en": "Attendre est une activité dans ce village, comme la marche ou la conversation.",
+   "ar": "الاستنة نشاط في البلد دي، زي المشي أو الكلام.",
+   "start": 183.9,
+   "end": 189.82
+  },
+  {
+   "n": 33,
+   "speaker": "Sara",
+   "en": "On attendait le pain, et on attendait le bus.",
+   "ar": "كنا بنستنى العيش، وبنستنى الأتوبيس.",
+   "start": 190.72,
+   "end": 194.72
+  },
+  {
+   "n": 34,
+   "speaker": "Sara",
+   "en": "On attendait surtout les nouvelles, parce qu'elles arrivaient toujours par quelqu'un.",
+   "ar": "وكنا بنستنى الأخبار أكتر حاجة، لأنها كانت دايماً بتوصل مع حد.",
+   "start": 195.62,
+   "end": 201.02
+  },
+  {
+   "n": 35,
+   "speaker": "Sara",
+   "en": "Les nouvelles arrivaient par la porte d'à côté, avec le plateau de thé.",
+   "ar": "الأخبار كانت بتوصل من الباب اللي جنبنا، مع صينية الشاي.",
+   "start": 201.92,
+   "end": 206.44
+  },
+  {
+   "n": 36,
+   "speaker": "Sara",
+   "en": "Elles n'arrivaient jamais par le téléphone.",
+   "ar": "وعمرها ما وصلت من التليفون.",
+   "start": 207.34,
+   "end": 210.26
+  },
+  {
+   "n": 37,
+   "speaker": "Sara",
+   "en": "Ma mère disait que le téléphone coûtait de l'argent, et elle comptait chaque minute.",
+   "ar": "أمي كانت بتقول إن التليفون بيكلف فلوس، وكانت بتحسب كل دقيقة.",
+   "start": 211.16,
+   "end": 216.2
+  },
+  {
+   "n": 38,
+   "speaker": "Sara",
+   "en": "Et elle ajoutait que les voisins étaient gratuits.",
+   "ar": "وكانت تضيف إن الجيران ببلاش.",
+   "start": 217.1,
+   "end": 220.7
+  },
+  {
+   "n": 39,
+   "speaker": "Sara",
+   "en": "Elle avait raison, et elle avait tort.",
+   "ar": "كانت معاها حق، وكانت غلط.",
+   "start": 221.6,
+   "end": 225.2
+  },
+  {
+   "n": 40,
+   "speaker": "Sara",
+   "en": "C'est souvent les deux à la fois, avec les mères.",
+   "ar": "وغالباً الاتنين مع بعض، مع الأمهات.",
+   "start": 226.1,
+   "end": 229.34
+  },
+  {
+   "n": 41,
+   "speaker": "Sara",
+   "en": "Notre maison était petite, avec deux chambres, une cuisine et un escalier étroit.",
+   "ar": "بيتنا كان صغير، بأوضتين ومطبخ وسلم ضيق.",
+   "start": 230.24,
+   "end": 237.68
+  },
+  {
+   "n": 42,
+   "speaker": "Sara",
+   "en": "Nous étions cinq dedans, et personne ne trouvait ça étrange.",
+   "ar": "وإحنا كنا خمسة جواه، ومحدش كان شايف ده غريب.",
+   "start": 238.58,
+   "end": 242.94
+  },
+  {
+   "n": 43,
+   "speaker": "Sara",
+   "en": "Ma sœur et moi partagions une chambre et un lit.",
+   "ar": "أختي وأنا كنا مشتركين أوضة وسرير.",
+   "start": 243.84,
+   "end": 248.2
+  },
+  {
+   "n": 44,
+   "speaker": "Sara",
+   "en": "Le soir, nous parlions pendant une heure, de l'école et des voisins.",
+   "ar": "بالليل، كنا بنتكلم ساعة، عن المدرسة والجيران.",
+   "start": 249.1,
+   "end": 254.46
+  },
+  {
+   "n": 45,
+   "speaker": "Sara",
+   "en": "Nous nous endormions au milieu d'une phrase.",
+   "ar": "وكنا بننام في نص جملة.",
+   "start": 255.36,
+   "end": 258.76
+  },
+  {
+   "n": 46,
+   "speaker": "Sara",
+   "en": "Le matin, ma mère nous réveillait avec de l'eau sur le visage, et elle riait.",
+   "ar": "الصبح، أمي كانت تصحينا بماية على الوش، وكانت بتضحك.",
+   "start": 259.66,
+   "end": 265.66
+  },
+  {
+   "n": 47,
+   "speaker": "Sara",
+   "en": "Ce n'était pas une métaphore, et ce n'était pas méchant non plus.",
+   "ar": "وده ماكانش تعبير مجازي، وماكانش قسوة كمان.",
+   "start": 266.56,
+   "end": 270.68
+  },
+  {
+   "n": 48,
+   "speaker": "Sara",
+   "en": "La cuisine était en bas, elle donnait sur une petite cour, et tout le monde y passait.",
+   "ar": "المطبخ كان تحت، وكان بيطل على حوش صغير، والكل كان بيعدي فيه.",
+   "start": 271.58,
+   "end": 277.86
+  },
+  {
+   "n": 49,
+   "speaker": "Sara",
+   "en": "Dans la cour, il y avait un figuier, et c'était le seul arbre de la maison.",
+   "ar": "وفي الحوش، كانت فيه شجرة تين، وكانت الشجرة الوحيدة في البيت.",
+   "start": 278.76,
+   "end": 284.64
+  },
+  {
+   "n": 50,
+   "speaker": "Sara",
+   "en": "Le figuier avait été planté par mon grand-père.",
+   "ar": "شجرة التين كان جدّي زرعها.",
+   "start": 285.54,
+   "end": 289.06
+  },
+  {
+   "n": 51,
+   "speaker": "Sara",
+   "en": "Il donnait des figues tous les mois d'août, et plus que nous ne pouvions en manger.",
+   "ar": "كانت بتدي تين كل شهر أغسطس، وأكتر من اللي كنا نقدر ناكله.",
+   "start": 289.96,
+   "end": 294.8
+  },
+  {
+   "n": 52,
+   "speaker": "Sara",
+   "en": "En août, la cour sentait le sucre, et l'odeur restait dans les vêtements.",
+   "ar": "في أغسطس، الحوش كان ريحته سكر، والريحة كانت تفضل في الهدوم.",
+   "start": 295.7,
+   "end": 300.94
+  },
+  {
+   "n": 53,
+   "speaker": "Sara",
+   "en": "Les guêpes arrivaient avant nous, et elles connaissaient l'arbre mieux que moi.",
+   "ar": "والدبابير كانت بتوصل قبلنا، وكانت عارفة الشجرة أكتر مني.",
+   "start": 301.84,
+   "end": 307.72
+  },
+  {
+   "n": 54,
+   "speaker": "Sara",
+   "en": "Mon grand-père disait une phrase que je n'oublie pas.",
+   "ar": "جدّي كان بيقول جملة مش بنساها.",
+   "start": 308.62,
+   "end": 312.18
+  },
+  {
+   "n": 55,
+   "speaker": "Sara",
+   "en": "Il disait que les figues dont on ne veut pas sont les meilleures.",
+   "ar": "كان بيقول إن التين اللي مش عايزينه هو الأحسن.",
+   "start": 313.08,
+   "end": 317.44
+  },
+  {
+   "n": 56,
+   "speaker": "Sara",
+   "en": "Je ne comprenais pas cette phrase quand j'étais enfant, et je l'ai trouvée bête.",
+   "ar": "مكنتش فاهمة الجملة دي وأنا صغيرة، وكنت شايفاها سخيفة.",
+   "start": 318.34,
+   "end": 323.3
+  },
+  {
+   "n": 57,
+   "speaker": "Sara",
+   "en": "Je la comprends maintenant, et elle me sert encore aujourd'hui.",
+   "ar": "وفاهماها دلوقتي، ولسه بتفيدني لحد النهارده.",
+   "start": 324.2,
+   "end": 328.52
+  },
+  {
+   "n": 58,
+   "speaker": "Sara",
+   "en": "Il voulait dire que ce qui vient sans effort a souvent plus de goût, et il avait raison.",
+   "ar": "كان يقصد إن اللي بييجي من غير تعب طعمه أحلى غالباً، وكان معاه حق.",
+   "start": 329.42,
+   "end": 335.9
+  },
+  {
+   "n": 59,
+   "speaker": "Sara",
+   "en": "La cour a été dallée après sa mort, et le carrelage a coûté plus que l'arbre.",
+   "ar": "الحوش اتبلط بعد موته، والسيراميك كلف أكتر من الشجرة.",
+   "start": 336.8,
+   "end": 342.88
+  },
+  {
+   "n": 60,
+   "speaker": "Sara",
+   "en": "Le figuier a été enlevé la même année.",
+   "ar": "وشجرة التين اتشالت نفس السنة.",
+   "start": 343.78,
+   "end": 347.26
+  },
+  {
+   "n": 61,
+   "speaker": "Sara",
+   "en": "Ma tante a dit que l'arbre était vieux, et qu'il allait tomber un jour.",
+   "ar": "خالتي قالت إن الشجرة عجوزة، وإنها هتقع يوم من الأيام.",
+   "start": 348.16,
+   "end": 352.92
+  },
+  {
+   "n": 62,
+   "speaker": "Sara",
+   "en": "Elle a ajouté que les racines abîmaient le mur.",
+   "ar": "وضافت إن الجذور بتخرب الحيطة.",
+   "start": 353.82,
+   "end": 357.7
+  },
+  {
+   "n": 63,
+   "speaker": "Sara",
+   "en": "Elle avait raison pour le mur, et tort pour le reste.",
+   "ar": "كانت معاها حق في الحيطة، وغلط في الباقي.",
+   "start": 358.6,
+   "end": 362.72
+  },
+  {
+   "n": 64,
+   "speaker": "Sara",
+   "en": "Elle avait tort pour l'arbre, et personne n'a discuté.",
+   "ar": "وكانت غلط في الشجرة، ومحدش ناقش.",
+   "start": 363.62,
+   "end": 367.62
+  },
+  {
+   "n": 65,
+   "speaker": "Sara",
+   "en": "C'est comme ça que les maisons changent, et personne ne décide vraiment.",
+   "ar": "دي طريقة تغير البيوت، ومحدش بيقرر بجد.",
+   "start": 368.52,
+   "end": 372.92
+  },
+  {
+   "n": 66,
+   "speaker": "Sara",
+   "en": "Une décision pratique, et un arbre en moins.",
+   "ar": "قرار عملي، وشجرة أقل.",
+   "start": 373.82,
+   "end": 377.54
+  },
+  {
+   "n": 67,
+   "speaker": "Sara",
+   "en": "Je pense souvent à cette cour, surtout en été, quand il fait trop chaud.",
+   "ar": "بفكر كتير في الحوش ده، خصوصاً في الصيف، لما الحر يزيد.",
+   "start": 378.44,
+   "end": 383.92
+  },
+  {
+   "n": 68,
+   "speaker": "Sara",
+   "en": "Je me souviens de l'ombre plus que des figues.",
+   "ar": "وفاكرة الضل أكتر من التين.",
+   "start": 384.82,
+   "end": 388.02
+  },
+  {
+   "n": 69,
+   "speaker": "Sara",
+   "en": "L'ombre était fraîche à trois heures de l'après-midi, même au mois d'août.",
+   "ar": "الضل كان بارد الساعة تلاتة بعد الضهر، حتى في أغسطس.",
+   "start": 388.92,
+   "end": 394.08
+  },
+  {
+   "n": 70,
+   "speaker": "Sara",
+   "en": "C'était le seul endroit frais du quartier.",
+   "ar": "وكان المكان البارد الوحيد في الحي.",
+   "start": 394.98,
+   "end": 398.18
+  },
+  {
+   "n": 71,
+   "speaker": "Sara",
+   "en": "Les voisins venaient s'asseoir, ils apportaient du thé, et ils restaient sans parler.",
+   "ar": "الجيران كانوا بيجوا يقعدوا، ويجيبوا شاي، ويقعدوا من غير كلام.",
+   "start": 399.08,
+   "end": 405.24
+  },
+  {
+   "n": 72,
+   "speaker": "Sara",
+   "en": "Ils restaient une heure, et personne ne regardait l'heure.",
+   "ar": "كانوا يقعدوا ساعة، ومحدش كان بيبص على الساعة.",
+   "start": 406.14,
+   "end": 410.46
+  },
+  {
+   "n": 73,
+   "speaker": "Sara",
+   "en": "Une visite de voisin n'était pas une visite, c'était une partie de la journée.",
+   "ar": "زيارة الجار ماكانتش زيارة، كانت جزء من اليوم.",
+   "start": 411.36,
+   "end": 416.96
+  },
+  {
+   "n": 74,
+   "speaker": "Sara",
+   "en": "C'était une habitude sans rendez-vous, et personne n'avait besoin de prévenir.",
+   "ar": "كانت عادة من غير ميعاد، ومحدش كان محتاج يقول.",
+   "start": 417.86,
+   "end": 422.78
+  },
+  {
+   "n": 75,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, on envoie un message avant de passer.",
+   "ar": "النهارده، بنبعت رسالة قبل ما نعدي.",
+   "start": 423.68,
+   "end": 427.6
+  },
+  {
+   "n": 76,
+   "speaker": "Sara",
+   "en": "Et on ne passe presque jamais.",
+   "ar": "وبنعدي تقريباً عمرو.",
+   "start": 428.5,
+   "end": 431.1
+  },
+  {
+   "n": 77,
+   "speaker": "Sara",
+   "en": "Ce n'est pas mieux, et ce n'est pas pire.",
+   "ar": "ده مش أحسن، ومش أوحش.",
+   "start": 432.0,
+   "end": 435.12
+  },
+  {
+   "n": 78,
+   "speaker": "Sara",
+   "en": "C'est différent, et il faut le dire simplement.",
+   "ar": "ده مختلف، ولازم نقولها ببساطة.",
+   "start": 436.02,
+   "end": 439.3
+  },
+  {
+   "n": 79,
+   "speaker": "Sara",
+   "en": "La rue est plus large maintenant, et elle a des trottoirs et des lampadaires.",
+   "ar": "الشارع أوسع دلوقتي، وفيه أرصفة وأعمدة نور.",
+   "start": 440.2,
+   "end": 445.2
+  },
+  {
+   "n": 80,
+   "speaker": "Sara",
+   "en": "Les trottoirs ont été construits il y a dix ans.",
+   "ar": "الأرصفة اتبنت من عشر سنين.",
+   "start": 446.1,
+   "end": 450.38
+  },
+  {
+   "n": 81,
+   "speaker": "Sara",
+   "en": "Ils ont sauvé quelques vies, et personne ne les compte.",
+   "ar": "أنقذت كام حياة، ومحدش بيعدها.",
+   "start": 451.28,
+   "end": 455.32
+  },
+  {
+   "n": 82,
+   "speaker": "Sara",
+   "en": "Avant, les enfants jouaient au football sur la route, et les voitures s'arrêtaient.",
+   "ar": "قبل كده، الولاد كانوا بيلعبوا كورة على الطريق، والعربيات كانت بتقف.",
+   "start": 456.22,
+   "end": 461.98
+  },
+  {
+   "n": 83,
+   "speaker": "Sara",
+   "en": "Les voitures ralentissaient, et les mères criaient un peu.",
+   "ar": "العربيات كانت بتهدي، والأمهات كانوا بيزعقوا شويّة.",
+   "start": 462.88,
+   "end": 467.28
+  },
+  {
+   "n": 84,
+   "speaker": "Sara",
+   "en": "Maintenant, ils jouent dans un terrain derrière l'école, et ils y vont à pied.",
+   "ar": "دلوقتي، بيلعبوا في ملعب ورا المدرسة، وبيروحوه مشي.",
+   "start": 468.18,
+   "end": 472.98
+  },
+  {
+   "n": 85,
+   "speaker": "Sara",
+   "en": "Le terrain a été aménagé par la mairie.",
+   "ar": "الملعب اتجهز من البلدية.",
+   "start": 473.88,
+   "end": 477.28
+  },
+  {
+   "n": 86,
+   "speaker": "Sara",
+   "en": "Il est plus sûr, et il est plus loin.",
+   "ar": "أأمن، وأبعد.",
+   "start": 478.18,
+   "end": 481.54
+  },
+  {
+   "n": 87,
+   "speaker": "Sara",
+   "en": "Ils y vont moins souvent, et c'est normal.",
+   "ar": "بيروحوه أقل، وده طبيعي.",
+   "start": 482.44,
+   "end": 485.96
+  },
+  {
+   "n": 88,
+   "speaker": "Sara",
+   "en": "Tout change en même temps, et un jour on ne reconnaît plus.",
+   "ar": "كل حاجة بتتغير في نفس الوقت، وإحنا مش شايفين، ويوم من الأيام مبنعرفش حاجة.",
+   "start": 486.86,
+   "end": 491.22
+  },
+  {
+   "n": 89,
+   "speaker": "Sara",
+   "en": "On remarque seulement les arbres qui manquent.",
+   "ar": "بنلاحظ بس الشجر اللي ناقص.",
+   "start": 492.12,
+   "end": 495.32
+  },
+  {
+   "n": 90,
+   "speaker": "Sara",
+   "en": "L'école primaire était à cinq minutes de la maison, et on y allait en courant.",
+   "ar": "المدرسة الابتدائية كانت على خمس دقايق من البيت، وكنا بنروحها جري.",
+   "start": 496.22,
+   "end": 501.34
+  },
+  {
+   "n": 91,
+   "speaker": "Sara",
+   "en": "Elle a été fermée en 2015.",
+   "ar": "واتقفلت في 2015.",
+   "start": 502.24,
+   "end": 505.8
+  },
+  {
+   "n": 92,
+   "speaker": "Sara",
+   "en": "Elle a été fermée parce que les élèves étaient trop peu nombreux.",
+   "ar": "اتقفلت لأن التلامذة بقوا قليلين.",
+   "start": 506.7,
+   "end": 510.78
+  },
+  {
+   "n": 93,
+   "speaker": "Sara",
+   "en": "Nous étions quarante dans ma classe, et nous avions un seul tableau.",
+   "ar": "كنا أربعين في فصلي، وكان عندنا سبورة واحدة.",
+   "start": 511.68,
+   "end": 516.76
+  },
+  {
+   "n": 94,
+   "speaker": "Sara",
+   "en": "Maintenant, ils sont douze dans la même salle.",
+   "ar": "دلوقتي بقوا اتناشر في نفس الفصل.",
+   "start": 517.66,
+   "end": 521.3
+  },
+  {
+   "n": 95,
+   "speaker": "Sara",
+   "en": "La salle existe encore, avec la même fenêtre et le même plafond.",
+   "ar": "الفصل لسه موجود، بنفس الشباك ونفس السقف.",
+   "start": 522.2,
+   "end": 528.0
+  },
+  {
+   "n": 96,
+   "speaker": "Sara",
+   "en": "Elle a été transformée en entrepôt pour le marché.",
+   "ar": "واتحول لمخزن للسوق.",
+   "start": 528.9,
+   "end": 532.5
+  },
+  {
+   "n": 97,
+   "speaker": "Sara",
+   "en": "Je suis entrée dedans l'année dernière, et je me suis arrêtée à la porte.",
+   "ar": "دخلت فيه السنة اللي فاتت، ووقفت على الباب.",
+   "start": 533.4,
+   "end": 538.36
+  },
+  {
+   "n": 98,
+   "speaker": "Sara",
+   "en": "Le sol a été refait, et les murs ont été peints.",
+   "ar": "الأرضية اتغيرت، والحيطان اتدُهنت.",
+   "start": 539.26,
+   "end": 543.78
+  },
+  {
+   "n": 99,
+   "speaker": "Sara",
+   "en": "L'odeur du savon était la même, et mes jambes ont tremblé un peu.",
+   "ar": "ريحة الصابون كانت هي هي، ورجليا رعشت شويّة.",
+   "start": 544.68,
+   "end": 549.44
+  },
+  {
+   "n": 100,
+   "speaker": "Sara",
+   "en": "C'est étrange, ce que la mémoire garde.",
+   "ar": "غريب اللي الذاكرة بتحفظه.",
+   "start": 550.34,
+   "end": 553.54
+  },
+  {
+   "n": 101,
+   "speaker": "Sara",
+   "en": "Je ne me souviens pas du nom de ma maîtresse, et ça me gêne encore.",
+   "ar": "مش فاكرة اسم مدرّستي، وده لسه بيحرجني.",
+   "start": 554.44,
+   "end": 559.6
+  },
+  {
+   "n": 102,
+   "speaker": "Sara",
+   "en": "Mais je me souviens de son pull bleu.",
+   "ar": "بس فاكرة بلوفرها الأزرق.",
+   "start": 560.5,
+   "end": 563.54
+  },
+  {
+   "n": 103,
+   "speaker": "Sara",
+   "en": "Elle nous faisait lever quand nous parlions arabe, et nous nous levions tout le temps.",
+   "ar": "كانت توقفنا لما نتكلم عربي، وكنا بنقف طول الوقت.",
+   "start": 564.44,
+   "end": 569.32
+  },
+  {
+   "n": 104,
+   "speaker": "Sara",
+   "en": "Le français était la langue de la classe, et l'arabe était celle du couloir.",
+   "ar": "الفرنساوي كان لغة الفصل، والعربي كان لغة الكوريدور.",
+   "start": 570.22,
+   "end": 576.1
+  },
+  {
+   "n": 105,
+   "speaker": "Sara",
+   "en": "Cette séparation a été apprise par toute une génération, et elle a laissé des traces.",
+   "ar": "الفصل ده اتعلمه جيل كامل، وساب آثار.",
+   "start": 577.0,
+   "end": 582.76
+  },
+  {
+   "n": 106,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, je parle français avec plaisir, et je le dois à cette école.",
+   "ar": "النهارده، بتكلم فرنساوي بمتعة، ومدينة للمدرسة دي.",
+   "start": 583.66,
+   "end": 589.42
+  },
+  {
+   "n": 107,
+   "speaker": "Sara",
+   "en": "Et je parle arabe avec tendresse.",
+   "ar": "وبتكلم عربي بحنان.",
+   "start": 590.32,
+   "end": 593.28
+  },
+  {
+   "n": 108,
+   "speaker": "Sara",
+   "en": "À l'époque, je parlais français avec peur.",
+   "ar": "ساعتها، كنت بتكلم فرنساوي بخوف.",
+   "start": 594.18,
+   "end": 598.18
+  },
+  {
+   "n": 109,
+   "speaker": "Sara",
+   "en": "Et je parlais arabe avec soulagement.",
+   "ar": "وكنت بتكلم عربي براحة.",
+   "start": 599.08,
+   "end": 602.28
+  },
+  {
+   "n": 110,
+   "speaker": "Sara",
+   "en": "C'est la même langue, et ce n'est pas la même personne.",
+   "ar": "نفس اللغة، ومش نفس الشخص.",
+   "start": 603.18,
+   "end": 607.3
+  },
+  {
+   "n": 111,
+   "speaker": "Sara",
+   "en": "La cour de l'école avait un grand mûrier, et il donnait de l'ombre à midi.",
+   "ar": "حوش المدرسة كان فيه شجرة توت كبيرة، وكانت بتدي ضل الضهر.",
+   "start": 608.2,
+   "end": 614.12
+  },
+  {
+   "n": 112,
+   "speaker": "Sara",
+   "en": "En juin, nous mangions les mûres.",
+   "ar": "في يونيو، كنا بناكل التوت.",
+   "start": 615.02,
+   "end": 618.02
+  },
+  {
+   "n": 113,
+   "speaker": "Sara",
+   "en": "Le mûrier a été coupé quand l'école a été fermée, et personne ne s'en est plaint.",
+   "ar": "شجرة التوت اتقطعت لما المدرسة اتقفلت، ومحدش اشتكى.",
+   "start": 618.92,
+   "end": 624.6
+  },
+  {
+   "n": 114,
+   "speaker": "Sara",
+   "en": "J'aurais voulu qu'on le garde, mais je n'étais pas là pour le dire.",
+   "ar": "كنت عايزة نحتفظ بيها، بس مكانش موجودة عشان أقول.",
+   "start": 625.5,
+   "end": 629.66
+  },
+  {
+   "n": 115,
+   "speaker": "Sara",
+   "en": "C'est le problème avec les lieux.",
+   "ar": "دي مشكلة الأماكن.",
+   "start": 630.56,
+   "end": 632.6
+  },
+  {
+   "n": 116,
+   "speaker": "Sara",
+   "en": "Ils changent quand on est ailleurs.",
+   "ar": "بتتغير وإحنا في حتة تانية.",
+   "start": 633.5,
+   "end": 636.02
+  },
+  {
+   "n": 117,
+   "speaker": "Sara",
+   "en": "Le marché du vendredi existe toujours, et il est plus grand qu'avant.",
+   "ar": "سوق الجمعة لسه موجود، وأكبر من الأول.",
+   "start": 636.92,
+   "end": 641.76
+  },
+  {
+   "n": 118,
+   "speaker": "Sara",
+   "en": "Les légumes arrivent à quatre heures du matin, et les femmes arrivent à cinq.",
+   "ar": "الخضار بيوصل الساعة أربعة الصبح، والستات بيوصلوا خمسة.",
+   "start": 642.66,
+   "end": 648.5
+  },
+  {
+   "n": 119,
+   "speaker": "Sara",
+   "en": "Ma mère achetait les tomates chez un homme dont elle connaissait le père.",
+   "ar": "أمي كانت بتشتري الطماطم من راجل عارفة أبوه.",
+   "start": 649.4,
+   "end": 654.88
+  },
+  {
+   "n": 120,
+   "speaker": "Sara",
+   "en": "Elle payait ce qu'il disait, et elle ne vérifiait jamais la balance.",
+   "ar": "وكانت بتدفع اللي يقوله، وعمرها ما شيكت على الميزان.",
+   "start": 655.78,
+   "end": 660.3
+  },
+  {
+   "n": 121,
+   "speaker": "Sara",
+   "en": "Ce n'était pas de la naïveté.",
+   "ar": "ده ماكانش سذاجة.",
+   "start": 661.2,
+   "end": 663.56
+  },
+  {
+   "n": 122,
+   "speaker": "Sara",
+   "en": "C'était une relation, et les relations ont un prix.",
+   "ar": "ده كان علاقة، والعلاقات ليها سعر، والسعر ده مش في الجرنال.",
+   "start": 664.46,
+   "end": 667.98
+  },
+  {
+   "n": 123,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, j'achète au supermarché, et je paie le prix écrit sur l'étiquette.",
+   "ar": "النهارده، بشتري من السوبر ماركت، وبدفع السعر المكتوب على اللزقة.",
+   "start": 668.88,
+   "end": 675.4
+  },
+  {
+   "n": 124,
+   "speaker": "Sara",
+   "en": "Le prix est écrit, et personne ne me connaît.",
+   "ar": "السعر مكتوب، ومحدش يعرفني.",
+   "start": 676.3,
+   "end": 680.38
+  },
+  {
+   "n": 125,
+   "speaker": "Sara",
+   "en": "Le marché a été couvert il y a trois ans, avec un toit en métal.",
+   "ar": "السوق اتغطى من تلات سنين، بسقف معدن.",
+   "start": 681.28,
+   "end": 686.68
+  },
+  {
+   "n": 126,
+   "speaker": "Sara",
+   "en": "Il y a maintenant un toit en métal.",
+   "ar": "وفيه دلوقتي سقف معدن.",
+   "start": 687.58,
+   "end": 690.38
+  },
+  {
+   "n": 127,
+   "speaker": "Sara",
+   "en": "Le toit protège de la pluie, et il bloque le vent.",
+   "ar": "السقف بيحمي من المطر، وبيحبس الهوا.",
+   "start": 691.28,
+   "end": 695.36
+  },
+  {
+   "n": 128,
+   "speaker": "Sara",
+   "en": "Il bloque le vent, et l'été est devenu plus chaud.",
+   "ar": "وبيحبس الهوا، والصيف بقى أحر.",
+   "start": 696.26,
+   "end": 699.94
+  },
+  {
+   "n": 129,
+   "speaker": "Sara",
+   "en": "Les vendeurs du milieu se plaignent, et ils ont raison.",
+   "ar": "البياعة اللي في النص بيشتكوا، ومعاهم حق.",
+   "start": 700.84,
+   "end": 704.72
+  },
+  {
+   "n": 130,
+   "speaker": "Sara",
+   "en": "Ils ont raison, et personne ne les écoute.",
+   "ar": "معاهم حق، ومحدش بيسمعهم.",
+   "start": 705.62,
+   "end": 708.98
+  },
+  {
+   "n": 131,
+   "speaker": "Sara",
+   "en": "On a gagné un toit, on a perdu de l'air, et personne n'avait fait le calcul.",
+   "ar": "كسبنا سقف، وخسرنا هوا، ومحدش عمل الحساب.",
+   "start": 709.88,
+   "end": 716.2
+  },
+  {
+   "n": 132,
+   "speaker": "Sara",
+   "en": "Personne n'avait fait le calcul, et personne ne l'a fait depuis.",
+   "ar": "ومحدش عمل الحساب، ومحدش عمله من ساعتها.",
+   "start": 717.1,
+   "end": 721.18
+  },
+  {
+   "n": 133,
+   "speaker": "Sara",
+   "en": "C'est souvent comme ça, dans les petites améliorations.",
+   "ar": "دي غالباً الطريقة، في التحسينات الصغيرة.",
+   "start": 722.08,
+   "end": 725.84
+  },
+  {
+   "n": 134,
+   "speaker": "Sara",
+   "en": "Une amélioration règle un problème et en crée un autre.",
+   "ar": "تحسين بيحل مشكلة ويعمل مشكلة تانية.",
+   "start": 726.74,
+   "end": 730.94
+  },
+  {
+   "n": 135,
+   "speaker": "Sara",
+   "en": "Le marché du vendredi était le jour des nouvelles, et tout le monde y allait.",
+   "ar": "سوق الجمعة كان يوم الأخبار، والكل كان بيروحه.",
+   "start": 731.84,
+   "end": 737.12
+  },
+  {
+   "n": 136,
+   "speaker": "Sara",
+   "en": "On y apprenait les mariages, les décès, et les départs.",
+   "ar": "كنا بنعرف فيه الأفراح، والوفيات، والسفر.",
+   "start": 738.02,
+   "end": 742.78
+  },
+  {
+   "n": 137,
+   "speaker": "Sara",
+   "en": "On y apprenait aussi qui allait partir, et quand.",
+   "ar": "وكنا بنعرف كمان مين هيسافر، وإمتى.",
+   "start": 743.68,
+   "end": 747.44
+  },
+  {
+   "n": 138,
+   "speaker": "Sara",
+   "en": "Tout était annoncé à voix haute, devant les cageots de tomates.",
+   "ar": "كل حاجة كانت بتتعلن بصوت عالي، قدام صناديق الطماطم.",
+   "start": 748.34,
+   "end": 752.78
+  },
+  {
+   "n": 139,
+   "speaker": "Sara",
+   "en": "Aujourd'hui, les nouvelles arrivent sur un téléphone, et elles sont déjà vieilles.",
+   "ar": "النهارده، الأخبار بتوصل على تليفون، وبتكون خلاص قديمة.",
+   "start": 753.68,
+   "end": 758.92
+  },
+  {
+   "n": 140,
+   "speaker": "Sara",
+   "en": "Elles arrivent plus vite, et elles sont plus courtes.",
+   "ar": "بتوصل أسرع، وأقصر.",
+   "start": 759.82,
+   "end": 763.26
+  },
+  {
+   "n": 141,
+   "speaker": "Sara",
+   "en": "On en retient moins, et on croit le contraire.",
+   "ar": "وبنفتكر منها أقل، وإحنا فاكرين العكس.",
+   "start": 764.16,
+   "end": 767.52
+  },
+  {
+   "n": 142,
+   "speaker": "Sara",
+   "en": "Je ne dis pas que c'était mieux avant, parce que ce n'était pas mieux.",
+   "ar": "مش بقول إن الأول كان أحسن، لأن الأول ماكانش أحسن.",
+   "start": 768.42,
+   "end": 772.54
+  },
+  {
+   "n": 143,
+   "speaker": "Sara",
+   "en": "Je ne veux pas le faire croire, parce que ce serait faux.",
+   "ar": "ومش عايزة أوهم حد بكده، لأن ده هيبقى غلط.",
+   "start": 773.44,
+   "end": 777.08
+  },
+  {
+   "n": 144,
+   "speaker": "Sara",
+   "en": "Je dis que c'était différent, et que la différence a un goût.",
+   "ar": "بقول إنه كان مختلف، وإن الاختلاف له طعم.",
+   "start": 777.98,
+   "end": 782.42
+  },
+  {
+   "n": 145,
+   "speaker": "Sara",
+   "en": "Ma grand-mère est morte dans cette maison, un mardi.",
+   "ar": "جدتي ماتت في البيت ده، في الأوضة اللي فوق، يوم تلات.",
+   "start": 783.32,
+   "end": 787.16
+  },
+  {
+   "n": 146,
+   "speaker": "Sara",
+   "en": "C'était un mardi de novembre, et il pleuvait.",
+   "ar": "كان يوم تلات في نوفمبر، وكانت الدنيا بتمطر.",
+   "start": 788.06,
+   "end": 792.46
+  },
+  {
+   "n": 147,
+   "speaker": "Sara",
+   "en": "Elle avait quatre-vingt-huit ans, et elle avait connu la maison sans électricité.",
+   "ar": "كان عندها تمانية وتمانين سنة، وكانت عرفت البيت من غير كهربا.",
+   "start": 793.36,
+   "end": 798.6
+  },
+  {
+   "n": 148,
+   "speaker": "Sara",
+   "en": "Elle disait que la lampe à pétrole était meilleure, parce qu'on parlait plus.",
+   "ar": "كانت بتقول إن لمبة الجاز أحسن، لأننا كنا بنتكلم أكتر.",
+   "start": 799.5,
+   "end": 804.18
+  },
+  {
+   "n": 149,
+   "speaker": "Sara",
+   "en": "Elle avait sûrement raison, et je le vérifie chaque hiver.",
+   "ar": "أكيد كانت معاها حق، وأنا بتأكد من ده كل شتا.",
+   "start": 805.08,
+   "end": 809.48
+  },
+  {
+   "n": 150,
+   "speaker": "Sara",
+   "en": "Quand la lumière s'éteint, les gens se rapprochent.",
+   "ar": "لما النور يطفي، الناس بتقرب من بعض.",
+   "start": 810.38,
+   "end": 813.98
+  },
+  {
+   "n": 151,
+   "speaker": "Sara",
+   "en": "Elle avait remarqué ça, et elle avait raison.",
+   "ar": "لاحظت ده، وكانت معاها حق.",
+   "start": 814.88,
+   "end": 818.16
+  },
+  {
+   "n": 152,
+   "speaker": "Sara",
+   "en": "La maison a été vendue six mois après sa mort, et je n'ai pas voté pour.",
+   "ar": "البيت اتباع بعد موتها بست شهور، وأنا مااتصوتش عليه.",
+   "start": 819.06,
+   "end": 824.54
+  },
+  {
+   "n": 153,
+   "speaker": "Sara",
+   "en": "Personne ne vote dans une famille.",
+   "ar": "محدش بيصوت في عيلة.",
+   "start": 825.44,
+   "end": 828.28
+  },
+  {
+   "n": 154,
+   "speaker": "Sara",
+   "en": "Tout le monde décide, et c'est un mystère.",
+   "ar": "الكل بيقرر، ودي حاجة غامضة.",
+   "start": 829.18,
+   "end": 832.58
+  },
+  {
+   "n": 155,
+   "speaker": "Sara",
+   "en": "Ce qui a le plus changé, c'est le bruit, et c'est la première chose que je remarque.",
+   "ar": "اللي اتغير أكتر حاجة هو الصوت، وأول حاجة بلاحظها.",
+   "start": 833.48,
+   "end": 838.72
+  },
+  {
+   "n": 156,
+   "speaker": "Sara",
+   "en": "Avant, on entendait les coqs et les enfants.",
+   "ar": "قبل كده، كنا بنسمع الديوك والولاد.",
+   "start": 839.62,
+   "end": 843.06
+  },
+  {
+   "n": 157,
+   "speaker": "Sara",
+   "en": "Et une seule voiture par heure.",
+   "ar": "وعربية واحدة في الساعة.",
+   "start": 843.96,
+   "end": 846.2
+  },
+  {
+   "n": 158,
+   "speaker": "Sara",
+   "en": "Maintenant, on entend des motos et des climatiseurs.",
+   "ar": "دلوقتي، بنسمع موتوسيكلات وتكييفات.",
+   "start": 847.1,
+   "end": 851.58
+  },
+  {
+   "n": 159,
+   "speaker": "Sara",
+   "en": "Le bruit n'est pas un détail, parce qu'il change la façon dont les gens se parlent.",
+   "ar": "الصوت مش تفصيلة، لأنه بيغير طريقة كلام الناس مع بعض.",
+   "start": 852.48,
+   "end": 857.6
+  },
+  {
+   "n": 160,
+   "speaker": "Sara",
+   "en": "Quand il y a du bruit, on crie, et quand on crie, on se fâche plus vite.",
+   "ar": "لما فيه صوت، بنزعق، ولما نزعق، بنتعصب أسرع.",
+   "start": 858.5,
+   "end": 864.34
+  },
+  {
+   "n": 161,
+   "speaker": "Sara",
+   "en": "Ma mère dit que le quartier est devenu nerveux, et elle a peut-être raison.",
+   "ar": "أمي بتقول إن الحي بقى عصبي، ويمكن معاها حق.",
+   "start": 865.24,
+   "end": 870.36
+  },
+  {
+   "n": 162,
+   "speaker": "Sara",
+   "en": "Elle a peut-être raison, et je n'aime pas y penser.",
+   "ar": "ويمكن معاها حق، ومش بحب أفكر في كده.",
+   "start": 871.26,
+   "end": 875.06
+  },
+  {
+   "n": 163,
+   "speaker": "Sara",
+   "en": "La maison a été vendue il y a six ans.",
+   "ar": "البيت اتباع من ست سنين.",
+   "start": 875.96,
+   "end": 879.6
+  },
+  {
+   "n": 164,
+   "speaker": "Sara",
+   "en": "Le figuier avait été planté par mon grand-père.",
+   "ar": "الشجرة كان جدّي زرعها.",
+   "start": 880.5,
+   "end": 883.9
+  },
+  {
+   "n": 165,
+   "speaker": "Sara",
+   "en": "L'école a été fermée en 2015.",
+   "ar": "المدرسة اتقفلت في 2015.",
+   "start": 884.8,
+   "end": 888.32
+  },
+  {
+   "n": 166,
+   "speaker": "Sara",
+   "en": "Le marché a été couvert il y a trois ans.",
+   "ar": "السوق اتغطى من تلات سنين.",
+   "start": 889.22,
+   "end": 892.98
+  },
+  {
+   "n": 167,
+   "speaker": "Sara",
+   "en": "La maison dont je parle n'existe plus.",
+   "ar": "البيت اللي بتكلم عنه مبقاش موجود.",
+   "start": 893.88,
+   "end": 897.04
+  },
+  {
+   "n": 168,
+   "speaker": "Sara",
+   "en": "L'odeur dont je me souviens est celle du savon.",
+   "ar": "الريحة اللي بفتكرها هي ريحة الصابون.",
+   "start": 897.94,
+   "end": 901.98
+  },
+  {
+   "n": 169,
+   "speaker": "Sara",
+   "en": "Quand je suis arrivée, la maison avait déjà été vendue.",
+   "ar": "لما وصلت، البيت كان اتباع خلاص.",
+   "start": 902.88,
+   "end": 907.16
+  },
+  {
+   "n": 170,
+   "speaker": "Sara",
+   "en": "Le bruit a changé la façon dont les gens se parlent.",
+   "ar": "الصوت غير طريقة كلام الناس مع بعض.",
+   "start": 908.06,
+   "end": 911.82
+  },
+  {
+   "n": 171,
+   "speaker": "Sara",
+   "en": "Le vieux pont a été démoli la même année.",
+   "ar": "الكوبري القديم اتهد في نفس السنة.",
+   "start": 912.72,
+   "end": 916.0
+  },
+  {
+   "n": 172,
+   "speaker": "Sara",
+   "en": "La rue dont je parle est plus étroite aujourd'hui.",
+   "ar": "الشارع اللي بتكلم عنه أضيق النهارده.",
+   "start": 916.9,
+   "end": 920.7
+  },
+  {
+   "n": 173,
+   "speaker": "Sara",
+   "en": "Nous avons traversé une ville, et trois de ses maisons.",
+   "ar": "عدينا بلدة، وتلات من بيوتها.",
+   "start": 921.6,
+   "end": 925.4
+  },
+  {
+   "n": 174,
+   "speaker": "Sara",
+   "en": "Dans le prochain épisode, Omar parlera de trois décisions.",
+   "ar": "في الحلقة الجاية، عمر هيتكلم عن تلات قرارات.",
+   "start": 926.3,
+   "end": 930.62
+  },
+  {
+   "n": 175,
+   "speaker": "Sara",
+   "en": "Ce podcast fait partie de votre voyage en français avec vos vidéos quotidiennes.",
+   "ar": "البودكاست ده جزء من رحلتكم في الفرنساوي مع فيديوهاتكم اليومية.",
+   "start": 931.52,
+   "end": 936.84
+  },
+  {
+   "n": 176,
+   "speaker": "Sara",
+   "en": "Regardez votre vidéo chaque jour, enregistrez vos phrases et écoutez le podcast.",
+   "ar": "اتفرجوا على الفيديو كل يوم، احفظوا جملكم، واسمعوا البودكاست.",
+   "start": 937.74,
+   "end": 944.5
+  },
+  {
+   "n": 177,
+   "speaker": "Sara",
+   "en": "Petit à petit, jour après jour, vous allez parler français.",
+   "ar": "شويّة شويّة، يوم بعد يوم، هتتكلموا فرنساوي.",
+   "start": 945.4,
+   "end": 950.56
+  },
+  {
+   "n": 178,
+   "speaker": "Sara",
+   "en": "Merci d'avoir écouté Français Facile, niveau B1.",
+   "ar": "شكراً إنكم سمعتوا «فرنسي فاسيل»، المستوى B1.",
+   "start": 951.46,
+   "end": 955.62
+  },
+  {
+   "n": 179,
+   "speaker": "Sara",
+   "en": "Continuez à pratiquer, continuez à sourire, et à très bientôt.",
+   "ar": "كمّلوا تمرين، وكمّلوا ابتسامة، وأشوفكم قريب.",
+   "start": 956.52,
+   "end": 961.2
+  },
+  {
+   "n": 180,
+   "speaker": "Sara",
+   "en": "Une dernière fois, notre devise : écouter, répéter, mémoriser.",
+   "ar": "آخر مرة، شعارنا: اسمع، كرّر، احفظ.",
+   "start": 962.1,
+   "end": 968.26
+  },
+  {
+   "n": 181,
+   "speaker": "Sara",
+   "en": "Écouter. Répéter. Mémoriser.",
+   "ar": "اسمع. كرّر. احفظ.",
+   "start": 969.16,
+   "end": 973.36
+  },
+  {
+   "n": 182,
+   "speaker": "Sara",
+   "en": "À la prochaine sur Français Facile.",
+   "ar": "لحد الحلقة الجاية على «فرنسي فاسيل».",
+   "start": 974.26,
+   "end": 976.98
+  }
+ ],
+ "lineAudio": {
+  "base": "https://raw.githubusercontent.com/ahmedelzeaky85/french-podcasts-b1/main/ep11/lines/",
+  "ext": "mp3",
+  "count": 182,
+  "ver": "8afe837a",
+  "prefix": "fr-b1-ep11",
+  "bytes": 6637374
+ }
+}
